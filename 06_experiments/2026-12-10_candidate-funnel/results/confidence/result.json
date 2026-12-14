@@ -1,0 +1,77 @@
+{
+ "support": {
+  "aurc_dev": 7.45,
+  "aurc_v1": 5.05,
+  "dev_accept": [
+   49.3,
+   4.97
+  ],
+  "v1_accept": [
+   55.3,
+   4.43
+  ],
+  "v1_risk_ci95_space": [
+   0.86,
+   8.87
+  ]
+ },
+ "score": {
+  "aurc_dev": 6.1,
+  "aurc_v1": 4.29,
+  "dev_accept": [
+   56.5,
+   4.88
+  ],
+  "v1_accept": [
+   62.8,
+   4.88
+  ],
+  "v1_risk_ci95_space": [
+   1.31,
+   9.22
+  ]
+ },
+ "neg_conflict": {
+  "aurc_dev": 7.81,
+  "aurc_v1": 10.25,
+  "dev_accept": [
+   60.0,
+   5.1
+  ],
+  "v1_accept": [
+   64.2,
+   9.79
+  ],
+  "v1_risk_ci95_space": [
+   5.7,
+   16.22
+  ]
+ },
+ "overlap": {
+  "aurc_dev": 24.85,
+  "aurc_v1": 11.4,
+  "dev_accept": [
+   0.0,
+   null
+  ],
+  "v1_accept": [
+   0.0,
+   null
+  ],
+  "v1_risk_ci95_space": null
+ },
+ "aurc_score_minus_support_dev": {
+  "delta": -1.35,
+  "ci95": [
+   -2.63,
+   -0.24
+  ]
+ },
+ "aurc_score_minus_support_v1": {
+  "delta": -0.76,
+  "ci95": [
+   -1.59,
+   -0.09
+  ]
+ }
+}

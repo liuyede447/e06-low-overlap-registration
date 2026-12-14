@@ -1,0 +1,66 @@
+{
+ "n": {
+  "dev_hi": 20,
+  "dev_lo": 21
+ },
+ "seconds_limit": 120.0,
+ "methods": {
+  "mac_basic": {
+   "dev_hi": {
+    "raw": 75.0,
+    "refined": 80.0,
+    "refined_if_found": 88.89,
+    "status": {
+     "ok": 18,
+     "timeout": 2
+    },
+    "seconds_median_p90_max": [
+     0.98,
+     12.82,
+     17.92
+    ]
+   },
+   "dev_lo": {
+    "raw": 61.9,
+    "refined": 61.9,
+    "refined_if_found": 61.9,
+    "status": {
+     "ok": 21
+    },
+    "seconds_median_p90_max": [
+     0.29,
+     0.71,
+     0.86
+    ]
+   }
+  },
+  "teaser_pp": {
+   "dev_hi": {
+    "raw": 95.0,
+    "refined": 95.0,
+    "refined_if_found": 95.0,
+    "status": {
+     "ok": 20
+    },
+    "seconds_median_p90_max": [
+     0.83,
+     1.93,
+     6.25
+    ]
+   },
+   "dev_lo": {
+    "raw": 61.9,
+    "refined": 61.9,
+    "refined_if_found": 61.9,
+    "status": {
+     "ok": 21
+    },
+    "seconds_median_p90_max": [
+     0.71,
+     0.95,
+     1.42
+    ]
+   }
+  }
+ }
+}

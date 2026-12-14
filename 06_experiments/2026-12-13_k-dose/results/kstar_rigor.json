@@ -1,0 +1,537 @@
+{
+ "dev_natural": {
+  "pairs": 535,
+  "spaces": 6,
+  "k_star": {
+   "support": {
+    "est": 136.2,
+    "boot_95": [
+     101.7,
+     279.3
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     115.1,
+     156.4
+    ]
+   },
+   "overlap": {
+    "est": 1090.7,
+    "boot_95": [
+     505.8,
+     14574038034814.3
+    ],
+    "boot_draws_without_k_star": 44,
+    "loso_range": [
+     812.6,
+     2700.7
+    ]
+   },
+   "conflict": {
+    "est": 1041.9,
+    "boot_95": [
+     152.6,
+     1843.6
+    ],
+    "boot_draws_without_k_star": 1,
+    "loso_range": [
+     571.0,
+     1293.3
+    ]
+   },
+   "support+overlap": {
+    "est": 145.3,
+    "boot_95": [
+     114.0,
+     336.4
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     122.1,
+     174.0
+    ]
+   },
+   "support+conflict": {
+    "est": 75.3,
+    "boot_95": [
+     49.0,
+     96.3
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     55.4,
+     86.6
+    ]
+   },
+   "overlap+conflict": {
+    "est": 54.9,
+    "boot_95": [
+     35.1,
+     80.9
+    ],
+    "boot_draws_without_k_star": 1,
+    "loso_range": [
+     48.8,
+     60.1
+    ]
+   },
+   "full": {
+    "est": 45.3,
+    "boot_95": [
+     30.7,
+     61.4
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     36.0,
+     54.8
+    ]
+   }
+  },
+  "loso_full_below_support_in_every_fold": true,
+  "boot_full_upper_below_support_lower": true,
+  "weak_band_20_69": {
+   "mcnemar_full_vs_support": {
+    "pairs": 145,
+    "full_only": 73,
+    "support_only": 2,
+    "acc_%": [
+     87.6,
+     38.6
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 38.6,
+    "overlap": 27.6,
+    "conflict": 54.5,
+    "overlap + support": 44.8,
+    "conflict + support": 72.4,
+    "conflict + overlap": 86.9,
+    "conflict + overlap + support": 87.6,
+    "random": 4.3
+   },
+   "shapley_pp": {
+    "support": 17.5,
+    "overlap": 19.3,
+    "conflict": 46.5
+   }
+  },
+  "all_pairs": {
+   "mcnemar_full_vs_support": {
+    "pairs": 535,
+    "full_only": 129,
+    "support_only": 3,
+    "acc_%": [
+     95.0,
+     71.4
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 71.4,
+    "overlap": 43.0,
+    "conflict": 63.2,
+    "overlap + support": 72.5,
+    "conflict + support": 88.8,
+    "conflict + overlap": 93.3,
+    "conflict + overlap + support": 95.0,
+    "random": 7.3
+   },
+   "shapley_pp": {
+    "support": 31.1,
+    "overlap": 19.2,
+    "conflict": 37.4
+   }
+  },
+  "by_bin_accuracy_%": {
+   "k<20": {
+    "support": 0.0,
+    "overlap": 14.3,
+    "conflict": 0.0,
+    "full": 71.4,
+    "pairs": 7
+   },
+   "20-34": {
+    "support": 17.4,
+    "overlap": 21.7,
+    "conflict": 30.4,
+    "full": 87.0,
+    "pairs": 23
+   },
+   "35-69": {
+    "support": 42.6,
+    "overlap": 28.7,
+    "conflict": 59.0,
+    "full": 87.7,
+    "pairs": 122
+   },
+   ">=70": {
+    "support": 85.1,
+    "overlap": 49.3,
+    "conflict": 67.6,
+    "full": 98.2,
+    "pairs": 383
+   }
+  }
+ },
+ "V1_natural": {
+  "pairs": 574,
+  "spaces": 15,
+  "k_star": {
+   "support": {
+    "est": 109.2,
+    "boot_95": [
+     76.4,
+     151.2
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     86.1,
+     116.0
+    ]
+   },
+   "overlap": {
+    "est": 1343.8,
+    "boot_95": [
+     444.3,
+     7974.7
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     603.5,
+     1652.1
+    ]
+   },
+   "conflict": {
+    "est": 597.4,
+    "boot_95": [
+     375.3,
+     1114.7
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     515.7,
+     656.2
+    ]
+   },
+   "support+overlap": {
+    "est": 124.5,
+    "boot_95": [
+     74.0,
+     214.1
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     87.2,
+     137.0
+    ]
+   },
+   "support+conflict": {
+    "est": 70.1,
+    "boot_95": [
+     51.0,
+     93.5
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     59.2,
+     75.4
+    ]
+   },
+   "overlap+conflict": {
+    "est": 41.4,
+    "boot_95": [
+     5.5,
+     93.4
+    ],
+    "boot_draws_without_k_star": 1,
+    "loso_range": [
+     33.2,
+     51.2
+    ]
+   },
+   "full": {
+    "est": 46.8,
+    "boot_95": [
+     28.1,
+     75.6
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     37.5,
+     52.9
+    ]
+   }
+  },
+  "loso_full_below_support_in_every_fold": true,
+  "boot_full_upper_below_support_lower": true,
+  "weak_band_20_69": {
+   "mcnemar_full_vs_support": {
+    "pairs": 169,
+    "full_only": 63,
+    "support_only": 0,
+    "acc_%": [
+     89.3,
+     52.1
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 52.1,
+    "overlap": 45.0,
+    "conflict": 43.2,
+    "overlap + support": 58.6,
+    "conflict + support": 72.2,
+    "conflict + overlap": 92.9,
+    "conflict + overlap + support": 89.3,
+    "random": 5.3
+   },
+   "shapley_pp": {
+    "support": 21.5,
+    "overlap": 28.3,
+    "conflict": 34.2
+   }
+  },
+  "all_pairs": {
+   "mcnemar_full_vs_support": {
+    "pairs": 574,
+    "full_only": 92,
+    "support_only": 1,
+    "acc_%": [
+     94.6,
+     78.7
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 78.7,
+    "overlap": 56.6,
+    "conflict": 57.5,
+    "overlap + support": 80.5,
+    "conflict + support": 88.9,
+    "conflict + overlap": 94.4,
+    "conflict + overlap + support": 94.6,
+    "random": 9.3
+   },
+   "shapley_pp": {
+    "support": 32.4,
+    "overlap": 24.1,
+    "conflict": 28.8
+   }
+  },
+  "by_bin_accuracy_%": {
+   "k<20": {
+    "support": 0.0,
+    "overlap": 50.0,
+    "conflict": 12.5,
+    "full": 62.5,
+    "pairs": 8
+   },
+   "20-34": {
+    "support": 21.2,
+    "overlap": 48.5,
+    "conflict": 30.3,
+    "full": 84.8,
+    "pairs": 33
+   },
+   "35-69": {
+    "support": 59.6,
+    "overlap": 44.1,
+    "conflict": 46.3,
+    "full": 90.4,
+    "pairs": 136
+   },
+   ">=70": {
+    "support": 91.7,
+    "overlap": 61.7,
+    "conflict": 64.5,
+    "full": 97.5,
+    "pairs": 397
+   }
+  }
+ },
+ "dev_injected": {
+  "pairs": 653,
+  "spaces": 6,
+  "k_star": {
+   "support": {
+    "est": 131.2,
+    "boot_95": [
+     99.1,
+     258.2
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     112.3,
+     151.9
+    ]
+   },
+   "overlap": {
+    "est": 2203.5,
+    "boot_95": [
+     509.5,
+     5.508177946476685e+24
+    ],
+    "boot_draws_without_k_star": 24,
+    "loso_range": [
+     921.4,
+     13488.1
+    ]
+   },
+   "conflict": {
+    "est": 974.6,
+    "boot_95": [
+     166.6,
+     8549.1
+    ],
+    "boot_draws_without_k_star": 1,
+    "loso_range": [
+     380.1,
+     1382.0
+    ]
+   },
+   "support+overlap": {
+    "est": 136.9,
+    "boot_95": [
+     109.9,
+     286.8
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     116.8,
+     160.5
+    ]
+   },
+   "support+conflict": {
+    "est": 77.4,
+    "boot_95": [
+     46.8,
+     96.7
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     59.6,
+     86.3
+    ]
+   },
+   "overlap+conflict": {
+    "est": 39.0,
+    "boot_95": [
+     10.7,
+     116.6
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     32.4,
+     46.5
+    ]
+   },
+   "full": {
+    "est": 63.0,
+    "boot_95": [
+     55.5,
+     72.1
+    ],
+    "boot_draws_without_k_star": 0,
+    "loso_range": [
+     58.5,
+     69.2
+    ]
+   }
+  },
+  "loso_full_below_support_in_every_fold": true,
+  "boot_full_upper_below_support_lower": true,
+  "weak_band_20_69": {
+   "mcnemar_full_vs_support": {
+    "pairs": 201,
+    "full_only": 91,
+    "support_only": 2,
+    "acc_%": [
+     72.1,
+     27.9
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 27.9,
+    "overlap": 23.4,
+    "conflict": 51.7,
+    "overlap + support": 32.3,
+    "conflict + support": 54.2,
+    "conflict + overlap": 87.1,
+    "conflict + overlap + support": 72.1,
+    "random": 4.5
+   },
+   "shapley_pp": {
+    "support": 4.7,
+    "overlap": 18.9,
+    "conflict": 44.0
+   }
+  },
+  "all_pairs": {
+   "mcnemar_full_vs_support": {
+    "pairs": 653,
+    "full_only": 153,
+    "support_only": 3,
+    "acc_%": [
+     81.5,
+     58.5
+    ],
+    "exact_p": 0.0
+   },
+   "accuracy_%": {
+    "support": 58.5,
+    "overlap": 38.0,
+    "conflict": 57.4,
+    "overlap + support": 59.6,
+    "conflict + support": 73.5,
+    "conflict + overlap": 91.6,
+    "conflict + overlap + support": 81.5,
+    "random": 7.4
+   },
+   "shapley_pp": {
+    "support": 19.9,
+    "overlap": 18.7,
+    "conflict": 35.4
+   }
+  },
+  "by_bin_accuracy_%": {
+   "k<20": {
+    "support": 0.0,
+    "overlap": 15.9,
+    "conflict": 15.9,
+    "full": 15.9,
+    "pairs": 69
+   },
+   "20-34": {
+    "support": 6.9,
+    "overlap": 20.7,
+    "conflict": 39.7,
+    "full": 48.3,
+    "pairs": 58
+   },
+   "35-69": {
+    "support": 36.4,
+    "overlap": 24.5,
+    "conflict": 56.6,
+    "full": 81.8,
+    "pairs": 143
+   },
+   ">=70": {
+    "support": 85.1,
+    "overlap": 49.6,
+    "conflict": 67.9,
+    "full": 98.2,
+    "pairs": 383
+   }
+  }
+ },
+ "criteria": {
+  "1_V1_weak_band_full_beats_support_p<0.05": true,
+  "2_V1_kstar_full_below_support_CI_separated": true,
+  "3_loso_full_below_support_dev_and_V1": true,
+  "4_dev_V1_same_sign_weak_band": true,
+  "verdict": "pass"
+ }
+}

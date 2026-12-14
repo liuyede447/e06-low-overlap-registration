@@ -1,0 +1,162 @@
+{
+ "scenes": 42,
+ "low_pairs": 721,
+ "high_pairs": 403,
+ "scenes_without_high": 2,
+ "sims": 1000,
+ "boot": 2000,
+ "seed": 20261212,
+ "rows": [
+  "turbo_IN_raw",
+  "turbo_MAE_raw",
+  "turbo_MSE_raw",
+  "sc2_raw",
+  "hypergct_raw",
+  "line_fine_raw",
+  "turbo_IN_refined",
+  "turbo_MAE_refined",
+  "turbo_MSE_refined",
+  "sc2_refined",
+  "hypergct_refined",
+  "line_fine_refined"
+ ],
+ "V2_mean_difference_points": {
+  "lo": {
+   "turbo_IN_raw": 23.12,
+   "turbo_MAE_raw": 20.47,
+   "turbo_MSE_raw": 21.25,
+   "sc2_raw": 23.75,
+   "hypergct_raw": 21.41,
+   "line_fine_raw": 5.0,
+   "turbo_IN_refined": 21.25,
+   "turbo_MAE_refined": 18.91,
+   "turbo_MSE_refined": 19.69,
+   "sc2_refined": 21.56,
+   "hypergct_refined": 20.0,
+   "line_fine_refined": 4.69
+  },
+  "hi": {
+   "turbo_IN_raw": 3.85,
+   "turbo_MAE_raw": 3.21,
+   "turbo_MSE_raw": 3.85,
+   "sc2_raw": 3.21,
+   "hypergct_raw": 3.53,
+   "line_fine_raw": 2.25,
+   "turbo_IN_refined": 2.73,
+   "turbo_MAE_refined": 2.41,
+   "turbo_MSE_refined": 3.05,
+   "sc2_refined": 2.57,
+   "hypergct_refined": 2.41,
+   "line_fine_refined": 2.09
+  }
+ },
+ "V2_spaces": {
+  "lo": 15,
+  "hi": 15
+ },
+ "N_eff": {
+  "0.05": {
+   "low": 381.4,
+   "high": 245.1
+  },
+  "0.108": {
+   "low": 246.7,
+   "high": 168.5
+  },
+  "0.2": {
+   "low": 158.1,
+   "high": 112.6
+  }
+ },
+ "V2_space_equal_points": {
+  "lo": {
+   "turbo_IN_raw": 21.36111,
+   "turbo_MAE_raw": 19.19444,
+   "turbo_MSE_raw": 19.75,
+   "sc2_raw": 21.66667,
+   "hypergct_raw": 19.97222,
+   "line_fine_raw": 3.36111,
+   "turbo_IN_refined": 19.88889,
+   "turbo_MAE_refined": 17.88889,
+   "turbo_MSE_refined": 18.44444,
+   "sc2_refined": 19.94444,
+   "hypergct_refined": 19.08333,
+   "line_fine_refined": 3.19444
+  },
+  "hi": {
+   "turbo_IN_raw": 4.80556,
+   "turbo_MAE_raw": 4.44444,
+   "turbo_MSE_raw": 5.27778,
+   "sc2_raw": 4.22222,
+   "hypergct_raw": 4.61111,
+   "line_fine_raw": 2.88889,
+   "turbo_IN_refined": 3.97222,
+   "turbo_MAE_refined": 3.52778,
+   "turbo_MSE_refined": 4.11111,
+   "sc2_refined": 3.61111,
+   "hypergct_refined": 3.52778,
+   "line_fine_refined": 2.55556
+  }
+ },
+ "design": "V2 only. One uniform space per scene shared across strata. Shared pair uniforms flip eligible line_fine bits to target equal-space means. Common draws across scenarios. A2 conditional on historical high overlap.",
+ "as_V2": {
+  "A1_all": 0.503,
+  "A1_public": 1.0,
+  "A1_line": 0.503,
+  "A2_all": 0.989,
+  "A2_public": 1.0,
+  "A2_line": 0.989,
+  "A1A2_all": 0.494,
+  "A1A2_public": 1.0,
+  "dropped_high_resamples": 0,
+  "line_low_realized_points_raw_refined": [
+   3.366,
+   3.2003
+  ]
+ },
+ "line_fine_low_true_3.0": {
+  "A1_all": 0.423,
+  "A1_public": 1.0,
+  "A1_line": 0.423,
+  "A2_all": 0.989,
+  "A2_public": 1.0,
+  "A2_line": 0.989,
+  "A1A2_all": 0.415,
+  "A1A2_public": 1.0,
+  "dropped_high_resamples": 0,
+  "line_low_realized_points_raw_refined": [
+   3.005,
+   3.0076
+  ]
+ },
+ "line_fine_low_true_4.69": {
+  "A1_all": 0.785,
+  "A1_public": 1.0,
+  "A1_line": 0.785,
+  "A2_all": 0.989,
+  "A2_public": 1.0,
+  "A2_line": 0.989,
+  "A1A2_all": 0.774,
+  "A1A2_public": 1.0,
+  "dropped_high_resamples": 0,
+  "line_low_realized_points_raw_refined": [
+   4.6644,
+   4.6664
+  ]
+ },
+ "line_fine_low_true_6.0": {
+  "A1_all": 0.937,
+  "A1_public": 1.0,
+  "A1_line": 0.937,
+  "A2_all": 0.989,
+  "A2_public": 1.0,
+  "A2_line": 0.989,
+  "A1A2_all": 0.926,
+  "A1A2_public": 1.0,
+  "dropped_high_resamples": 0,
+  "line_low_realized_points_raw_refined": [
+   5.9671,
+   5.9671
+  ]
+ }
+}

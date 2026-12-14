@@ -1,0 +1,14 @@
+V4 348 0.0 0 0
+flip 1 129 57 70 0 2 0
+original:0/129 off:55/19 oracle:66/63 weak:13/106 loose:34/74 relative:2/126 forward:27/69 reverse:26/75
+flip 0 45 4 40 0 1 0
+original:0/45 off:39/2 oracle:41/4 weak:19/24 loose:29/14 relative:1/44 forward:20/19 reverse:18/20
+flip None 174 61 110 0 3 0
+original:0/174 off:94/21 oracle:107/67 weak:32/130 loose:63/88 relative:3/170 forward:47/88 reverse:44/95
+rejected 110 {'fwd_kill': 60, 'rev_kill': 66, 'both': 22, 'pass30': 110, 'off': 94, 'oracle': 106} min_true [0.02002856 0.02876222 0.04212264 0.0663957  0.23729638]
+control 1 129 0 0 0 0 129
+original:129/0 off:118/0 oracle:129/0 weak:125/0 loose:124/0 relative:127/0 forward:128/0 reverse:126/0
+control 0 45 0 0 0 0 45
+original:45/0 off:45/0 oracle:45/0 weak:45/0 loose:45/0 relative:44/0 forward:44/1 reverse:45/0
+control None 174 0 0 0 0 174
+original:174/0 off:163/0 oracle:174/0 weak:170/0 loose:169/0 relative:171/0 forward:172/1 reverse:171/0

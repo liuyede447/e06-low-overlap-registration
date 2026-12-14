@@ -1,0 +1,50 @@
+{
+ "n": {
+  "dev_hi": 678,
+  "dev_lo": 653
+ },
+ "methods": {
+  "ransac_o3d": {
+   "raw_dev_hi": 80.68,
+   "refined_dev_hi": 84.22,
+   "raw_dev_lo": 13.32,
+   "refined_dev_lo": 15.77,
+   "mean_ms": 43.5
+  },
+  "fgr_o3d": {
+   "raw_dev_hi": 56.19,
+   "refined_dev_hi": 67.26,
+   "raw_dev_lo": 1.23,
+   "refined_dev_lo": 2.91,
+   "mean_ms": 36.6
+  },
+  "sc2pcr_own": {
+   "raw_dev_hi": 94.84,
+   "refined_dev_hi": 95.58,
+   "raw_dev_lo": 53.6,
+   "refined_dev_lo": 55.9,
+   "mean_ms": 58.1
+  },
+  "turbo_IN": {
+   "raw_dev_hi": 94.54,
+   "refined_dev_hi": 95.28,
+   "raw_dev_lo": 51.61,
+   "refined_dev_lo": 53.6,
+   "mean_ms": 56.3
+  },
+  "turbo_MAE": {
+   "raw_dev_hi": 95.28,
+   "refined_dev_hi": 95.87,
+   "raw_dev_lo": 54.67,
+   "refined_dev_lo": 56.36,
+   "mean_ms": 57.4
+  },
+  "turbo_MSE": {
+   "raw_dev_hi": 95.13,
+   "refined_dev_hi": 95.87,
+   "raw_dev_lo": 56.51,
+   "refined_dev_lo": 57.73,
+   "mean_ms": 57.4
+  }
+ }
+}

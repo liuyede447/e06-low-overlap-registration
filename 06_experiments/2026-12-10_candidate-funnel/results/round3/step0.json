@@ -1,0 +1,149 @@
+{
+ "B0": 79.93874425727412,
+ "B0+desc": 79.63246554364471,
+ "pool": 86.21745788667687,
+ "net_rescue": -2,
+ "pass": false,
+ "compare": {
+  "delta_pp": -0.31,
+  "ci95": [
+   -1.53,
+   0.92
+  ],
+  "ci95_scene": [
+   -0.87,
+   0.42
+  ],
+  "without_heads": 0.0,
+  "rescued": 8,
+  "broken": 10
+ },
+ "weights": {
+  "7-scenes-heads": [
+   2.597750714459382,
+   0.9549494592212857,
+   -62.2850852316575,
+   0.8772307721104287
+  ],
+  "analysis-by-synthesis-apt2-kitchen": [
+   2.9615070473083804,
+   1.194612762346411,
+   -78.49907596800924,
+   1.173485043524117
+  ],
+  "bundlefusion-office0_1": [
+   2.804336028999793,
+   1.2140674283607669,
+   -77.24241034370088,
+   1.1311133723020368
+  ],
+  "bundlefusion-office0_2": [
+   3.179133293130269,
+   1.210280885040013,
+   -79.94308307634526,
+   1.1451176292821812
+  ],
+  "bundlefusion-office0_3": [
+   3.197473172220907,
+   1.2577584831780346,
+   -81.07271410392153,
+   1.1773963930729028
+  ],
+  "rgbd-scenes-v2-scene_10": [
+   3.170666591388918,
+   1.220914600611267,
+   -75.41285376478261,
+   1.2152655675568846
+  ],
+  "sun3d-brown_bm_4-brown_bm_4": [
+   2.8402894672077315,
+   1.253607343875776,
+   -79.35575542099761,
+   1.2314735670518562
+  ],
+  "sun3d-harvard_c11-hv_c11_2": [
+   2.9609861281663843,
+   1.127081033161919,
+   -75.92676090338776,
+   1.3982766217998706
+  ]
+ },
+ "desc_prefers_correct": {
+  "B0 wrong": [
+   4,
+   41
+  ],
+  "B0 right": [
+   269,
+   522
+  ]
+ },
+ "89 pairs: desc prefers aligned truth over a wrong B0 choice": [
+  28,
+  84,
+  89
+ ],
+ "mean -ln u of wrong candidates": {
+  "7-scenes-heads": 1.403,
+  "analysis-by-synthesis-apt2-kitchen": 1.538,
+  "bundlefusion-office0_1": 1.497,
+  "bundlefusion-office0_2": 1.596,
+  "bundlefusion-office0_3": 1.577,
+  "rgbd-scenes-v2-scene_10": 1.912,
+  "sun3d-brown_bm_4-brown_bm_4": 1.457,
+  "sun3d-harvard_c11-hv_c11_2": 1.613
+ },
+ "mean -ln u of correct candidates": 2.178,
+ "median n per direction, correct / wrong": [
+  [
+   335.0,
+   317.0
+  ],
+  [
+   76.0,
+   72.0
+  ]
+ ],
+ "by_scene": {
+  "7-scenes-heads": [
+   209,
+   84.69,
+   83.73
+  ],
+  "analysis-by-synthesis-apt2-kitchen": [
+   20,
+   95.0,
+   95.0
+  ],
+  "bundlefusion-office0_1": [
+   83,
+   87.95,
+   87.95
+  ],
+  "bundlefusion-office0_2": [
+   81,
+   82.72,
+   82.72
+  ],
+  "bundlefusion-office0_3": [
+   99,
+   89.9,
+   89.9
+  ],
+  "rgbd-scenes-v2-scene_10": [
+   42,
+   90.48,
+   90.48
+  ],
+  "sun3d-brown_bm_4-brown_bm_4": [
+   75,
+   44.0,
+   45.33
+  ],
+  "sun3d-harvard_c11-hv_c11_2": [
+   44,
+   59.09,
+   56.82
+  ]
+ }
+}

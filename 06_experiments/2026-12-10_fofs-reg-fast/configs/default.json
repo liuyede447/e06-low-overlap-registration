@@ -1,0 +1,92 @@
+{
+  "project_name": "FOFS-Reg",
+  "frozen_on_split": "dev_fpfh (Predator 8 validation scenes, 1331 pairs, zero overlap with test scenes)",
+  "paths": {
+    "dev_fpfh_dir": "./research/04_data/processed/dev_fpfh",
+    "mac_pp_fpfh_dir": "./research/04_data/external/mac_pp",
+    "fcgf_zip": "./research/04_data/external/MAC++/1tok_fcgf_fpfh.zip",
+    "predator_zip": "./research/04_data/external/MAC++/1/1tok_predator.zip",
+    "u3m_zip": "./research/04_data/external/MAC++/U3M.zip"
+  },
+  "descriptor_protocols": {
+    "dev_fpfh": {
+      "max_N": 5000,
+      "subsample_mode": "random_seeded",
+      "tau_length_consis": 0.012,
+      "num_pivot": 2000,
+      "radiu_nms": 0.15,
+      "tau_inlier": 0.10,
+      "re_thresh_deg": 15.0,
+      "te_thresh": 0.30
+    },
+    "fpfh_3dmatch": {
+      "max_N": 7000,
+      "subsample_mode": "first",
+      "tau_length_consis": 0.012,
+      "num_pivot": 2000,
+      "radiu_nms": 0.15,
+      "tau_inlier": 0.10,
+      "re_thresh_deg": 15.0,
+      "te_thresh": 0.30
+    },
+    "fcgf_3dmatch": {
+      "max_N": 6000,
+      "subsample_mode": "first",
+      "tau_length_consis": 0.012,
+      "num_pivot": 2000,
+      "radiu_nms": 0.10,
+      "tau_inlier": 0.10,
+      "re_thresh_deg": 15.0,
+      "te_thresh": 0.30
+    },
+    "predator_3dmatch": {
+      "max_N": 5000,
+      "subsample_mode": "first",
+      "tau_length_consis": 0.012,
+      "num_pivot": 2000,
+      "radiu_nms": 0.10,
+      "tau_inlier": 0.10,
+      "re_thresh_deg": 15.0,
+      "te_thresh": 0.30
+    },
+    "u3m": {
+      "max_N": 5000,
+      "subsample_mode": "first",
+      "tau_len_pr_mult": 1.0,
+      "num_pivot": 2000,
+      "radiu_nms_pr_mult": 5.0,
+      "tau_inlier_pr_mult": 5.0,
+      "re_thresh_deg": 5.0,
+      "te_thresh_pr_mult": 5.0
+    }
+  },
+  "fofs_params": {
+    "num_clique_modes": 48,
+    "num_star_seeds": 24,
+    "star_knn": 18,
+    "irls_steps": 15,
+    "pose_nms_rot_deg": 10.0,
+    "pose_nms_trans_mult": 2.0,
+    "fixed_point_merge_deg": 1.5,
+    "fixed_point_merge_trans_mult": 0.25,
+    "bij_support_gate_ratio": 0.30,
+    "max_surviving_modes": 28,
+    "max_surface_pts": 1200,
+    "tau_surf_mult": 0.75,
+    "tau_occ_mult": 1.50,
+    "r_norm_mult": 3.00,
+    "sigma_norm_mult": 1.00,
+    "r_clear_mult": 3.50,
+    "s_occ_mult": 2.00,
+    "ray_cos_cone": 0.9990,
+    "max_self_occ_rate": 0.08,
+    "lambda_F": 0.20,
+    "lambda_S": 0.04,
+    "alpha_occ": 3.00
+  },
+  "stats": {
+    "seeds": [0, 1, 2, 3, 4],
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 2026
+  }
+}

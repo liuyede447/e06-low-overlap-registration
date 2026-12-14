@@ -1,0 +1,50 @@
+{
+ "n": {
+  "hi": 660,
+  "lo": 653
+ },
+ "methods": {
+  "ransac_o3d": {
+   "raw_hi": 84.85,
+   "refined_hi": 87.12,
+   "raw_lo": 26.95,
+   "refined_lo": 28.79,
+   "mean_ms": 48.7
+  },
+  "fgr_o3d": {
+   "raw_hi": 50.0,
+   "refined_hi": 61.67,
+   "raw_lo": 1.53,
+   "refined_lo": 3.06,
+   "mean_ms": 41.9
+  },
+  "sc2pcr_own": {
+   "raw_hi": 95.45,
+   "refined_hi": 95.76,
+   "raw_lo": 64.17,
+   "refined_lo": 65.39,
+   "mean_ms": 64.6
+  },
+  "turbo_IN": {
+   "raw_hi": 95.15,
+   "refined_hi": 95.45,
+   "raw_lo": 66.62,
+   "refined_lo": 67.23,
+   "mean_ms": 66.2
+  },
+  "turbo_MAE": {
+   "raw_hi": 95.15,
+   "refined_hi": 95.61,
+   "raw_lo": 67.38,
+   "refined_lo": 68.3,
+   "mean_ms": 68.2
+  },
+  "turbo_MSE": {
+   "raw_hi": 95.45,
+   "refined_hi": 95.61,
+   "raw_lo": 64.93,
+   "refined_lo": 66.31,
+   "mean_ms": 68.0
+  }
+ }
+}

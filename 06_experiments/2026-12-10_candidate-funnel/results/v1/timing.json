@@ -1,0 +1,41 @@
+{
+ "split": "V1",
+ "freeze": "a548a0eafdb4d3405e30a9eb44281cc4105e6fe6a04e518e0b8df61632d4569a",
+ "pairs": 1313,
+ "turbo_backend": "C++",
+ "ratio_exact": 1.0684159000788722,
+ "mean_ms": {
+  "turbo": 63.4,
+  "line72": 334.6,
+  "method": 67.7
+ },
+ "median_ms": {
+  "turbo": 63.4,
+  "line72": 316.3,
+  "method": 67.4
+ },
+ "p95_ms": {
+  "turbo": 69.9,
+  "line72": 573.9,
+  "method": 74.4
+ },
+ "ratio_of_means": {
+  "turbo": 1.0,
+  "line72": 5.282,
+  "method": 1.068
+ },
+ "by_n_corr": {
+  "2000-4000": [
+   17,
+   31.9,
+   107.2,
+   50.7
+  ],
+  "4000-5001": [
+   1296,
+   63.8,
+   337.6,
+   67.9
+  ]
+ }
+}

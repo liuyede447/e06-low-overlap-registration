@@ -1,0 +1,50 @@
+{
+ "3DLoMatch/7-scenes-redkitchen": {
+  "pairs": 525,
+  "on_the_clouds": 525,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30": {
+  "pairs": 230,
+  "on_the_clouds": 230,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-hotel_umd-maryland_hotel3": {
+  "pairs": 49,
+  "on_the_clouds": 49,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika": {
+  "pairs": 72,
+  "on_the_clouds": 72,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DMatch/7-scenes-redkitchen": {
+  "pairs": 506,
+  "on_the_clouds": 506,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DMatch/sun3d-home_md-home_md_scan9_2012_sep_30": {
+  "pairs": 208,
+  "on_the_clouds": 0,
+  "median_m": 0.5641406804195244,
+  "max_m": 2.172745766083527
+ },
+ "3DMatch/sun3d-hotel_umd-maryland_hotel3": {
+  "pairs": 54,
+  "on_the_clouds": 0,
+  "median_m": 0.5412606700773983,
+  "max_m": 1.330695011212192
+ },
+ "3DMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika": {
+  "pairs": 77,
+  "on_the_clouds": 0,
+  "median_m": 0.5299736494387534,
+  "max_m": 1.198912039737965
+ }
+}

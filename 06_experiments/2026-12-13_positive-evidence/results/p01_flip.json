@@ -1,0 +1,179 @@
+{
+ "V1": {
+  "pairs": 653,
+  "full_only": 19,
+  "hard_only": 1,
+  "net": 18,
+  "delta_pp": 2.76,
+  "ci95_space": [
+   1.01,
+   4.78
+  ],
+  "net_by_space": {
+   "7-scenes-fire": 1,
+   "bundlefusion-apt0": 1,
+   "bundlefusion-apt2": 0,
+   "bundlefusion-office1": 0,
+   "bundlefusion-office2": 0,
+   "bundlefusion-office3": 0,
+   "rgbd-scenes-v2-1": 7,
+   "rgbd-scenes-v2-3": 0,
+   "sun3d-brown_cogsci_1-brown_cogsci_1": 2,
+   "sun3d-harvard_c3-hv_c3_1": 2,
+   "sun3d-hotel_nips2012": 2,
+   "sun3d-mit_32_d507": -1,
+   "sun3d-mit_46_ted_lab1": 2,
+   "sun3d-mit_76_417": 2,
+   "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": 0
+  },
+  "loso_net_range": [
+   11,
+   19
+  ],
+  "max_single_space_share": 0.389,
+  "criteria": {
+   "ci_lower_gt_0": true,
+   "loso_all_positive": true,
+   "max_share_le_half": true
+  },
+  "verdict": "同信息下评分设计有额外价值（探索性）",
+  "reasons": {
+   "full": {
+    "阈值内软冲突": 10,
+    "截断（边界附近）": 7,
+    "支持/重叠权重差异": 1,
+    "截断": 1
+   },
+   "hard": {
+    "完整打分选了超阈值候选": 1
+   }
+  }
+ },
+ "dev_loso": {
+  "pairs": 653,
+  "full_only": 33,
+  "hard_only": 9,
+  "net": 24,
+  "delta_pp": 3.68,
+  "ci95_space": [
+   -0.41,
+   6.27
+  ],
+  "net_by_space": {
+   "7-scenes-heads": 15,
+   "analysis-by-synthesis-apt2-kitchen": 0,
+   "bundlefusion-office0": 8,
+   "rgbd-scenes-v2-2": -2,
+   "sun3d-brown_bm_4-brown_bm_4": 0,
+   "sun3d-harvard_c11-hv_c11_2": 3
+  },
+  "loso_net_range": [
+   9,
+   26
+  ],
+  "max_single_space_share": 0.625,
+  "reasons": {
+   "full": {
+    "全部未通过阈值": 1,
+    "截断": 7,
+    "阈值内软冲突": 8,
+    "截断（边界附近）": 16,
+    "支持/重叠权重差异": 1
+   },
+   "hard": {
+    "完整打分选了超阈值候选": 5,
+    "完整打分选了超阈值候选（边界附近）": 2,
+    "支持/重叠权重差异": 2
+   }
+  }
+ },
+ "dev_insample": {
+  "pairs": 653,
+  "full_only": 19,
+  "hard_only": 10,
+  "net": 9,
+  "delta_pp": 1.38,
+  "ci95_space": [
+   -1.06,
+   3.28
+  ],
+  "net_by_space": {
+   "7-scenes-heads": 0,
+   "analysis-by-synthesis-apt2-kitchen": 0,
+   "bundlefusion-office0": 8,
+   "rgbd-scenes-v2-2": -2,
+   "sun3d-brown_bm_4-brown_bm_4": 0,
+   "sun3d-harvard_c11-hv_c11_2": 3
+  },
+  "loso_net_range": [
+   1,
+   11
+  ],
+  "max_single_space_share": 0.889,
+  "reasons": {
+   "full": {
+    "阈值内软冲突": 9,
+    "全部未通过阈值": 1,
+    "截断": 3,
+    "截断（边界附近）": 6
+   },
+   "hard": {
+    "完整打分选了超阈值候选": 3,
+    "支持/重叠权重差异": 4,
+    "完整打分选了超阈值候选（边界附近）": 3
+   }
+  }
+ },
+ "identity_with_supplement_v1": {
+  "supplement": [
+   19,
+   1,
+   2.76
+  ],
+  "here": [
+   19,
+   1,
+   2.76
+  ],
+  "same": true
+ },
+ "identity_with_supplement_dev_loso": {
+  "supplement": [
+   33,
+   9
+  ],
+  "here": [
+   33,
+   9
+  ]
+ },
+ "mechanism_H": {
+  "full_only_pooled": 52,
+  "by_reason": {
+   "阈值内软冲突": 18,
+   "截断（边界附近）": 23,
+   "支持/重叠权重差异": 2,
+   "截断": 8,
+   "全部未通过阈值": 1
+  },
+  "soft_share": 0.346,
+  "verdict": "H 否定，机制混合，未定"
+ },
+ "hard_rule": {
+  "threshold_all_dev": 0.02,
+  "weights_all_dev": [
+   4.6269,
+   1.1793
+  ],
+  "loso_thresholds": {
+   "7-scenes-heads": 0.01,
+   "analysis-by-synthesis-apt2-kitchen": 0.02,
+   "bundlefusion-office0_1": 0.02,
+   "bundlefusion-office0_2": 0.02,
+   "bundlefusion-office0_3": 0.02,
+   "rgbd-scenes-v2-scene_10": 0.02,
+   "sun3d-brown_bm_4-brown_bm_4": 0.02,
+   "sun3d-harvard_c11-hv_c11_2": 0.02
+  }
+ }
+}

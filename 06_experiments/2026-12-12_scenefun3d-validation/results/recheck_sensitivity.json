@@ -1,0 +1,19 @@
+{
+ "label changes": {
+  "frozen": 0,
+  "hypergct_raw": 0,
+  "hypergct_refined": 0,
+  "line_raw": 0,
+  "line_refined": 0,
+  "sc2pcr_raw": 0,
+  "sc2pcr_refined": 0,
+  "turbo_IN_raw": 0,
+  "turbo_IN_refined": 0,
+  "turbo_MAE_raw": 0,
+  "turbo_MAE_refined": 0,
+  "turbo_MSE_raw": 0,
+  "turbo_MSE_refined": 0
+ },
+ "rows": 13,
+ "status": "agrees row by row and band by band"
+}

@@ -1,0 +1,19 @@
+{
+ "certificate": "d94ba466e09d36287598c584e6ea1caa2bb0d992c1d66fb3d15ad8e611dfb89a",
+ "hi": {
+  "baseline": 396,
+  "losses": 2,
+  "n": 403,
+  "reseed": 394,
+  "wins": 0
+ },
+ "lo": {
+  "baseline": 562,
+  "losses": 4,
+  "n": 721,
+  "reseed": 562,
+  "wins": 4
+ },
+ "manifest": "2ac316bcc2584397e624b2b7079d00a2c0f47d3f530da039cfbe133bc7d3a0dd",
+ "shift": 7000000
+}

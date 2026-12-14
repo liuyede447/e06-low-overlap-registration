@@ -1,0 +1,39 @@
+{
+ "pairs": 300,
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "load_average_at_start": 0.93,
+ "gpu_processes_at_start": 0,
+ "peak_gb_all_methods_loaded": 1.71,
+ "ms": {
+  "TurboReg": {
+   "median": 54.4,
+   "mean": 45.6,
+   "p95": 61.7
+  },
+  "SC2-PCR": {
+   "median": 44.9,
+   "mean": 41.2,
+   "p95": 57.5
+  },
+  "HyperGCT": {
+   "median": 279.3,
+   "mean": 234.6,
+   "p95": 309.1
+  },
+  "method": {
+   "median": 60.4,
+   "mean": 56.0,
+   "p95": 68.0
+  },
+  "method with trust score": {
+   "median": 240.8,
+   "mean": 235.6,
+   "p95": 272.2
+  },
+  "RegScorer on the 72 poses": {
+   "median": 114.3,
+   "mean": 114.1,
+   "p95": 191.6
+  }
+ }
+}

@@ -1,0 +1,3 @@
+200 direct directional checks and three strict 2% boundary cases passed
+Fallback and stable ties passed
+1280 V2 inverse checks passed

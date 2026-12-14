@@ -1,0 +1,125 @@
+{
+ "dev_lo": 653,
+ "failures": 145,
+ "all": {
+  "n": 145,
+  "median_true_inliers": 23.0,
+  "none_of_the_types": 44.8,
+  "plane_sliding": {
+   "failure": 44.8,
+   "random_wrong": 24.8,
+   "difference_ci95": [
+    11.0,
+    29.0
+   ]
+  },
+  "evidence_tie": {
+   "failure": 4.1,
+   "random_wrong": 0.7,
+   "difference_ci95": [
+    0.0,
+    6.9
+   ]
+  },
+  "clustered": {
+   "failure": 10.3,
+   "random_wrong": 11.0,
+   "difference_ci95": [
+    -6.9,
+    5.5
+   ]
+  },
+  "near_miss": {
+   "failure": 11.7,
+   "random_wrong": 2.1,
+   "difference_ci95": [
+    4.8,
+    15.2
+   ]
+  }
+ },
+ "correct_in_pool": {
+  "n": 27,
+  "median_true_inliers": 56.0,
+  "none_of_the_types": 14.8,
+  "plane_sliding": {
+   "failure": 74.1,
+   "random_wrong": 44.4,
+   "difference_ci95": [
+    14.8,
+    48.1
+   ]
+  },
+  "evidence_tie": {
+   "failure": 7.4,
+   "random_wrong": 0.0,
+   "difference_ci95": [
+    0.0,
+    18.5
+   ]
+  },
+  "clustered": {
+   "failure": 7.4,
+   "random_wrong": 3.7,
+   "difference_ci95": [
+    -7.4,
+    18.5
+   ]
+  },
+  "near_miss": {
+   "failure": 37.0,
+   "random_wrong": 7.4,
+   "difference_ci95": [
+    14.8,
+    48.1
+   ]
+  }
+ },
+ "not_in_pool": {
+  "n": 118,
+  "median_true_inliers": 18.0,
+  "none_of_the_types": 51.7,
+  "plane_sliding": {
+   "failure": 38.1,
+   "random_wrong": 20.3,
+   "difference_ci95": [
+    7.6,
+    28.0
+   ]
+  },
+  "evidence_tie": {
+   "failure": 3.4,
+   "random_wrong": 0.8,
+   "difference_ci95": [
+    -0.8,
+    6.8
+   ]
+  },
+  "clustered": {
+   "failure": 11.0,
+   "random_wrong": 12.7,
+   "difference_ci95": [
+    -8.5,
+    5.1
+   ]
+  },
+  "near_miss": {
+   "failure": 5.9,
+   "random_wrong": 0.8,
+   "difference_ci95": [
+    0.8,
+    10.2
+   ]
+  }
+ },
+ "by_scene": {
+  "7-scenes-heads": 38,
+  "analysis-by-synthesis-apt2-kitchen": 1,
+  "bundlefusion-office0_1": 11,
+  "bundlefusion-office0_2": 16,
+  "bundlefusion-office0_3": 12,
+  "rgbd-scenes-v2-scene_10": 4,
+  "sun3d-brown_bm_4-brown_bm_4": 43,
+  "sun3d-harvard_c11-hv_c11_2": 20
+ }
+}

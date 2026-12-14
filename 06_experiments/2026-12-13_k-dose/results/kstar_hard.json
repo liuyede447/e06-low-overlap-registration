@@ -1,0 +1,166 @@
+{
+ "hard_rule": {
+  "threshold": 0.02,
+  "weights_log_support_log_overlap": [
+   4.6269,
+   1.1793
+  ],
+  "trained_on": "dev_lo 653 pools (round2b)"
+ },
+ "dev_natural": {
+  "pairs": 535,
+  "accuracy_%": {
+   "support": 71.4,
+   "hard": 93.3,
+   "full": 95.0
+  },
+  "support": {
+   "k_star": 136.2,
+   "boot_95": [
+    101.7,
+    279.3
+   ],
+   "loso_range": [
+    115.1,
+    156.4
+   ]
+  },
+  "hard": {
+   "k_star": 57.0,
+   "boot_95": [
+    50.3,
+    58.9
+   ],
+   "loso_range": [
+    56.1,
+    57.7
+   ]
+  },
+  "full": {
+   "k_star": 45.3,
+   "boot_95": [
+    30.7,
+    61.4
+   ],
+   "loso_range": [
+    36.0,
+    54.8
+   ]
+  },
+  "hard_full_intervals_overlap": true,
+  "hard_vs_full_pairs": {
+   "full_only": 19,
+   "hard_only": 10
+  },
+  "weak_band_20_69_accuracy_%": {
+   "support": 38.6,
+   "hard": 85.5,
+   "full": 87.6,
+   "pairs": 145
+  }
+ },
+ "V1_natural": {
+  "pairs": 574,
+  "accuracy_%": {
+   "support": 78.7,
+   "hard": 91.5,
+   "full": 94.6
+  },
+  "support": {
+   "k_star": 109.2,
+   "boot_95": [
+    76.4,
+    151.2
+   ],
+   "loso_range": [
+    86.1,
+    116.0
+   ]
+  },
+  "hard": {
+   "k_star": 65.8,
+   "boot_95": [
+    39.9,
+    109.9
+   ],
+   "loso_range": [
+    49.1,
+    73.3
+   ]
+  },
+  "full": {
+   "k_star": 46.8,
+   "boot_95": [
+    28.1,
+    75.6
+   ],
+   "loso_range": [
+    37.5,
+    52.9
+   ]
+  },
+  "hard_full_intervals_overlap": true,
+  "hard_vs_full_pairs": {
+   "full_only": 19,
+   "hard_only": 1
+  },
+  "weak_band_20_69_accuracy_%": {
+   "support": 52.1,
+   "hard": 84.6,
+   "full": 89.3,
+   "pairs": 169
+  }
+ },
+ "dev_injected": {
+  "pairs": 653,
+  "accuracy_%": {
+   "support": 58.5,
+   "hard": 81.3,
+   "full": 81.5
+  },
+  "support": {
+   "k_star": 131.2,
+   "boot_95": [
+    99.1,
+    258.2
+   ],
+   "loso_range": [
+    112.3,
+    151.9
+   ]
+  },
+  "hard": {
+   "k_star": 63.5,
+   "boot_95": [
+    58.8,
+    67.9
+   ],
+   "loso_range": [
+    62.2,
+    64.5
+   ]
+  },
+  "full": {
+   "k_star": 63.0,
+   "boot_95": [
+    55.5,
+    72.1
+   ],
+   "loso_range": [
+    58.5,
+    69.2
+   ]
+  },
+  "hard_full_intervals_overlap": true,
+  "hard_vs_full_pairs": {
+   "full_only": 22,
+   "hard_only": 21
+  },
+  "weak_band_20_69_accuracy_%": {
+   "support": 27.9,
+   "hard": 75.1,
+   "full": 72.1,
+   "pairs": 201
+  }
+ }
+}

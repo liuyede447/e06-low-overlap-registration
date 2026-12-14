@@ -1,0 +1,881 @@
+{
+ "judgement": {
+  "1_lo_gain_ci_low": 5.666156202143951,
+  "wording_lo_gain_space_ci_low": 5.743635134125,
+  "2_hi_vs_turbo_raw_pp": 3.4848484848484853,
+  "2_hi_vs_turbo_refined_pp": 3.3333333333333335,
+  "3_time_ratio": 1.0684159000788722,
+  "pass": true
+ },
+ "n": {
+  "lo": 653,
+  "hi": 660,
+  "scenes": 33,
+  "spaces": 15
+ },
+ "offline_choice_differs": 0,
+ "method": {
+  "lo": 83.15,
+  "hi": 98.94
+ },
+ "controls": {
+  "turbo_raw": {
+   "lo": 64.93,
+   "hi": 95.45
+  },
+  "turbo_refined": {
+   "lo": 66.31,
+   "hi": 95.61
+  },
+  "svc72_raw": {
+   "lo": 72.74,
+   "hi": 98.03
+  },
+  "svc72_refined": {
+   "lo": 73.2,
+   "hi": 98.18
+  },
+  "line72_raw": {
+   "lo": 73.97,
+   "hi": 98.03
+  },
+  "line72_refined": {
+   "lo": 74.89,
+   "hi": 98.18
+  },
+  "svc_fine_raw": {
+   "lo": 71.21,
+   "hi": 96.82
+  },
+  "svc_fine_refined": {
+   "lo": 71.67,
+   "hi": 97.12
+  },
+  "line_fine_raw": {
+   "lo": 73.97,
+   "hi": 96.82
+  },
+  "line_fine_refined": {
+   "lo": 74.89,
+   "hi": 97.12
+  }
+ },
+ "pool": {
+  "lo": 87.9,
+  "hi": 99.39
+ },
+ "method_minus_line_fine_refined": {
+  "lo": {
+   "delta_pp": 8.27,
+   "ci95": [
+    5.67,
+    10.87
+   ],
+   "ci95_scene": [
+    5.01,
+    11.79
+   ],
+   "rescued": 67,
+   "broken": 13,
+   "ci95_space": [
+    5.74,
+    10.85
+   ]
+  },
+  "hi": {
+   "delta_pp": 1.82,
+   "ci95": [
+    0.76,
+    3.03
+   ],
+   "ci95_scene": [
+    0.45,
+    3.33
+   ],
+   "rescued": 13,
+   "broken": 1,
+   "ci95_space": [
+    0.37,
+    3.57
+   ]
+  }
+ },
+ "method_minus_line72_refined": {
+  "lo": {
+   "delta_pp": 8.27,
+   "ci95": [
+    6.13,
+    10.41
+   ],
+   "ci95_scene": [
+    5.36,
+    11.52
+   ],
+   "rescued": 56,
+   "broken": 2,
+   "ci95_space": [
+    5.05,
+    11.33
+   ]
+  },
+  "hi": {
+   "delta_pp": 0.76,
+   "ci95": [
+    0.0,
+    1.52
+   ],
+   "ci95_scene": [
+    -0.15,
+    1.82
+   ],
+   "rescued": 6,
+   "broken": 1,
+   "ci95_space": [
+    -0.19,
+    1.94
+   ]
+  }
+ },
+ "method_minus_svc_fine_refined": {
+  "lo": {
+   "delta_pp": 11.49,
+   "ci95": [
+    8.88,
+    14.24
+   ],
+   "ci95_scene": [
+    8.03,
+    15.02
+   ],
+   "rescued": 82,
+   "broken": 7,
+   "ci95_space": [
+    8.68,
+    13.85
+   ]
+  },
+  "hi": {
+   "delta_pp": 1.82,
+   "ci95": [
+    0.76,
+    3.03
+   ],
+   "ci95_scene": [
+    0.45,
+    3.33
+   ],
+   "rescued": 13,
+   "broken": 1,
+   "ci95_space": [
+    0.37,
+    3.57
+   ]
+  }
+ },
+ "method_minus_turbo_raw": {
+  "lo": {
+   "delta_pp": 18.22,
+   "ci95": [
+    15.31,
+    21.29
+   ],
+   "ci95_scene": [
+    14.7,
+    22.12
+   ],
+   "rescued": 120,
+   "broken": 1,
+   "ci95_space": [
+    14.44,
+    22.16
+   ]
+  },
+  "hi": {
+   "delta_pp": 3.48,
+   "ci95": [
+    2.12,
+    4.85
+   ],
+   "ci95_scene": [
+    1.52,
+    5.91
+   ],
+   "rescued": 23,
+   "broken": 0,
+   "ci95_space": [
+    0.64,
+    7.64
+   ]
+  }
+ },
+ "method_minus_turbo_refined": {
+  "lo": {
+   "delta_pp": 16.85,
+   "ci95": [
+    14.09,
+    19.75
+   ],
+   "ci95_scene": [
+    13.31,
+    20.67
+   ],
+   "rescued": 111,
+   "broken": 1,
+   "ci95_space": [
+    13.11,
+    21.0
+   ]
+  },
+  "hi": {
+   "delta_pp": 3.33,
+   "ci95": [
+    1.97,
+    4.85
+   ],
+   "ci95_scene": [
+    1.36,
+    5.61
+   ],
+   "rescued": 23,
+   "broken": 1,
+   "ci95_space": [
+    0.61,
+    7.34
+   ]
+  }
+ },
+ "variants": {
+  "eval_1024_points": {
+   "lo": 82.7,
+   "hi": 98.94,
+   "method_minus": {
+    "delta_pp": 0.46,
+    "ci95": [
+     0.0,
+     1.07
+    ],
+    "ci95_scene": [
+     0.0,
+     1.06
+    ],
+    "rescued": 3,
+    "broken": 0,
+    "ci95_space": [
+     0.0,
+     1.06
+    ]
+   }
+  },
+  "A_truncate_first": {
+   "lo": 81.47,
+   "hi": 97.42,
+   "method_minus": {
+    "delta_pp": 1.68,
+    "ci95": [
+     0.61,
+     2.91
+    ],
+    "ci95_scene": [
+     0.15,
+     3.64
+    ],
+    "rescued": 13,
+    "broken": 2,
+    "ci95_space": [
+     0.19,
+     3.87
+    ]
+   }
+  },
+  "C_refine_after_choice": {
+   "lo": 81.16,
+   "hi": 98.79,
+   "method_minus": {
+    "delta_pp": 1.99,
+    "ci95": [
+     0.77,
+     3.37
+    ],
+    "ci95_scene": [
+     0.61,
+     3.94
+    ],
+    "rescued": 15,
+    "broken": 2,
+    "ci95_space": [
+     0.56,
+     3.93
+    ]
+   }
+  },
+  "B_hard_svc_support": {
+   "lo": 77.18,
+   "hi": 97.88,
+   "method_minus": {
+    "delta_pp": 5.97,
+    "ci95": [
+     3.98,
+     8.12
+    ],
+    "ci95_scene": [
+     3.48,
+     8.73
+    ],
+    "rescued": 44,
+    "broken": 5,
+    "ci95_space": [
+     4.24,
+     7.78
+    ]
+   }
+  },
+  "B_hard_svc_support_overlap": {
+   "lo": 79.63,
+   "hi": 98.33,
+   "method_minus": {
+    "delta_pp": 3.52,
+    "ci95": [
+     1.84,
+     5.36
+    ],
+    "ci95_scene": [
+     1.72,
+     5.3
+    ],
+    "rescued": 29,
+    "broken": 6,
+    "ci95_space": [
+     2.32,
+     5.0
+    ]
+   }
+  },
+  "no_overlap": {
+   "lo": 78.41,
+   "hi": 98.48,
+   "method_minus": {
+    "delta_pp": 4.75,
+    "ci95": [
+     2.91,
+     6.58
+    ],
+    "ci95_scene": [
+     2.32,
+     7.5
+    ],
+    "rescued": 35,
+    "broken": 4,
+    "ci95_space": [
+     2.4,
+     7.12
+    ]
+   }
+  },
+  "no_free_space": {
+   "lo": 70.75,
+   "hi": 95.91,
+   "method_minus": {
+    "delta_pp": 12.4,
+    "ci95": [
+     9.95,
+     15.01
+    ],
+    "ci95_scene": [
+     8.88,
+     16.25
+    ],
+    "rescued": 82,
+    "broken": 1,
+    "ci95_space": [
+     8.19,
+     17.97
+    ]
+   }
+  },
+  "support_only": {
+   "lo": 69.22,
+   "hi": 95.45,
+   "method_minus": {
+    "delta_pp": 13.94,
+    "ci95": [
+     11.18,
+     16.69
+    ],
+    "ci95_scene": [
+     10.61,
+     17.61
+    ],
+    "rescued": 92,
+    "broken": 1,
+    "ci95_space": [
+     10.11,
+     18.39
+    ]
+   }
+  }
+ },
+ "other_series_lo": {
+  "n": 300,
+  "scenes": 15,
+  "method": 75.67,
+  "line": 68.0,
+  "method_minus_line": {
+   "delta_pp": 7.67,
+   "ci95": [
+    4.0,
+    11.67
+   ],
+   "ci95_scene": [
+    3.67,
+    12.0
+   ],
+   "rescued": 30,
+   "broken": 7,
+   "ci95_space": [
+    6.25,
+    10.0
+   ]
+  }
+ },
+ "by_scene_lo": {
+  "7-scenes-fire": [
+   20,
+   85.0,
+   85.0,
+   75.0
+  ],
+  "bundlefusion-apt0_1": [
+   20,
+   100.0,
+   90.0,
+   85.0
+  ],
+  "bundlefusion-apt0_2": [
+   20,
+   85.0,
+   80.0,
+   60.0
+  ],
+  "bundlefusion-apt0_3": [
+   20,
+   90.0,
+   75.0,
+   65.0
+  ],
+  "bundlefusion-apt0_4": [
+   20,
+   90.0,
+   80.0,
+   70.0
+  ],
+  "bundlefusion-apt2_1": [
+   20,
+   80.0,
+   75.0,
+   65.0
+  ],
+  "bundlefusion-apt2_2": [
+   20,
+   90.0,
+   75.0,
+   75.0
+  ],
+  "bundlefusion-office1_1": [
+   20,
+   95.0,
+   95.0,
+   80.0
+  ],
+  "bundlefusion-office1_2": [
+   20,
+   95.0,
+   90.0,
+   95.0
+  ],
+  "bundlefusion-office2": [
+   20,
+   95.0,
+   90.0,
+   85.0
+  ],
+  "bundlefusion-office3": [
+   20,
+   95.0,
+   90.0,
+   75.0
+  ],
+  "rgbd-scenes-v2-scene_05": [
+   20,
+   95.0,
+   60.0,
+   60.0
+  ],
+  "rgbd-scenes-v2-scene_06": [
+   20,
+   55.0,
+   60.0,
+   50.0
+  ],
+  "rgbd-scenes-v2-scene_07": [
+   20,
+   85.0,
+   85.0,
+   60.0
+  ],
+  "rgbd-scenes-v2-scene_08": [
+   20,
+   95.0,
+   60.0,
+   45.0
+  ],
+  "rgbd-scenes-v2-scene_13": [
+   13,
+   100.0,
+   100.0,
+   92.3
+  ],
+  "rgbd-scenes-v2-scene_14": [
+   20,
+   100.0,
+   100.0,
+   80.0
+  ],
+  "sun3d-brown_cogsci_1-brown_cogsci_1": [
+   20,
+   50.0,
+   45.0,
+   40.0
+  ],
+  "sun3d-harvard_c3-hv_c3_1": [
+   20,
+   85.0,
+   70.0,
+   45.0
+  ],
+  "sun3d-hotel_nips2012-nips_4_1": [
+   20,
+   55.0,
+   55.0,
+   50.0
+  ],
+  "sun3d-hotel_nips2012-nips_4_2": [
+   20,
+   70.0,
+   55.0,
+   50.0
+  ],
+  "sun3d-mit_32_d507-d507_2_1": [
+   20,
+   40.0,
+   45.0,
+   20.0
+  ],
+  "sun3d-mit_32_d507-d507_2_2": [
+   20,
+   70.0,
+   50.0,
+   35.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_1": [
+   20,
+   70.0,
+   50.0,
+   55.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_2": [
+   20,
+   95.0,
+   95.0,
+   75.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_3": [
+   20,
+   75.0,
+   75.0,
+   70.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_4": [
+   20,
+   80.0,
+   65.0,
+   50.0
+  ],
+  "sun3d-mit_76_417-76-417b_1": [
+   20,
+   100.0,
+   100.0,
+   90.0
+  ],
+  "sun3d-mit_76_417-76-417b_2_1": [
+   20,
+   80.0,
+   75.0,
+   70.0
+  ],
+  "sun3d-mit_76_417-76-417b_3": [
+   20,
+   85.0,
+   85.0,
+   80.0
+  ],
+  "sun3d-mit_76_417-76-417b_4": [
+   20,
+   85.0,
+   70.0,
+   65.0
+  ],
+  "sun3d-mit_76_417-76-417b_5": [
+   20,
+   80.0,
+   70.0,
+   55.0
+  ],
+  "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": [
+   20,
+   100.0,
+   85.0,
+   85.0
+  ]
+ },
+ "by_scene_hi": {
+  "7-scenes-fire": [
+   20,
+   95.0,
+   95.0,
+   95.0
+  ],
+  "bundlefusion-apt0_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "bundlefusion-apt0_2": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "bundlefusion-apt0_3": [
+   20,
+   100.0,
+   95.0,
+   100.0
+  ],
+  "bundlefusion-apt0_4": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "bundlefusion-apt2_1": [
+   20,
+   100.0,
+   95.0,
+   100.0
+  ],
+  "bundlefusion-apt2_2": [
+   20,
+   100.0,
+   90.0,
+   100.0
+  ],
+  "bundlefusion-office1_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "bundlefusion-office1_2": [
+   20,
+   100.0,
+   100.0,
+   95.0
+  ],
+  "bundlefusion-office2": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "bundlefusion-office3": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "rgbd-scenes-v2-scene_05": [
+   20,
+   100.0,
+   95.0,
+   85.0
+  ],
+  "rgbd-scenes-v2-scene_06": [
+   20,
+   100.0,
+   100.0,
+   75.0
+  ],
+  "rgbd-scenes-v2-scene_07": [
+   20,
+   100.0,
+   85.0,
+   90.0
+  ],
+  "rgbd-scenes-v2-scene_08": [
+   20,
+   100.0,
+   100.0,
+   85.0
+  ],
+  "rgbd-scenes-v2-scene_13": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "rgbd-scenes-v2-scene_14": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-brown_cogsci_1-brown_cogsci_1": [
+   20,
+   95.0,
+   80.0,
+   75.0
+  ],
+  "sun3d-harvard_c3-hv_c3_1": [
+   20,
+   100.0,
+   100.0,
+   90.0
+  ],
+  "sun3d-hotel_nips2012-nips_4_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-hotel_nips2012-nips_4_2": [
+   20,
+   85.0,
+   80.0,
+   80.0
+  ],
+  "sun3d-mit_32_d507-d507_2_1": [
+   20,
+   90.0,
+   95.0,
+   80.0
+  ],
+  "sun3d-mit_32_d507-d507_2_2": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_2": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_3": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_46_ted_lab1-ted_lab_2_4": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_76_417-76-417b_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_76_417-76-417b_2_1": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_76_417-76-417b_3": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_76_417-76-417b_4": [
+   20,
+   100.0,
+   95.0,
+   100.0
+  ],
+  "sun3d-mit_76_417-76-417b_5": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": [
+   20,
+   100.0,
+   100.0,
+   100.0
+  ]
+ },
+ "timing": {
+  "split": "V1",
+  "freeze": "a548a0eafdb4d3405e30a9eb44281cc4105e6fe6a04e518e0b8df61632d4569a",
+  "pairs": 1313,
+  "turbo_backend": "C++",
+  "ratio_exact": 1.0684159000788722,
+  "mean_ms": {
+   "turbo": 63.4,
+   "line72": 334.6,
+   "method": 67.7
+  },
+  "median_ms": {
+   "turbo": 63.4,
+   "line72": 316.3,
+   "method": 67.4
+  },
+  "p95_ms": {
+   "turbo": 69.9,
+   "line72": 573.9,
+   "method": 74.4
+  },
+  "ratio_of_means": {
+   "turbo": 1.0,
+   "line72": 5.282,
+   "method": 1.068
+  },
+  "by_n_corr": {
+   "2000-4000": [
+    17,
+    31.9,
+    107.2,
+    50.7
+   ],
+   "4000-5001": [
+    1296,
+    63.8,
+    337.6,
+    67.9
+   ]
+  }
+ }
+}

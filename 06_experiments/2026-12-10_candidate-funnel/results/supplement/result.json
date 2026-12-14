@@ -1,0 +1,195 @@
+{
+ "dev_lo_loso": {
+  "full": {
+   "recall": 77.79,
+   "full_minus": {
+    "delta_pp": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci95_scene": [
+     0.0,
+     0.0
+    ],
+    "without_heads": 0.0,
+    "rescued": 0,
+    "broken": 0
+   }
+  },
+  "no_support": {
+   "recall": 76.72,
+   "full_minus": {
+    "delta_pp": 1.07,
+    "ci95": [
+     -0.61,
+     2.76
+    ],
+    "ci95_scene": [
+     -0.91,
+     3.58
+    ],
+    "without_heads": 2.03,
+    "rescued": 19,
+    "broken": 12
+   }
+  },
+  "hard_same_visibility": {
+   "recall": 74.12,
+   "full_minus": {
+    "delta_pp": 3.68,
+    "ci95": [
+     1.84,
+     5.67
+    ],
+    "ci95_scene": [
+     0.2,
+     5.91
+    ],
+    "without_heads": 2.03,
+    "rescued": 33,
+    "broken": 9
+   }
+  },
+  "overlap_minus_conflict": {
+   "recall": 48.09,
+   "full_minus": {
+    "delta_pp": 29.71,
+    "ci95": [
+     26.19,
+     33.38
+    ],
+    "ci95_scene": [
+     23.86,
+     39.86
+    ],
+    "without_heads": 32.43,
+    "rescued": 197,
+    "broken": 3
+   }
+  }
+ },
+ "v1_lo_post_hoc": {
+  "full": {
+   "recall": 83.15,
+   "full_minus": {
+    "delta_pp": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci95_scene": [
+     0.0,
+     0.0
+    ],
+    "rescued": 0,
+    "broken": 0,
+    "ci95_space": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "no_support": {
+   "recall": 82.24,
+   "full_minus": {
+    "delta_pp": 0.92,
+    "ci95": [
+     -0.77,
+     2.6
+    ],
+    "ci95_scene": [
+     -0.93,
+     2.94
+    ],
+    "rescued": 18,
+    "broken": 12,
+    "ci95_space": [
+     -1.09,
+     2.88
+    ]
+   }
+  },
+  "hard_same_visibility": {
+   "recall": 80.4,
+   "full_minus": {
+    "delta_pp": 2.76,
+    "ci95": [
+     1.53,
+     4.13
+    ],
+    "ci95_scene": [
+     1.06,
+     5.0
+    ],
+    "rescued": 19,
+    "broken": 1,
+    "ci95_space": [
+     1.01,
+     4.78
+    ]
+   }
+  },
+  "overlap_minus_conflict": {
+   "recall": 62.02,
+   "full_minus": {
+    "delta_pp": 21.13,
+    "ci95": [
+     17.92,
+     24.5
+    ],
+    "ci95_scene": [
+     15.48,
+     27.71
+    ],
+    "rescued": 141,
+    "broken": 3,
+    "ci95_space": [
+     14.0,
+     31.9
+    ]
+   }
+  }
+ },
+ "thresholds_loso": {
+  "7-scenes-heads": 0.01,
+  "analysis-by-synthesis-apt2-kitchen": 0.02,
+  "bundlefusion-office0_1": 0.02,
+  "bundlefusion-office0_2": 0.02,
+  "bundlefusion-office0_3": 0.02,
+  "rgbd-scenes-v2-scene_10": 0.02,
+  "sun3d-brown_bm_4-brown_bm_4": 0.02,
+  "sun3d-harvard_c11-hv_c11_2": 0.02
+ },
+ "threshold_all_dev": 0.02,
+ "weight_sensitivity": {
+  "lbij x0.5": {
+   "dev_lo": 78.25,
+   "v1_lo": 83.77
+  },
+  "lbij x2.0": {
+   "dev_lo": 76.72,
+   "v1_lo": 81.47
+  },
+  "lov10 x0.5": {
+   "dev_lo": 77.95,
+   "v1_lo": 83.15
+  },
+  "lov10 x2.0": {
+   "dev_lo": 77.03,
+   "v1_lo": 81.47
+  },
+  "free x0.5": {
+   "dev_lo": 76.11,
+   "v1_lo": 81.47
+  },
+  "free x2.0": {
+   "dev_lo": 78.1,
+   "v1_lo": 83.31
+  },
+  "frozen": {
+   "dev_lo": 77.79,
+   "v1_lo": 83.15
+  }
+ }
+}

@@ -1,0 +1,632 @@
+{
+ "V1": {
+  "pairs": 653,
+  "spaces": 15,
+  "scenes": 33,
+  "scenes_in_3dmatch_train": 33,
+  "k_median": 90.0,
+  "k<20_%": 8.7,
+  "weak_band_20_69_pairs": 199,
+  "k_quartiles": [
+   46.0,
+   90.0,
+   146.0
+  ],
+  "overlap_median": 0.185,
+  "overlap_0.1-0.2_%": 57.6,
+  "source_pairs": {
+   "sun3d": 320,
+   "rgbd-scenes-v2": 113,
+   "bundlefusion": 200,
+   "7": 20
+  },
+  "accuracy_%": {
+   "full": 83.15,
+   "line_raw": 73.97,
+   "line_refined": 74.89,
+   "hard": 80.4,
+   "pool": 87.9
+  },
+  "full_minus_line_refined": {
+   "delta_pp": 8.27,
+   "better": 67,
+   "worse": 13,
+   "ci95_space": [
+    5.74,
+    10.85
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 57,
+     "delta_pp": 5.26
+    },
+    "20-69": {
+     "pairs": 199,
+     "delta_pp": 14.07
+    },
+    ">=70": {
+     "pairs": 397,
+     "delta_pp": 5.79
+    }
+   },
+   "by_space": {
+    "7-scenes-fire": [
+     20,
+     0
+    ],
+    "bundlefusion-apt0": [
+     80,
+     8
+    ],
+    "bundlefusion-apt2": [
+     40,
+     4
+    ],
+    "bundlefusion-office1": [
+     40,
+     1
+    ],
+    "bundlefusion-office2": [
+     20,
+     1
+    ],
+    "bundlefusion-office3": [
+     20,
+     1
+    ],
+    "rgbd-scenes-v2-1": [
+     80,
+     13
+    ],
+    "rgbd-scenes-v2-3": [
+     33,
+     0
+    ],
+    "sun3d-brown_cogsci_1-brown_cogsci_1": [
+     20,
+     1
+    ],
+    "sun3d-harvard_c3-hv_c3_1": [
+     20,
+     3
+    ],
+    "sun3d-hotel_nips2012": [
+     40,
+     3
+    ],
+    "sun3d-mit_32_d507": [
+     40,
+     3
+    ],
+    "sun3d-mit_46_ted_lab1": [
+     80,
+     7
+    ],
+    "sun3d-mit_76_417": [
+     100,
+     6
+    ],
+    "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": [
+     20,
+     3
+    ]
+   }
+  },
+  "full_minus_line_raw": {
+   "delta_pp": 9.19,
+   "better": 73,
+   "worse": 13,
+   "ci95_space": [
+    6.55,
+    11.81
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 57,
+     "delta_pp": 5.26
+    },
+    "20-69": {
+     "pairs": 199,
+     "delta_pp": 16.08
+    },
+    ">=70": {
+     "pairs": 397,
+     "delta_pp": 6.3
+    }
+   },
+   "by_space": {
+    "7-scenes-fire": [
+     20,
+     1
+    ],
+    "bundlefusion-apt0": [
+     80,
+     10
+    ],
+    "bundlefusion-apt2": [
+     40,
+     4
+    ],
+    "bundlefusion-office1": [
+     40,
+     1
+    ],
+    "bundlefusion-office2": [
+     20,
+     1
+    ],
+    "bundlefusion-office3": [
+     20,
+     1
+    ],
+    "rgbd-scenes-v2-1": [
+     80,
+     13
+    ],
+    "rgbd-scenes-v2-3": [
+     33,
+     0
+    ],
+    "sun3d-brown_cogsci_1-brown_cogsci_1": [
+     20,
+     2
+    ],
+    "sun3d-harvard_c3-hv_c3_1": [
+     20,
+     4
+    ],
+    "sun3d-hotel_nips2012": [
+     40,
+     3
+    ],
+    "sun3d-mit_32_d507": [
+     40,
+     3
+    ],
+    "sun3d-mit_46_ted_lab1": [
+     80,
+     8
+    ],
+    "sun3d-mit_76_417": [
+     100,
+     6
+    ],
+    "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": [
+     20,
+     3
+    ]
+   }
+  },
+  "full_minus_hard": {
+   "delta_pp": 2.76,
+   "better": 19,
+   "worse": 1,
+   "ci95_space": [
+    1.01,
+    4.78
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 57,
+     "delta_pp": 3.51
+    },
+    "20-69": {
+     "pairs": 199,
+     "delta_pp": 4.02
+    },
+    ">=70": {
+     "pairs": 397,
+     "delta_pp": 2.02
+    }
+   },
+   "by_space": {
+    "7-scenes-fire": [
+     20,
+     1
+    ],
+    "bundlefusion-apt0": [
+     80,
+     1
+    ],
+    "bundlefusion-apt2": [
+     40,
+     0
+    ],
+    "bundlefusion-office1": [
+     40,
+     0
+    ],
+    "bundlefusion-office2": [
+     20,
+     0
+    ],
+    "bundlefusion-office3": [
+     20,
+     0
+    ],
+    "rgbd-scenes-v2-1": [
+     80,
+     7
+    ],
+    "rgbd-scenes-v2-3": [
+     33,
+     0
+    ],
+    "sun3d-brown_cogsci_1-brown_cogsci_1": [
+     20,
+     2
+    ],
+    "sun3d-harvard_c3-hv_c3_1": [
+     20,
+     2
+    ],
+    "sun3d-hotel_nips2012": [
+     40,
+     2
+    ],
+    "sun3d-mit_32_d507": [
+     40,
+     -1
+    ],
+    "sun3d-mit_46_ted_lab1": [
+     80,
+     2
+    ],
+    "sun3d-mit_76_417": [
+     100,
+     2
+    ],
+    "sun3d-mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": [
+     20,
+     0
+    ]
+   }
+  }
+ },
+ "V2": {
+  "pairs": 640,
+  "spaces": 15,
+  "scenes": 32,
+  "scenes_in_3dmatch_train": 32,
+  "k_median": 82.0,
+  "k<20_%": 11.7,
+  "weak_band_20_69_pairs": 206,
+  "k_quartiles": [
+   35.0,
+   82.0,
+   145.0
+  ],
+  "overlap_median": 0.18,
+  "overlap_0.1-0.2_%": 60.9,
+  "source_pairs": {
+   "sun3d": 280,
+   "7": 80,
+   "rgbd-scenes-v2": 80,
+   "bundlefusion": 120,
+   "analysis-by-synthesis": 80
+  },
+  "accuracy_%": {
+   "full": 72.66,
+   "line_raw": 67.66,
+   "line_refined": 67.97,
+   "hard": 71.56,
+   "pool": 79.06
+  },
+  "full_minus_line_refined": {
+   "delta_pp": 4.69,
+   "better": 50,
+   "worse": 20,
+   "ci95_space": [
+    -0.92,
+    11.09
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 75,
+     "delta_pp": -1.33
+    },
+    "20-69": {
+     "pairs": 206,
+     "delta_pp": 10.19
+    },
+    ">=70": {
+     "pairs": 359,
+     "delta_pp": 2.79
+    }
+   },
+   "by_space": {
+    "7-scenes-chess": [
+     20,
+     -1
+    ],
+    "7-scenes-office": [
+     20,
+     0
+    ],
+    "7-scenes-pumpkin": [
+     20,
+     0
+    ],
+    "7-scenes-stairs": [
+     20,
+     -1
+    ],
+    "analysis-by-synthesis-apt1": [
+     40,
+     2
+    ],
+    "analysis-by-synthesis-office2": [
+     40,
+     2
+    ],
+    "bundlefusion-apt1": [
+     80,
+     7
+    ],
+    "bundlefusion-copyroom": [
+     40,
+     1
+    ],
+    "rgbd-scenes-v2-0": [
+     80,
+     -6
+    ],
+    "sun3d-brown_cs": [
+     60,
+     1
+    ],
+    "sun3d-harvard_c5-hv_c5_1": [
+     20,
+     1
+    ],
+    "sun3d-harvard_c6-hv_c6_1": [
+     20,
+     1
+    ],
+    "sun3d-harvard_c8-hv_c8_3": [
+     20,
+     1
+    ],
+    "sun3d-hotel_sf": [
+     80,
+     1
+    ],
+    "sun3d-mit_w20_athena": [
+     80,
+     21
+    ]
+   }
+  },
+  "full_minus_line_raw": {
+   "delta_pp": 5.0,
+   "better": 54,
+   "worse": 22,
+   "ci95_space": [
+    -0.67,
+    11.22
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 75,
+     "delta_pp": -2.67
+    },
+    "20-69": {
+     "pairs": 206,
+     "delta_pp": 11.17
+    },
+    ">=70": {
+     "pairs": 359,
+     "delta_pp": 3.06
+    }
+   },
+   "by_space": {
+    "7-scenes-chess": [
+     20,
+     -1
+    ],
+    "7-scenes-office": [
+     20,
+     0
+    ],
+    "7-scenes-pumpkin": [
+     20,
+     0
+    ],
+    "7-scenes-stairs": [
+     20,
+     -1
+    ],
+    "analysis-by-synthesis-apt1": [
+     40,
+     2
+    ],
+    "analysis-by-synthesis-office2": [
+     40,
+     3
+    ],
+    "bundlefusion-apt1": [
+     80,
+     7
+    ],
+    "bundlefusion-copyroom": [
+     40,
+     3
+    ],
+    "rgbd-scenes-v2-0": [
+     80,
+     -6
+    ],
+    "sun3d-brown_cs": [
+     60,
+     1
+    ],
+    "sun3d-harvard_c5-hv_c5_1": [
+     20,
+     1
+    ],
+    "sun3d-harvard_c6-hv_c6_1": [
+     20,
+     0
+    ],
+    "sun3d-harvard_c8-hv_c8_3": [
+     20,
+     1
+    ],
+    "sun3d-hotel_sf": [
+     80,
+     1
+    ],
+    "sun3d-mit_w20_athena": [
+     80,
+     21
+    ]
+   }
+  },
+  "full_minus_hard": {
+   "delta_pp": 1.09,
+   "better": 15,
+   "worse": 8,
+   "ci95_space": [
+    -1.62,
+    3.21
+   ],
+   "by_k_band": {
+    "k<20": {
+     "pairs": 75,
+     "delta_pp": 0.0
+    },
+    "20-69": {
+     "pairs": 206,
+     "delta_pp": 4.37
+    },
+    ">=70": {
+     "pairs": 359,
+     "delta_pp": -0.56
+    }
+   },
+   "by_space": {
+    "7-scenes-chess": [
+     20,
+     0
+    ],
+    "7-scenes-office": [
+     20,
+     0
+    ],
+    "7-scenes-pumpkin": [
+     20,
+     0
+    ],
+    "7-scenes-stairs": [
+     20,
+     2
+    ],
+    "analysis-by-synthesis-apt1": [
+     40,
+     1
+    ],
+    "analysis-by-synthesis-office2": [
+     40,
+     0
+    ],
+    "bundlefusion-apt1": [
+     80,
+     3
+    ],
+    "bundlefusion-copyroom": [
+     40,
+     -1
+    ],
+    "rgbd-scenes-v2-0": [
+     80,
+     -6
+    ],
+    "sun3d-brown_cs": [
+     60,
+     1
+    ],
+    "sun3d-harvard_c5-hv_c5_1": [
+     20,
+     2
+    ],
+    "sun3d-harvard_c6-hv_c6_1": [
+     20,
+     0
+    ],
+    "sun3d-harvard_c8-hv_c8_3": [
+     20,
+     0
+    ],
+    "sun3d-hotel_sf": [
+     80,
+     2
+    ],
+    "sun3d-mit_w20_athena": [
+     80,
+     3
+    ]
+   }
+  },
+  "full_minus_regscorer_same_pool": {
+   "all": -3.59,
+   "scenes_in_train": [
+    640,
+    -3.59
+   ],
+   "scenes_not_in_train": [
+    0,
+    null
+   ]
+  }
+ },
+ "judgement": {
+  "line_refined": {
+   "V1_minus_V2_delta_pp": 3.58,
+   "ci95": [
+    -2.59,
+    8.57
+   ],
+   "1_effect": "与 V2 功效不足一致，不支持效应消失",
+   "2_V2_standardised_to_V1_k_mix": 4.69,
+   "V1_ci": [
+    5.74,
+    10.85
+   ],
+   "2_composition": "k 构成不能解释",
+   "3_power_V2_to_detect_V1_effect": 0.77,
+   "3_power": "V2 功效不足以检出 V1 大小的效应"
+  },
+  "line_raw": {
+   "V1_minus_V2_delta_pp": 4.19,
+   "ci95": [
+    -2.23,
+    9.87
+   ],
+   "1_effect": "与 V2 功效不足一致，不支持效应消失",
+   "2_V2_standardised_to_V1_k_mix": 5.03,
+   "V1_ci": [
+    6.55,
+    11.81
+   ],
+   "2_composition": "k 构成不能解释",
+   "3_power_V2_to_detect_V1_effect": 0.858,
+   "3_power": "V2 功效足够"
+  },
+  "hard": {
+   "V1_minus_V2_delta_pp": 1.67,
+   "ci95": [
+    -1.15,
+    4.97
+   ],
+   "1_effect": "与 V2 功效不足一致，不支持效应消失",
+   "2_V2_standardised_to_V1_k_mix": 0.99,
+   "V1_ci": [
+    1.01,
+    4.78
+   ],
+   "2_composition": "k 构成不能解释",
+   "3_power_V2_to_detect_V1_effect": 0.61,
+   "3_power": "V2 功效不足以检出 V1 大小的效应"
+  }
+ }
+}

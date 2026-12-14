@@ -1,0 +1,468 @@
+{
+ "n": 653,
+ "hit_rate": {
+  "A_genuine": {
+   "coarse": 86.98,
+   "fine": 87.6,
+   "decoy_haar_coarse": 8.39,
+   "decoy_axis_coarse": 11.73,
+   "decoy_haar_fine": 5.64,
+   "decoy_axis_fine": 8.27
+  },
+  "A_turbo_genuine": {
+   "coarse": 88.67,
+   "fine": 87.6,
+   "decoy_haar_coarse": 7.87,
+   "decoy_axis_coarse": 11.26,
+   "decoy_haar_fine": 5.28,
+   "decoy_axis_fine": 7.88
+  },
+  "A_clique": {
+   "coarse": 86.98,
+   "fine": 87.9,
+   "decoy_haar_coarse": 8.54,
+   "decoy_axis_coarse": 11.97,
+   "decoy_haar_fine": 5.77,
+   "decoy_axis_fine": 8.5
+  },
+  "A_star": {
+   "coarse": 56.2,
+   "fine": 59.88,
+   "decoy_haar_coarse": 0.18,
+   "decoy_axis_coarse": 0.31,
+   "decoy_haar_fine": 0.16,
+   "decoy_axis_fine": 0.3
+  },
+  "A_all": {
+   "coarse": 86.98,
+   "fine": 88.06,
+   "decoy_haar_coarse": 8.58,
+   "decoy_axis_coarse": 12.02,
+   "decoy_haar_fine": 5.8,
+   "decoy_axis_fine": 8.57
+  },
+  "A_turbo": {
+   "coarse": 89.13,
+   "fine": 89.28,
+   "decoy_haar_coarse": 9.75,
+   "decoy_axis_coarse": 13.87,
+   "decoy_haar_fine": 7.18,
+   "decoy_axis_fine": 10.64
+  },
+  "B_top512": {
+   "coarse": 75.04,
+   "fine": 73.66,
+   "decoy_haar_coarse": 0.4,
+   "decoy_axis_coarse": 0.87,
+   "decoy_haar_fine": 0.28,
+   "decoy_axis_fine": 0.47
+  },
+  "C_nms48": {
+   "coarse": 72.43,
+   "fine": 71.21,
+   "decoy_haar_coarse": 0.14,
+   "decoy_axis_coarse": 0.36,
+   "decoy_haar_fine": 0.09,
+   "decoy_axis_fine": 0.18
+  },
+  "C_pool72": {
+   "coarse": 73.66,
+   "fine": 73.05,
+   "decoy_haar_coarse": 0.28,
+   "decoy_axis_coarse": 0.64,
+   "decoy_haar_fine": 0.21,
+   "decoy_axis_fine": 0.43
+  },
+  "R1_rand512": {
+   "coarse": 79.17,
+   "fine": 81.16,
+   "decoy_haar_coarse": 2.17,
+   "decoy_axis_coarse": 3.6,
+   "decoy_haar_fine": 1.63,
+   "decoy_axis_fine": 2.59
+  },
+  "R1_rand48": {
+   "coarse": 59.42,
+   "fine": 68.15,
+   "decoy_haar_coarse": 0.28,
+   "decoy_axis_coarse": 0.54,
+   "decoy_haar_fine": 0.2,
+   "decoy_axis_fine": 0.47
+  },
+  "R2_rand_nms48": {
+   "coarse": 59.88,
+   "fine": 68.91,
+   "decoy_haar_coarse": 0.34,
+   "decoy_axis_coarse": 0.64,
+   "decoy_haar_fine": 0.24,
+   "decoy_axis_fine": 0.54
+  },
+  "C'_nms48": {
+   "coarse": 75.04,
+   "fine": 74.12,
+   "decoy_haar_coarse": 0.19,
+   "decoy_axis_coarse": 0.6,
+   "decoy_haar_fine": 0.13,
+   "decoy_axis_fine": 0.24
+  },
+  "C'_nms128": {
+   "coarse": 79.17,
+   "fine": 77.95,
+   "decoy_haar_coarse": 0.62,
+   "decoy_axis_coarse": 1.48,
+   "decoy_haar_fine": 0.42,
+   "decoy_axis_fine": 0.71
+  },
+  "C'_nms256": {
+   "coarse": 82.24,
+   "fine": 81.32,
+   "decoy_haar_coarse": 1.29,
+   "decoy_axis_coarse": 2.58,
+   "decoy_haar_fine": 0.87,
+   "decoy_axis_fine": 1.36
+  },
+  "C'_nms512": {
+   "coarse": 84.69,
+   "fine": 83.0,
+   "decoy_haar_coarse": 2.72,
+   "decoy_axis_coarse": 4.87,
+   "decoy_haar_fine": 1.72,
+   "decoy_axis_fine": 2.98
+  },
+  "C'_nms1024": {
+   "coarse": 85.45,
+   "fine": 85.15,
+   "decoy_haar_coarse": 5.21,
+   "decoy_axis_coarse": 8.17,
+   "decoy_haar_fine": 3.58,
+   "decoy_axis_fine": 5.44
+  }
+ },
+ "final_rr": {
+  "pool72": {
+   "bij": 57.12,
+   "bij_svc": 64.17,
+   "det_svc": 67.08
+  },
+  "fine72": {
+   "bij": 57.12,
+   "bij_svc": 66.16,
+   "det_svc": 70.29
+  },
+  "fine256": {
+   "bij": 57.12,
+   "bij_svc": 66.16,
+   "det_svc": 70.44
+  },
+  "all": {
+   "bij": 57.12,
+   "bij_svc": 66.62,
+   "det_svc": 71.06
+  },
+  "pool72+gt": {
+   "bij": 57.27,
+   "bij_svc": 71.67,
+   "det_svc": 79.48
+  },
+  "all+gt": {
+   "bij": 57.12,
+   "bij_svc": 67.23,
+   "det_svc": 72.43
+  }
+ },
+ "vs_pool72": {
+  "fine72": {
+   "bij": {
+    "delta_pp": 0.0,
+    "ci95_scene": [
+     -0.49,
+     0.43
+    ],
+    "first200": -0.5,
+    "rest": 0.22,
+    "ci95": [
+     -0.92,
+     0.92
+    ],
+    "without_heads": 0.0,
+    "rescued": 4,
+    "broken": 4
+   },
+   "bij_svc": {
+    "delta_pp": 1.99,
+    "ci95_scene": [
+     -0.31,
+     7.46
+    ],
+    "first200": 2.5,
+    "rest": 1.77,
+    "ci95": [
+     0.31,
+     3.68
+    ],
+    "without_heads": 3.15,
+    "rescued": 22,
+    "broken": 9
+   },
+   "det_svc": {
+    "delta_pp": 3.22,
+    "ci95_scene": [
+     0.74,
+     7.94
+    ],
+    "first200": 5.0,
+    "rest": 2.43,
+    "ci95": [
+     1.38,
+     5.21
+    ],
+    "without_heads": 3.6,
+    "rescued": 32,
+    "broken": 11
+   }
+  },
+  "fine256": {
+   "bij": {
+    "delta_pp": 0.0,
+    "ci95_scene": [
+     -0.49,
+     0.43
+    ],
+    "first200": -0.5,
+    "rest": 0.22,
+    "ci95": [
+     -0.92,
+     0.92
+    ],
+    "without_heads": 0.0,
+    "rescued": 4,
+    "broken": 4
+   },
+   "bij_svc": {
+    "delta_pp": 1.99,
+    "ci95_scene": [
+     -0.38,
+     7.46
+    ],
+    "first200": 2.5,
+    "rest": 1.77,
+    "ci95": [
+     0.31,
+     3.83
+    ],
+    "without_heads": 3.15,
+    "rescued": 23,
+    "broken": 10
+   },
+   "det_svc": {
+    "delta_pp": 3.37,
+    "ci95_scene": [
+     0.47,
+     7.77
+    ],
+    "first200": 5.5,
+    "rest": 2.43,
+    "ci95": [
+     1.38,
+     5.51
+    ],
+    "without_heads": 3.38,
+    "rescued": 35,
+    "broken": 13
+   }
+  },
+  "all": {
+   "bij": {
+    "delta_pp": 0.0,
+    "ci95_scene": [
+     -0.49,
+     0.43
+    ],
+    "first200": -0.5,
+    "rest": 0.22,
+    "ci95": [
+     -0.92,
+     0.92
+    ],
+    "without_heads": 0.0,
+    "rescued": 4,
+    "broken": 4
+   },
+   "bij_svc": {
+    "delta_pp": 2.45,
+    "ci95_scene": [
+     0.22,
+     7.91
+    ],
+    "first200": 2.0,
+    "rest": 2.65,
+    "ci95": [
+     0.92,
+     4.13
+    ],
+    "without_heads": 3.83,
+    "rescued": 23,
+    "broken": 7
+   },
+   "det_svc": {
+    "delta_pp": 3.98,
+    "ci95_scene": [
+     1.35,
+     9.52
+    ],
+    "first200": 4.5,
+    "rest": 3.75,
+    "ci95": [
+     1.84,
+     6.13
+    ],
+    "without_heads": 5.41,
+    "rescued": 39,
+    "broken": 13
+   }
+  },
+  "pool72+gt": {
+   "bij": {
+    "delta_pp": 0.15,
+    "ci95_scene": [
+     0.0,
+     0.33
+    ],
+    "first200": 0.0,
+    "rest": 0.22,
+    "ci95": [
+     0.0,
+     0.46
+    ],
+    "without_heads": 0.0,
+    "rescued": 1,
+    "broken": 0
+   },
+   "bij_svc": {
+    "delta_pp": 7.5,
+    "ci95_scene": [
+     2.92,
+     17.47
+    ],
+    "first200": 7.0,
+    "rest": 7.73,
+    "ci95": [
+     5.51,
+     9.49
+    ],
+    "without_heads": 10.36,
+    "rescued": 49,
+    "broken": 0
+   },
+   "det_svc": {
+    "delta_pp": 12.4,
+    "ci95_scene": [
+     7.95,
+     21.64
+    ],
+    "first200": 14.5,
+    "rest": 11.48,
+    "ci95": [
+     9.95,
+     15.01
+    ],
+    "without_heads": 15.32,
+    "rescued": 81,
+    "broken": 0
+   }
+  },
+  "all+gt": {
+   "bij": {
+    "delta_pp": 0.0,
+    "ci95_scene": [
+     -0.49,
+     0.43
+    ],
+    "first200": -0.5,
+    "rest": 0.22,
+    "ci95": [
+     -0.92,
+     0.92
+    ],
+    "without_heads": 0.0,
+    "rescued": 4,
+    "broken": 4
+   },
+   "bij_svc": {
+    "delta_pp": 3.06,
+    "ci95_scene": [
+     0.44,
+     9.13
+    ],
+    "first200": 2.5,
+    "rest": 3.31,
+    "ci95": [
+     1.38,
+     4.9
+    ],
+    "without_heads": 4.73,
+    "rescued": 27,
+    "broken": 7
+   },
+   "det_svc": {
+    "delta_pp": 5.36,
+    "ci95_scene": [
+     2.3,
+     11.63
+    ],
+    "first200": 5.5,
+    "rest": 5.3,
+    "ci95": [
+     3.06,
+     7.66
+    ],
+    "without_heads": 7.21,
+    "rescued": 48,
+    "broken": 13
+   }
+  }
+ },
+ "gt_picked": {
+  "pool72+gt": {
+   "bij": 6.58,
+   "bij_svc": 17.0,
+   "det_svc": 24.96
+  },
+  "all+gt": {
+   "bij": 1.84,
+   "bij_svc": 3.06,
+   "det_svc": 7.96
+  }
+ },
+ "capped": {
+  "pool72": 0.46,
+  "fine72": 7.35,
+  "fine256": 30.93,
+  "all": 63.09,
+  "pool72+gt": 0.92,
+  "all+gt": 63.25
+ },
+ "median_genuine": 4000.0,
+ "hit_rate_rest453": {
+  "A_genuine": 88.08,
+  "A_turbo_genuine": 87.86,
+  "A_clique": 88.52,
+  "A_star": 60.49,
+  "A_all": 88.74,
+  "A_turbo": 89.62,
+  "B_top512": 73.51,
+  "C_nms48": 71.08,
+  "C_pool72": 73.51,
+  "R1_rand512": 81.68,
+  "R1_rand48": 68.21,
+  "R2_rand_nms48": 68.65,
+  "C'_nms48": 74.17,
+  "C'_nms128": 78.37,
+  "C'_nms256": 81.9,
+  "C'_nms512": 83.22,
+  "C'_nms1024": 85.65
+ },
+ "gt_refined_ok": 89.43,
+ "gt_beats_wrong_bij": 55.28,
+ "median_modes": 1596.0
+}

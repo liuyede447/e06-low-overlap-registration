@@ -1,0 +1,134 @@
+{
+ "what": "power of full minus same-pool SVC-style hard threshold, V4 low overlap, verdict line: scene-cluster 95% lower bound > 0",
+ "v4_low_pairs": 721,
+ "v4_scenes": 42,
+ "sims": 1000,
+ "boot": 2000,
+ "seed": 20261213,
+ "weak_stratum_k": [
+  20,
+  70
+ ],
+ "sources": {
+  "dev": {
+   "history": {
+    "pairs": 653,
+    "full_only": 19,
+    "hard_only": 10,
+    "discordant_share": 0.0444,
+    "delta_points": 1.38,
+    "weak_pairs": 201,
+    "weak_full_only": 11,
+    "weak_hard_only": 8
+   },
+   "all_low": {
+    "ci_lower_gt_0": 0.151,
+    "mcnemar_p_lt_0.05": 0.198,
+    "both": 0.145,
+    "empty": 0,
+    "mean_delta_points": 0.83,
+    "mean_pairs": 721.0,
+    "mc_se_max": 0.0158
+   },
+   "weak_stratum": {
+    "ci_lower_gt_0": 0.031,
+    "mcnemar_p_lt_0.05": 0.025,
+    "both": 0.022,
+    "empty": 0,
+    "mean_delta_points": -0.03,
+    "mean_pairs": 205.8,
+    "mc_se_max": 0.0158
+   }
+  },
+  "V1": {
+   "history": {
+    "pairs": 653,
+    "full_only": 19,
+    "hard_only": 1,
+    "discordant_share": 0.0306,
+    "delta_points": 2.76,
+    "weak_pairs": 199,
+    "weak_full_only": 9,
+    "weak_hard_only": 1
+   },
+   "all_low": {
+    "ci_lower_gt_0": 0.97,
+    "mcnemar_p_lt_0.05": 0.987,
+    "both": 0.97,
+    "empty": 0,
+    "mean_delta_points": 2.82,
+    "mean_pairs": 721.0,
+    "mc_se_max": 0.0158
+   },
+   "weak_stratum": {
+    "ci_lower_gt_0": 0.603,
+    "mcnemar_p_lt_0.05": 0.592,
+    "both": 0.555,
+    "empty": 0,
+    "mean_delta_points": 3.6,
+    "mean_pairs": 213.9,
+    "mc_se_max": 0.0158
+   }
+  },
+  "V2": {
+   "history": {
+    "pairs": 640,
+    "full_only": 15,
+    "hard_only": 8,
+    "discordant_share": 0.0359,
+    "delta_points": 1.09,
+    "weak_pairs": 206,
+    "weak_full_only": 11,
+    "weak_hard_only": 2
+   },
+   "all_low": {
+    "ci_lower_gt_0": 0.436,
+    "mcnemar_p_lt_0.05": 0.589,
+    "both": 0.435,
+    "empty": 0,
+    "mean_delta_points": 1.61,
+    "mean_pairs": 721.0,
+    "mc_se_max": 0.0158
+   },
+   "weak_stratum": {
+    "ci_lower_gt_0": 0.712,
+    "mcnemar_p_lt_0.05": 0.789,
+    "both": 0.702,
+    "empty": 0,
+    "mean_delta_points": 4.95,
+    "mean_pairs": 245.9,
+    "mc_se_max": 0.0158
+   }
+  },
+  "pooled": {
+   "history": {
+    "pairs": 1946,
+    "full_only": 53,
+    "hard_only": 19,
+    "discordant_share": 0.037,
+    "delta_points": 1.75,
+    "weak_pairs": 606,
+    "weak_full_only": 31,
+    "weak_hard_only": 11
+   },
+   "all_low": {
+    "ci_lower_gt_0": 0.647,
+    "mcnemar_p_lt_0.05": 0.754,
+    "both": 0.646,
+    "empty": 0,
+    "mean_delta_points": 2.02,
+    "mean_pairs": 721.0,
+    "mc_se_max": 0.0158
+   },
+   "weak_stratum": {
+    "ci_lower_gt_0": 0.458,
+    "mcnemar_p_lt_0.05": 0.504,
+    "both": 0.428,
+    "empty": 0,
+    "mean_delta_points": 3.63,
+    "mean_pairs": 227.0,
+    "mc_se_max": 0.0158
+   }
+  }
+ }
+}

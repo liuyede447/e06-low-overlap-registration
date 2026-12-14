@@ -1,0 +1,50 @@
+{
+ "3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1": {
+  "pairs": 289,
+  "on_the_clouds": 289,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-hotel_uc-scan3": {
+  "pairs": 218,
+  "on_the_clouds": 218,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-hotel_umd-maryland_hotel1": {
+  "pairs": 158,
+  "on_the_clouds": 158,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2": {
+  "pairs": 240,
+  "on_the_clouds": 240,
+  "median_m": 0.0,
+  "max_m": 0.0
+ },
+ "3DMatch/sun3d-home_at-home_at_scan1_2013_jan_1": {
+  "pairs": 156,
+  "on_the_clouds": 0,
+  "median_m": 0.45380134872402733,
+  "max_m": 1.6011908597508526
+ },
+ "3DMatch/sun3d-hotel_uc-scan3": {
+  "pairs": 226,
+  "on_the_clouds": 0,
+  "median_m": 0.4076908866543605,
+  "max_m": 1.1899908062963487
+ },
+ "3DMatch/sun3d-hotel_umd-maryland_hotel1": {
+  "pairs": 104,
+  "on_the_clouds": 0,
+  "median_m": 0.4049087536080066,
+  "max_m": 1.181634418763565
+ },
+ "3DMatch/sun3d-mit_76_studyroom-76-1studyroom2": {
+  "pairs": 292,
+  "on_the_clouds": 0,
+  "median_m": 0.5826785781748662,
+  "max_m": 1.2931219190838494
+ }
+}

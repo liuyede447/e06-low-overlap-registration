@@ -1,0 +1,117 @@
+{
+ "n": 653,
+ "recall": {
+  "base": 77.79,
+  "base_pool": 81.93,
+  "weak": 78.71,
+  "weak_pool": 88.67,
+  "random": 78.56,
+  "random_pool": 86.22,
+  "more": 80.09,
+  "more_pool": 87.75
+ },
+ "more_candidates_median": 328.0,
+ "extra_ms_mean": 45.3,
+ "pool": {
+  "weak - base": {
+   "delta_pp": 6.74,
+   "ci95": [
+    4.9,
+    8.73
+   ],
+   "ci95_scene": [
+    4.55,
+    7.98
+   ],
+   "without_heads": 5.86,
+   "rescued": 44,
+   "broken": 0
+  },
+  "weak - random": {
+   "delta_pp": 2.45,
+   "ci95": [
+    1.23,
+    3.83
+   ],
+   "ci95_scene": [
+    1.24,
+    3.32
+   ],
+   "without_heads": 1.8,
+   "rescued": 18,
+   "broken": 2
+  },
+  "weak - more": {
+   "delta_pp": 0.92,
+   "ci95": [
+    -1.07,
+    2.91
+   ],
+   "ci95_scene": [
+    -2.35,
+    2.83
+   ],
+   "without_heads": -0.23,
+   "rescued": 26,
+   "broken": 20
+  }
+ },
+ "final": {
+  "weak - base": {
+   "delta_pp": 0.92,
+   "ci95": [
+    0.31,
+    1.68
+   ],
+   "ci95_scene": [
+    0.18,
+    1.48
+   ],
+   "without_heads": 0.45,
+   "rescued": 6,
+   "broken": 0
+  },
+  "weak - random": {
+   "delta_pp": 0.15,
+   "ci95": [
+    -0.61,
+    0.92
+   ],
+   "ci95_scene": [
+    -0.54,
+    0.63
+   ],
+   "without_heads": -0.23,
+   "rescued": 4,
+   "broken": 3
+  },
+  "weak - more": {
+   "delta_pp": -1.38,
+   "ci95": [
+    -2.76,
+    0.0
+   ],
+   "ci95_scene": [
+    -2.38,
+    -0.47
+   ],
+   "without_heads": -1.58,
+   "rescued": 7,
+   "broken": 16
+  }
+ },
+ "final_more_minus_base": {
+  "delta_pp": 2.3,
+  "ci95": [
+   0.92,
+   3.68
+  ],
+  "ci95_scene": [
+   1.13,
+   2.89
+  ],
+  "without_heads": 2.03,
+  "rescued": 18,
+  "broken": 3
+ }
+}

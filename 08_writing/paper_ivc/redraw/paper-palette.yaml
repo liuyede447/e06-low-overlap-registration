@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "palette_id": "E06-ivc-01",
+  "paper_id": "ivc-e06",
+  "status": "frozen",
+  "description": "One shared semantic color system for every figure in a paper.",
+  "semantic": {
+    "canvas": "#FFFFFF",
+    "ink": "#172033",
+    "muted": "#465B70",
+    "stroke": "#D7DFE7",
+    "neutral": "#526579",
+    "accent": "#154DB4",
+    "secondary": "#A34A09",
+    "success": "#00736D",
+    "warning": "#A34A09",
+    "danger": "#B91C1C"
+  },
+  "chart_roles": {
+    "ours": "#154DB4",
+    "strong_baseline": "#A34A09",
+    "other_baselines": "#526579",
+    "upper_bound": "#172033",
+    "positive": "#00736D",
+    "negative": "#B91C1C",
+    "uncertainty": "#D7DFE7"
+  },
+  "rules": {
+    "freeze_before_final_figures": true,
+    "same_entity_same_color_across_figures": true,
+    "ours_color_constant": true,
+    "baseline_color_constant": true,
+    "status_color_requires_redundant_encoding": true,
+    "maximum_semantic_hues": 5,
+    "card_tints_derive_from_semantic_hues": true,
+    "background_policy": "white"
+  }
+}

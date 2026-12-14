@@ -1,0 +1,149 @@
+{
+ "dev": {
+  "lo_hi": {
+   "method": [
+    77.79,
+    97.94
+   ],
+   "line_fine_refined": [
+    71.98,
+    96.9
+   ],
+   "sc2pcr_raw": [
+    49.77,
+    94.54
+   ],
+   "sc2pcr_refined": [
+    52.68,
+    94.99
+   ],
+   "sc2pcr_pp_raw": [
+    50.84,
+    94.99
+   ],
+   "sc2pcr_pp_refined": [
+    52.53,
+    95.43
+   ],
+   "sc2pcr_pp_match_raw": [
+    49.31,
+    95.13
+   ],
+   "sc2pcr_pp_match_refined": [
+    51.15,
+    95.43
+   ]
+  },
+  "no_pose": {
+   "sc2pcr": 0,
+   "sc2pcr_pp": 0,
+   "sc2pcr_pp_match": 0
+  },
+  "method_minus_sc2pcr_refined_lo": {
+   "delta_pp": 25.11,
+   "ci95": [
+    21.75,
+    28.48
+   ],
+   "ci95_scene": [
+    19.32,
+    30.29
+   ],
+   "without_heads": 23.42,
+   "rescued": 166,
+   "broken": 2
+  },
+  "method_minus_sc2pcr_refined_hi": {
+   "delta_pp": 2.95,
+   "ci95": [
+    1.77,
+    4.28
+   ],
+   "ci95_scene": [
+    1.62,
+    5.59
+   ],
+   "without_heads": 3.33,
+   "rescued": 20,
+   "broken": 0
+  }
+ },
+ "v1": {
+  "lo_hi": {
+   "method": [
+    83.15,
+    98.94
+   ],
+   "line_fine_refined": [
+    74.89,
+    97.12
+   ],
+   "sc2pcr_raw": [
+    66.16,
+    95.15
+   ],
+   "sc2pcr_refined": [
+    67.69,
+    95.45
+   ],
+   "sc2pcr_pp_raw": [
+    68.3,
+    95.91
+   ],
+   "sc2pcr_pp_refined": [
+    69.68,
+    95.91
+   ],
+   "sc2pcr_pp_match_raw": [
+    68.15,
+    95.91
+   ],
+   "sc2pcr_pp_match_refined": [
+    69.37,
+    96.06
+   ]
+  },
+  "no_pose": {
+   "sc2pcr": 0,
+   "sc2pcr_pp": 0,
+   "sc2pcr_pp_match": 0
+  },
+  "method_minus_sc2pcr_refined_lo": {
+   "delta_pp": 15.47,
+   "ci95": [
+    12.56,
+    18.38
+   ],
+   "ci95_scene": [
+    12.21,
+    18.83
+   ],
+   "without_heads": 15.47,
+   "rescued": 105,
+   "broken": 4,
+   "ci95_space": [
+    11.92,
+    18.84
+   ]
+  },
+  "method_minus_sc2pcr_refined_hi": {
+   "delta_pp": 3.48,
+   "ci95": [
+    2.12,
+    5.0
+   ],
+   "ci95_scene": [
+    1.67,
+    5.61
+   ],
+   "without_heads": 3.48,
+   "rescued": 23,
+   "broken": 0,
+   "ci95_space": [
+    0.97,
+    6.9
+   ]
+  }
+ },
+ "best_on_dev": "sc2pcr"
+}

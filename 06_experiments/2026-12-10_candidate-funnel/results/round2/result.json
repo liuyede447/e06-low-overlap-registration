@@ -1,0 +1,291 @@
+{
+ "n": {
+  "dev_lo": 653,
+  "dev_hi": 678
+ },
+ "method": {
+  "dev_lo": 77.64,
+  "dev_hi": 97.94
+ },
+ "weights_all_dev_lo": {
+  "lbij": 3.1428887520840068,
+  "lov10": 1.2036781202735223,
+  "free": -78.75930467452751
+ },
+ "control": {
+  "dev_lo": 71.98,
+  "dev_hi": 96.9
+ },
+ "turbo_raw": {
+  "dev_lo": 56.51,
+  "dev_hi": 95.13
+ },
+ "turbo_refined": {
+  "dev_lo": 57.73,
+  "dev_hi": 95.87
+ },
+ "pool": {
+  "dev_lo": 82.08,
+  "dev_hi": 98.82
+ },
+ "method_minus_control": {
+  "dev_lo": {
+   "delta_pp": 5.67,
+   "ci95": [
+    3.52,
+    7.81
+   ],
+   "ci95_scene": [
+    3.2,
+    9.12
+   ],
+   "without_heads": 5.63,
+   "rescued": 46,
+   "broken": 9
+  },
+  "dev_hi": {
+   "delta_pp": 1.03,
+   "ci95": [
+    0.29,
+    1.92
+   ],
+   "ci95_scene": [
+    0.23,
+    2.95
+   ],
+   "without_heads": 1.19,
+   "rescued": 7,
+   "broken": 0
+  }
+ },
+ "method_minus_turbo_raw": {
+  "dev_lo": {
+   "delta_pp": 21.13,
+   "ci95": [
+    17.92,
+    24.5
+   ],
+   "ci95_scene": [
+    14.32,
+    27.93
+   ],
+   "without_heads": 19.37,
+   "rescued": 142,
+   "broken": 4
+  },
+  "dev_hi": {
+   "delta_pp": 2.8,
+   "ci95": [
+    1.62,
+    4.13
+   ],
+   "ci95_scene": [
+    1.14,
+    4.64
+   ],
+   "without_heads": 2.38,
+   "rescued": 19,
+   "broken": 0
+  }
+ },
+ "method_minus_turbo_refined": {
+  "dev_lo": {
+   "delta_pp": 19.91,
+   "ci95": [
+    16.69,
+    23.12
+   ],
+   "ci95_scene": [
+    13.76,
+    27.07
+   ],
+   "without_heads": 19.14,
+   "rescued": 134,
+   "broken": 4
+  },
+  "dev_hi": {
+   "delta_pp": 2.06,
+   "ci95": [
+    1.03,
+    3.24
+   ],
+   "ci95_scene": [
+    1.06,
+    3.82
+   ],
+   "without_heads": 2.14,
+   "rescued": 14,
+   "broken": 0
+  }
+ },
+ "variants": {
+  "eval_1024_points": {
+   "dev_lo": 76.42,
+   "dev_hi": 97.35,
+   "method_minus": {
+    "delta_pp": 1.23,
+    "ci95": [
+     0.15,
+     2.45
+    ],
+    "ci95_scene": [
+     -0.71,
+     2.97
+    ],
+    "without_heads": -0.23,
+    "rescued": 11,
+    "broken": 3
+   }
+  },
+  "A_truncate_first": {
+   "dev_lo": 70.9,
+   "dev_hi": 97.49,
+   "method_minus": {
+    "delta_pp": 6.74,
+    "ci95": [
+     4.59,
+     8.88
+    ],
+    "ci95_scene": [
+     3.37,
+     14.25
+    ],
+    "without_heads": 8.33,
+    "rescued": 49,
+    "broken": 5
+   }
+  },
+  "B_hard_svc_same_pool": {
+   "dev_lo": 67.53,
+   "dev_hi": 96.02,
+   "method_minus": {
+    "delta_pp": 10.11,
+    "ci95": [
+     7.66,
+     12.71
+    ],
+    "ci95_scene": [
+     5.24,
+     13.46
+    ],
+    "without_heads": 8.33,
+    "rescued": 74,
+    "broken": 8
+   }
+  },
+  "C_refine_after_choice": {
+   "dev_lo": 76.72,
+   "dev_hi": 97.49,
+   "method_minus": {
+    "delta_pp": 0.92,
+    "ci95": [
+     -0.61,
+     2.45
+    ],
+    "ci95_scene": [
+     -0.36,
+     3.73
+    ],
+    "without_heads": 1.58,
+    "rescued": 17,
+    "broken": 11
+   }
+  },
+  "no_overlap": {
+   "dev_lo": 71.36,
+   "dev_hi": 97.49,
+   "method_minus": {
+    "delta_pp": 6.28,
+    "ci95": [
+     4.13,
+     8.58
+    ],
+    "ci95_scene": [
+     2.19,
+     9.07
+    ],
+    "without_heads": 4.73,
+    "rescued": 48,
+    "broken": 7
+   }
+  },
+  "no_free_space": {
+   "dev_lo": 60.18,
+   "dev_hi": 96.17,
+   "method_minus": {
+    "delta_pp": 17.46,
+    "ci95": [
+     14.55,
+     20.52
+    ],
+    "ci95_scene": [
+     12.66,
+     24.85
+    ],
+    "without_heads": 18.24,
+    "rescued": 116,
+    "broken": 2
+   }
+  },
+  "support_only": {
+   "dev_lo": 58.5,
+   "dev_hi": 96.02,
+   "method_minus": {
+    "delta_pp": 19.14,
+    "ci95": [
+     16.08,
+     22.36
+    ],
+    "ci95_scene": [
+     13.0,
+     26.77
+    ],
+    "without_heads": 18.69,
+    "rescued": 128,
+    "broken": 3
+   }
+  }
+ },
+ "by_scene_dev_lo": {
+  "7-scenes-heads": [
+   209,
+   81.8,
+   76.1
+  ],
+  "analysis-by-synthesis-apt2-kitchen": [
+   20,
+   95.0,
+   90.0
+  ],
+  "bundlefusion-office0_1": [
+   83,
+   86.7,
+   81.9
+  ],
+  "bundlefusion-office0_2": [
+   81,
+   80.2,
+   72.8
+  ],
+  "bundlefusion-office0_3": [
+   99,
+   86.9,
+   85.9
+  ],
+  "rgbd-scenes-v2-scene_10": [
+   42,
+   90.5,
+   88.1
+  ],
+  "sun3d-brown_bm_4-brown_bm_4": [
+   75,
+   42.7,
+   38.7
+  ],
+  "sun3d-harvard_c11-hv_c11_2": [
+   44,
+   54.5,
+   34.1
+  ]
+ }
+}

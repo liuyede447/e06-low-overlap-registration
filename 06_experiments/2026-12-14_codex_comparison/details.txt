@@ -1,0 +1,24 @@
+|rank200|svc|ic|329|292|51/14|+5.78 [1.71, 11.28]|18 … 38|
+|rank200|e06|svc|465|329|143/7|+21.25 [17.50, 24.12]|115 … 135|
+|svc|svc|ic|417|329|100/12|+13.75 [6.40, 24.10]|49 … 88|
+|svc|e06|svc|465|417|59/11|+7.50 [3.75, 10.76]|37 … 51|
+|cross|e06|bij_gate|465|428|43/6|+5.78 [2.07, 9.33]|26 … 40|
+|cross|e06|ovbij|465|360|105/0|+16.41 [8.71, 28.45]|59 … 105|
+|cross|e06|ovbij_gate|465|447|24/6|+2.81 [0.00, 5.15]|11 … 22|
+|cross|e06|reverseIC_gate|465|417|59/11|+7.50 [3.75, 10.76]|37 … 51|
+|cross|ovbij_gate|svc|447|417|39/9|+4.69 [2.86, 6.96]|24 … 30|
+|cross|bij_gate|svc|428|417|30/19|+1.72 [-0.13, 3.62]|8 … 14|
+|cross|ovbij_gate|ovbij|447|360|103/16|+13.59 [4.38, 28.03]|37 … 88|
+|line_replay|gate|bij|416|336|106/26|+12.50 [3.09, 24.74]|39 … 88|
+|line_replay|replay|gate|433|416|22/5|+2.66 [1.17, 3.91]|12 … 18|
+LINE [('pool', 506), ('after', 458), ('fallback', 31), ('bij', 336), ('gate', 416), ('replay', 433), ('orig', 433)]
+failure partition 134 48 25
+max error 0.0
+pass mismatch 0
+sensitivity 640 0.0 [('switch_default', 0), ('switch_tol0.05', 48), ('switch_tol0.15', 30), ('switch_pool1', 99), ('switch_pool5', 69), ('switch_deg0.5', 62), ('switch_deg2.0', 83)]
+contact 640 0.00024414062 [('switch_default', 0), ('switch_d05', 14), ('switch_d075', 8), ('switch_d125', 1), ('switch_cos07', 6), ('switch_cos09', 12)]
+stress 184
+flip 1 62 0.0 [('cert', 12), ('pool', 24), ('visible', 2), ('eligible', 2), ('fallback', 1), ('gate', 0), ('gate175', 51), ('orig', 0), ('orig175', 62), ('oriented', 2), ('oriented175', 38), ('changed', 30)]
+flip 0 30 0.0 [('cert', 1), ('pool', 12), ('visible', 0), ('eligible', 0), ('fallback', 1), ('gate', 0), ('gate175', 27), ('orig', 0), ('orig175', 30), ('oriented', 0), ('oriented175', 23), ('changed', 12)]
+control 1 62 0.0 [('cert', 6), ('pool', 62), ('visible', 62), ('eligible', 62), ('fallback', 1), ('gate', 57), ('gate175', 3), ('orig', 62), ('orig175', 0), ('oriented', 62), ('oriented175', 0), ('changed', 0)]
+control 0 30 0.0 [('cert', 5), ('pool', 30), ('visible', 30), ('eligible', 30), ('fallback', 1), ('gate', 28), ('gate175', 1), ('orig', 30), ('orig175', 0), ('oriented', 30), ('oriented175', 0), ('changed', 0)]

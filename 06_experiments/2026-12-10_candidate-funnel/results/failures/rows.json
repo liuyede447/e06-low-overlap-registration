@@ -1,0 +1,2757 @@
+[
+{
+"id": "00019",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 52,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00023",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 29,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00028",
+"scene": "bundlefusion-office0_3",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 119,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00037",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 19,
+"failure": [
+true,
+true,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00039",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 26,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00049",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 6,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00077",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 34,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00079",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 14,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00092",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 18,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00095",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 30,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00099",
+"scene": "rgbd-scenes-v2-scene_10",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 61,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00109",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 14,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00113",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 18,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00132",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 56,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+true,
+false,
+false,
+true
+]
+},
+{
+"id": "00136",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 77,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00139",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 17,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00140",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 7,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00141",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 26,
+"failure": [
+true,
+true,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00169",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 20,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00181",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 31,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00187",
+"scene": "rgbd-scenes-v2-scene_10",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 57,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00212",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 56,
+"failure": [
+true,
+true,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00217",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 29,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00224",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 4,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00238",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 4,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00243",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 6,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00272",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 36,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00290",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 11,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00291",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 2,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00294",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 42,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00299",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 23,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+true,
+false,
+true,
+false
+]
+},
+{
+"id": "00302",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 2,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00338",
+"scene": "rgbd-scenes-v2-scene_10",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 80,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00352",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 28,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00366",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 20,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00380",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 27,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00388",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 26,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00389",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 4,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00393",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 4,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00395",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 18,
+"failure": [
+true,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00398",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 7,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00399",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 36,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00402",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 16,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00419",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 42,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00425",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 6,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00428",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 8,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00444",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 51,
+"failure": [
+false,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00460",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 1,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00465",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 29,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00474",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 28,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00477",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 9,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00478",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 34,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00480",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 42,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00505",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 25,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00523",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 43,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00544",
+"scene": "bundlefusion-office0_1",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 66,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00549",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 7,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00574",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 14,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00581",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 42,
+"failure": [
+true,
+true,
+false,
+true
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00587",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 57,
+"failure": [
+false,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00603",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 39,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00633",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 24,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00635",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 41,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00638",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 40,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00645",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 59,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00647",
+"scene": "bundlefusion-office0_1",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 58,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00672",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 15,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00673",
+"scene": "rgbd-scenes-v2-scene_10",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 72,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00690",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 22,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00693",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 26,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00711",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 65,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00728",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 0,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00737",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 10,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00739",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 15,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00746",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 21,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+true
+]
+},
+{
+"id": "00747",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 13,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00748",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 23,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00755",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 12,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00759",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 24,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00766",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 7,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00788",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 22,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00811",
+"scene": "bundlefusion-office0_3",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 83,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+true
+]
+},
+{
+"id": "00814",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 36,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00819",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 17,
+"failure": [
+true,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00823",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 17,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00825",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 20,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+true,
+false,
+false
+]
+},
+{
+"id": "00826",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 13,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00832",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 23,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "00839",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 21,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00855",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 41,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00860",
+"scene": "bundlefusion-office0_2",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 17,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00890",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 44,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00897",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 25,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00898",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 36,
+"failure": [
+true,
+false,
+true,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00904",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 41,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00910",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 56,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00929",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 5,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00937",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 24,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00943",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 9,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00959",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 0,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00966",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 56,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00975",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 4,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "00981",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 9,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00983",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 0,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "00988",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 1,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01006",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 26,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01015",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 30,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01019",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 1,
+"inliers": 18,
+"failure": [
+false,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "01028",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 41,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01031",
+"scene": "bundlefusion-office0_2",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 49,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01034",
+"scene": "7-scenes-heads",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 79,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01043",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 9,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01048",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 30,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01055",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 19,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01061",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 10,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01068",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 42,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01071",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 6,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01093",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 9,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01124",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 32,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01125",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 26,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "01138",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 31,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01150",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 11,
+"failure": [
+false,
+false,
+true,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "01152",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 32,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01155",
+"scene": "bundlefusion-office0_3",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 68,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01162",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 13,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01167",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 17,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01179",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 13,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01181",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 13,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "01189",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 23,
+"failure": [
+true,
+false,
+false,
+true
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01202",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 18,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01211",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": true,
+"n_planes": 3,
+"inliers": 70,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01215",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 17,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01216",
+"scene": "analysis-by-synthesis-apt2-kitchen",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 48,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01218",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 4,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01238",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 5,
+"failure": [
+true,
+true,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01243",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 6,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01250",
+"scene": "bundlefusion-office0_1",
+"in_pool": false,
+"n_planes": 1,
+"inliers": 38,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01263",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": true,
+"n_planes": 2,
+"inliers": 57,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01269",
+"scene": "sun3d-brown_bm_4-brown_bm_4",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 2,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+},
+{
+"id": "01271",
+"scene": "bundlefusion-office0_3",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 14,
+"failure": [
+true,
+true,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01274",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 3,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+true,
+false,
+false,
+false
+]
+},
+{
+"id": "01283",
+"scene": "sun3d-harvard_c11-hv_c11_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 0,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01294",
+"scene": "7-scenes-heads",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 27,
+"failure": [
+true,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01307",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 3,
+"inliers": 9,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+false,
+false
+]
+},
+{
+"id": "01314",
+"scene": "bundlefusion-office0_2",
+"in_pool": false,
+"n_planes": 2,
+"inliers": 44,
+"failure": [
+false,
+false,
+false,
+false
+],
+"random_wrong": [
+false,
+false,
+true,
+false
+]
+}
+]

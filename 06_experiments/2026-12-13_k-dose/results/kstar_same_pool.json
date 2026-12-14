@@ -1,0 +1,34 @@
+{
+ "support_only_picks_correct": {
+  "rate_%": 58.5,
+  "k_star": 131.2,
+  "space_bootstrap_95": [
+   99.1,
+   258.2
+  ]
+ },
+ "full_score_picks_correct": {
+  "rate_%": 81.5,
+  "k_star": 63.0,
+  "space_bootstrap_95": [
+   55.5,
+   72.1
+  ]
+ },
+ "support_only_picks_the_injected_truth": {
+  "rate_%": 5.2,
+  "k_star": 145831.1,
+  "space_bootstrap_95": [
+   4642.7,
+   103642940652.9
+  ]
+ },
+ "full_score_picks_the_injected_truth": {
+  "rate_%": 11.2,
+  "k_star": -1.0,
+  "space_bootstrap_95": [
+   -1.0,
+   2.9310494655249857e+86
+  ]
+ }
+}

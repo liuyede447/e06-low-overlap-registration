@@ -1,0 +1,49 @@
+{
+ "allowed_splits": [
+  "V1"
+ ],
+ "config": {
+  "weights": {
+   "lbij": 3.1604667810032825,
+   "lov10": 1.1939708182289401,
+   "free": -78.9339154923647
+  }
+ },
+ "environment": {
+  "python": "3.12.3",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "numpy": "2.5.5"
+ },
+ "inputs": {
+  "V1": {
+   "manifest": "057ee8afc0332c6306d6d27e27372398106778e58943ac42284c7d4ef7e21ec7",
+   "fragments": "abaf367568a9386046f381e86edd187ad64e0f61fe9e554ca20700f6f12c812e"
+  }
+ },
+ "sha256": {
+  "/opt/local/venvs/pcr/lib/python3.12/site-packages/turboreg_gpu.cpython-312-x86_64-linux-gnu.so": "fcf8e5ffc1034207d95118e401b8325446ff58764001da74ea9709aa853cfbbb",
+  "scripts/collect.py": "3e5d330c8bd1397a7c3102b126ea5ed04c76dd831e8db5f5bb818c3faf6c2e23",
+  "scripts/freeze.py": "9d6e6bc30fc171ee1e411f5ba0dec821feff60197efd7b8c13917da0b9768fc0",
+  "scripts/holdout.py": "3728fb5098a86be1ed65ea3acdc58693c91df007799f33851778d849a9f81e7c",
+  "scripts/make_split.py": "6eae4c1f302f188f351857510959302b6df2ac15c74b5684ee2505a73e0c4527",
+  "scripts/round2.py": "ca381fd85847218315eea41b2ade78231f819179f005fb748a156738c211a936",
+  "scripts/score_design.py": "1b67d58da966d73083b0b7d26e3e399c14b5020c7812022939faa916419f41d2",
+  "scripts/timing.py": "6e7d217ed98f0906e9b367eca304c92fe02a0ba6b4ed64702d8d243ac8bf4035",
+  "scripts/v1_report.py": "81e41400426a570cef5061a587945eaad4a83d80014d8e01f394f1870da56d11",
+  "src/dense.py": "477438e807b65db4c009563fe530069591b64ccf364ab5f06c5f6d5b4638618a",
+  "src/method.py": "309bfc7cf12e2977001a4a78697d0adafdaa1320dee120e75052b73fe8924943",
+  "src/svc_fast.py": "cd3efdd48eb5d61592e7ec188ba37fab73cded4d2ead02095b5cf6b91bdde38d",
+  "../2026-12-10_fofs-reg-fast/configs/default.json": "c29a620b0fa2f1246f963814005034171336131c6624646db42eeaa5ba238d5f",
+  "../2026-12-10_fofs-reg-fast/scripts/compare_svc.py": "5b240ea8d45393cd29ceb81882ccd94341256d6a099b9810e55e3060a54a3c12",
+  "../2026-12-10_fofs-reg-fast/scripts/compare_svc_cloud.py": "31035a61ba923f771344cd80ac18014d23fe2a91f4c260d679c0720bc9971a77",
+  "../2026-12-10_fofs-reg-fast/scripts/mechanism.py": "61a77dff9579741a0a51a9b5993114311702b45ab9afbd56fb237cf5aaa48121",
+  "../2026-12-10_fofs-reg-fast/src/__init__.py": "4f5e710ed6abd95b6cf5b92420a2cc785569f9bacd37c8814d9990dcaf8737e6",
+  "../2026-12-10_fofs-reg-fast/src/baselines.py": "6bf69e98f959e3d99f3c2963ec86d1e0e8232ec138f7c1e6c4efa1c55a6ff81f",
+  "../2026-12-10_fofs-reg-fast/src/datasets.py": "84baa2e207f5ba3ab4874f648b48dc8e0a8849dad93d662e8bacbbdd7023b0b7",
+  "../2026-12-10_fofs-reg-fast/src/fofs_reg.py": "f6262d909055677a22eccdb695bb02dfc7855be0f499780464217ed0d27d7134",
+  "../2026-12-10_fofs-reg-fast/src/geometry.py": "b70eacd2f491cd999ca8315646746955afa39231c30982ab08dbbd67941b3b7a",
+  "../2026-12-10_fofs-reg-fast/src/metrics_stats.py": "9b508256cccc4013836db8ea7c5c823acbe3107192e3763ac406bef94f17d2b3"
+ }
+}

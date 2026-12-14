@@ -1,0 +1,1899 @@
+{
+ "seed": 20261212,
+ "excluded": [
+  "421254",
+  "421337"
+ ],
+ "source_lists_sha256": {
+  "train_val_set_only_one_video.csv": "a570b18aee43058a2f44db653a606ca799f64f054013b17dac95948fa590d5b1",
+  "test_set_only_one_video.csv": "86428ef48070fe8ffbaa26c0bff0ab002a6e19c69c20d97361742e260e8f78ed",
+  "arkitscenes/metadata.csv": "ff4b3d3203525bdf12ebbb3fcaea0b9cf0bda5d584a48d42f21a096135c26621"
+ },
+ "n": 314,
+ "order": [
+  {
+   "visit": "421015",
+   "video": "42444789",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421005",
+   "video": "42444719",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468074",
+   "video": "47333826",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468104",
+   "video": "47334559",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467125",
+   "video": "47333487",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466433",
+   "video": "45260892",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422006",
+   "video": "42446031",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468282",
+   "video": "47331279",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466831",
+   "video": "47331772",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437543",
+   "video": "43828351",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466731",
+   "video": "45261281",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "426265",
+   "video": "42898156",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468712",
+   "video": "45662970",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467350",
+   "video": "47333873",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467106",
+   "video": "47333329",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422523",
+   "video": "42446468",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437711",
+   "video": "43828463",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421654",
+   "video": "42445788",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "471942",
+   "video": "47204607",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466092",
+   "video": "44796568",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438966",
+   "video": "44358289",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "420673",
+   "video": "42445198",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468079",
+   "video": "45261581",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466238",
+   "video": "44796744",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438118",
+   "video": "43896177",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467314",
+   "video": "47333904",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422386",
+   "video": "42446532",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "455339",
+   "video": "44358418",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467296",
+   "video": "47334005",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422838",
+   "video": "42897675",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434892",
+   "video": "42899175",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468076",
+   "video": "45261631",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466899",
+   "video": "47331625",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468136",
+   "video": "47334525",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422384",
+   "video": "42446607",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468108",
+   "video": "47334557",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423448",
+   "video": "42897651",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466803",
+   "video": "45261133",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437125",
+   "video": "43649480",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468275",
+   "video": "47331298",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422009",
+   "video": "42445888",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468711",
+   "video": "45662981",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467351",
+   "video": "47333945",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464795",
+   "video": "44796366",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435327",
+   "video": "42899295",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469013",
+   "video": "45663115",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468476",
+   "video": "45261686",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467305",
+   "video": "47333931",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468146",
+   "video": "47334499",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467330",
+   "video": "45261600",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464981",
+   "video": "44796443",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483620",
+   "video": "48018571",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423307",
+   "video": "42897780",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421657",
+   "video": "42445639",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421948",
+   "video": "42446080",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435724",
+   "video": "42899822",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422377",
+   "video": "42447329",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437219",
+   "video": "43649727",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466192",
+   "video": "45260899",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "483312",
+   "video": "48018379",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "434687",
+   "video": "42898511",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467293",
+   "video": "45261619",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437539",
+   "video": "43828361",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421013",
+   "video": "42444703",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470516",
+   "video": "47430023",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423461",
+   "video": "42897419",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467166",
+   "video": "47333372",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422516",
+   "video": "42446495",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422200",
+   "video": "42445100",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437533",
+   "video": "43828382",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422546",
+   "video": "42446159",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422356",
+   "video": "42446579",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467312",
+   "video": "45261571",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467334",
+   "video": "45261541",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422391",
+   "video": "42446519",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466876",
+   "video": "47331560",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437520",
+   "video": "43828456",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435718",
+   "video": "42899668",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464755",
+   "video": "44796191",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470543",
+   "video": "47429992",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "434700",
+   "video": "42898571",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434897",
+   "video": "42899165",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423452",
+   "video": "42897434",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421853",
+   "video": "42445502",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "471940",
+   "video": "47204573",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466908",
+   "video": "47331533",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438017",
+   "video": "43896169",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470508",
+   "video": "47430045",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "426262",
+   "video": "42898448",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "484543",
+   "video": "48458650",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466193",
+   "video": "45260856",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422851",
+   "video": "42897501",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422148",
+   "video": "42445692",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437159",
+   "video": "43649681",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469249",
+   "video": "47332915",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422134",
+   "video": "42445716",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423310",
+   "video": "42897877",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467252",
+   "video": "45261406",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437169",
+   "video": "43649590",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469266",
+   "video": "47332893",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466880",
+   "video": "47331711",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438796",
+   "video": "44358225",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468393",
+   "video": "45261651",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467283",
+   "video": "45261522",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "455342",
+   "video": "44358472",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435353",
+   "video": "42899542",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422803",
+   "video": "42897559",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423747",
+   "video": "42897755",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422381",
+   "video": "42446541",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468267",
+   "video": "47331266",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466967",
+   "video": "45261289",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423311",
+   "video": "42898007",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422539",
+   "video": "42445938",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434872",
+   "video": "42899433",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423953",
+   "video": "42898345",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467152",
+   "video": "47333281",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "426156",
+   "video": "42898558",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "442392",
+   "video": "44358328",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466183",
+   "video": "45260920",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "469319",
+   "video": "47331337",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421002",
+   "video": "42444873",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437530",
+   "video": "43828402",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464982",
+   "video": "44796483",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470507",
+   "video": "47430048",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466160",
+   "video": "44796584",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437165",
+   "video": "43649615",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421397",
+   "video": "42444916",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421010",
+   "video": "42444709",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434641",
+   "video": "42898826",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "438102",
+   "video": "43896244",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437528",
+   "video": "43828421",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466159",
+   "video": "44796598",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464754",
+   "video": "44796279",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467346",
+   "video": "47333876",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423070",
+   "video": "42447202",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422323",
+   "video": "42446608",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421267",
+   "video": "42444733",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422034",
+   "video": "42446114",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421061",
+   "video": "42444514",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466437",
+   "video": "45260951",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468286",
+   "video": "47331322",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466112",
+   "video": "44796520",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467367",
+   "video": "47333847",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470537",
+   "video": "47430003",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467105",
+   "video": "45261485",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467360",
+   "video": "47333785",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "420683",
+   "video": "42445137",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437294",
+   "video": "43649762",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466802",
+   "video": "45261182",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437168",
+   "video": "43649603",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "472483",
+   "video": "47895364",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "438794",
+   "video": "44358241",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435328",
+   "video": "42899453",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437709",
+   "video": "43828391",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466869",
+   "video": "45261378",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421378",
+   "video": "42445031",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421372",
+   "video": "42445448",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421647",
+   "video": "42445078",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467119",
+   "video": "47333497",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "426247",
+   "video": "42898189",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421593",
+   "video": "42445745",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "482296",
+   "video": "47895783",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437985",
+   "video": "43896024",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470811",
+   "video": "47331988",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467109",
+   "video": "47333325",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421063",
+   "video": "42444513",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469272",
+   "video": "47332890",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422354",
+   "video": "42897633",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467175",
+   "video": "47333512",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435385",
+   "video": "42899461",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "435374",
+   "video": "42899612",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "438101",
+   "video": "43896256",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422813",
+   "video": "42897550",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422015",
+   "video": "42446038",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423315",
+   "video": "42897868",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438775",
+   "video": "44358173",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483618",
+   "video": "48018741",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "464758",
+   "video": "44358731",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422182",
+   "video": "42445804",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467139",
+   "video": "47333298",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "484540",
+   "video": "48458656",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421379",
+   "video": "42445479",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422014",
+   "video": "42446165",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421264",
+   "video": "42444887",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "471425",
+   "video": "47429922",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423770",
+   "video": "42898065",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466841",
+   "video": "47331591",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467115",
+   "video": "47333319",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466965",
+   "video": "45261297",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422785",
+   "video": "42897564",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "426143",
+   "video": "42898765",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423738",
+   "video": "42897818",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464979",
+   "video": "44796491",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470541",
+   "video": "47429998",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "471948",
+   "video": "47204566",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422847",
+   "video": "42897512",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421065",
+   "video": "42444503",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423989",
+   "video": "42898221",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434689",
+   "video": "42898500",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437450",
+   "video": "43828154",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483621",
+   "video": "48018560",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421383",
+   "video": "42444966",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "464977",
+   "video": "44796451",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469255",
+   "video": "47332911",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468111",
+   "video": "47334548",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437134",
+   "video": "43649463",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464230",
+   "video": "44358691",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "482083",
+   "video": "47895556",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421602",
+   "video": "42445599",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467254",
+   "video": "47331796",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435357",
+   "video": "42899624",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422155",
+   "video": "42445680",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466644",
+   "video": "45261164",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468140",
+   "video": "47334514",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434688",
+   "video": "42898802",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423974",
+   "video": "42898248",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422521",
+   "video": "42446061",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467301",
+   "video": "47333940",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437167",
+   "video": "43649609",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438804",
+   "video": "44358253",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483313",
+   "video": "48018368",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "438795",
+   "video": "44358230",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422018",
+   "video": "42446156",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467341",
+   "video": "47333892",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467311",
+   "video": "47333920",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468402",
+   "video": "45261645",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422378",
+   "video": "42447307",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "464236",
+   "video": "44358620",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "460417",
+   "video": "44358451",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467102",
+   "video": "45261495",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423474",
+   "video": "42897405",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466234",
+   "video": "44796752",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423957",
+   "video": "42898340",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467176",
+   "video": "47333441",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466111",
+   "video": "44796475",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466828",
+   "video": "45261317",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423442",
+   "video": "42897478",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468646",
+   "video": "45662921",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422007",
+   "video": "42446017",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422842",
+   "video": "42897547",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467337",
+   "video": "47333974",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468477",
+   "video": "45261675",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423438",
+   "video": "42897439",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422535",
+   "video": "42446048",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466895",
+   "video": "47331544",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "460419",
+   "video": "44358446",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "484534",
+   "video": "48458667",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "466964",
+   "video": "45261248",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437299",
+   "video": "43649802",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467306",
+   "video": "47333924",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "464975",
+   "video": "44796505",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421380",
+   "video": "42445022",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467344",
+   "video": "47333965",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "438779",
+   "video": "44358167",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "426153",
+   "video": "42898470",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422011",
+   "video": "42445987",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434888",
+   "video": "42899184",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422195",
+   "video": "42445790",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437448",
+   "video": "43828231",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467181",
+   "video": "47333233",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467172",
+   "video": "47333456",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "468071",
+   "video": "47333838",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466739",
+   "video": "45261263",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466832",
+   "video": "45261397",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467326",
+   "video": "45261544",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466916",
+   "video": "47331617",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421628",
+   "video": "42445587",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470652",
+   "video": "47115473",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422203",
+   "video": "42445783",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423966",
+   "video": "42898334",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "471952",
+   "video": "47204552",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421386",
+   "video": "42445445",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "437157",
+   "video": "43649686",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "467297",
+   "video": "47334001",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421391",
+   "video": "42445428",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "472297",
+   "video": "47895350",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "437521",
+   "video": "43828441",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "435715",
+   "video": "42899600",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422829",
+   "video": "42897521",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423792",
+   "video": "42897931",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466176",
+   "video": "45260946",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470806",
+   "video": "47332005",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422826",
+   "video": "42897541",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "469011",
+   "video": "45663164",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "470101",
+   "video": "47334241",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "435345",
+   "video": "42899562",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "423325",
+   "video": "42897722",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470550",
+   "video": "47429971",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "455337",
+   "video": "44358423",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421658",
+   "video": "42445769",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469784",
+   "video": "47334105",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "435324",
+   "video": "42899221",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434650",
+   "video": "42898811",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467159",
+   "video": "47333521",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "470352",
+   "video": "47331069",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "435363",
+   "video": "42899774",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466637",
+   "video": "45261172",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "469021",
+   "video": "45663150",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "423306",
+   "video": "42897743",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466850",
+   "video": "47331573",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466162",
+   "video": "44796575",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "434955",
+   "video": "42899137",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466741",
+   "video": "45261206",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483632",
+   "video": "48018730",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "467128",
+   "video": "47333477",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "466835",
+   "video": "47331604",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "422024",
+   "video": "42445991",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "421393",
+   "video": "42444924",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "420693",
+   "video": "42445173",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "436997",
+   "video": "43649409",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "483953",
+   "video": "48458484",
+   "list": "test",
+   "arkitscenes_fold": "Validation"
+  },
+  {
+   "visit": "422383",
+   "video": "42447294",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "468496",
+   "video": "45662870",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  },
+  {
+   "visit": "421069",
+   "video": "42444490",
+   "list": "train_val",
+   "arkitscenes_fold": "Training"
+  }
+ ]
+}

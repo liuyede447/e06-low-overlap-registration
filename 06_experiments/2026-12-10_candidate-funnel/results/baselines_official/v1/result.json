@@ -1,0 +1,33 @@
+{
+ "n": {
+  "hi": 660,
+  "lo": 653
+ },
+ "median_same_match": 0.7324,
+ "methods": {
+  "sc2pcr": {
+   "raw_hi": 95.15,
+   "refined_hi": 95.45,
+   "raw_lo": 66.16,
+   "refined_lo": 67.69,
+   "no_pose": 0,
+   "mean_ms": 58.0
+  },
+  "sc2pcr_pp": {
+   "raw_hi": 95.91,
+   "refined_hi": 95.91,
+   "raw_lo": 68.3,
+   "refined_lo": 69.68,
+   "no_pose": 0,
+   "mean_ms": 224.0
+  },
+  "sc2pcr_pp_match": {
+   "raw_hi": 95.91,
+   "refined_hi": 96.06,
+   "raw_lo": 68.15,
+   "refined_lo": 69.37,
+   "no_pose": 0,
+   "mean_ms": 218.6
+  }
+ }
+}

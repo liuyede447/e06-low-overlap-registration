@@ -1,0 +1,11 @@
+{
+ "pools": 653,
+ "candidates": 45944,
+ "label_flips": 2,
+ "pools_with_a_flip": 2,
+ "abs_angle_change_deg_for_candidates_within_1deg_of_15": {
+  "n": 415,
+  "median": 0.00014217512088698925,
+  "max": 0.2183047790269157
+ }
+}

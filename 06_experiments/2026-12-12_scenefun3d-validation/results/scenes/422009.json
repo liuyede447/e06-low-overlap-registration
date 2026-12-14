@@ -1,0 +1,30 @@
+{
+ "visit": "422009",
+ "video": "42445888",
+ "script": "process.py",
+ "axis_fix": {
+  "k_times_90deg": 0,
+  "frames": 145,
+  "residual_deg": 4.77653275431953,
+  "per_frame_deg_median_p95_max": [
+   1.7559599897107445,
+   179.5621707518182,
+   179.85730666323983
+  ],
+  "frames_nearest_to_chosen": 0.7724137931034483
+ },
+ "time_checks": {
+  "colmap_increasing": true,
+  "depth_frames_unique": true,
+  "colmap_without_depth": 0
+ },
+ "colmap_poses": 145,
+ "posed_depth_frames": 145,
+ "fragments": 2,
+ "median_points": 15180,
+ "low": 1,
+ "high": 0,
+ "qualifies": false,
+ "reason": "fewer than 3 low-overlap pairs",
+ "seconds": 0.8
+}

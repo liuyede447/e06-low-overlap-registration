@@ -1,0 +1,19 @@
+V2 210 0.0 0 0
+flip 1 62 38 22 0 2 0
+original:0/62 off:17/8 oracle:21/41 weak:8/48 loose:15/30 relative:1/59 forward:13/29 reverse:3/37
+flip 0 30 18 12 0 0 0
+original:0/30 off:8/13 oracle:8/22 weak:3/23 loose:8/17 relative:0/29 forward:5/20 reverse:3/21
+flip None 92 56 34 0 2 0
+original:0/92 off:25/21 oracle:29/63 weak:11/71 loose:23/47 relative:1/88 forward:18/49 reverse:6/58
+rejected 34 {'fwd_kill': 12, 'rev_kill': 27, 'both': 6, 'pass30': 34, 'off': 25, 'oracle': 29} min_true [0.02017917 0.02616885 0.0368878  0.04376356 0.19644131]
+control 1 62 0 0 0 0 62
+original:62/0 off:49/1 oracle:62/0 weak:60/0 loose:56/1 relative:61/0 forward:52/1 reverse:56/2
+control 0 30 0 0 0 0 30
+original:30/0 off:29/0 oracle:30/0 weak:30/0 loose:30/0 relative:30/0 forward:30/0 reverse:29/0
+control None 92 0 0 0 0 92
+original:92/0 off:78/1 oracle:92/0 weak:90/0 loose:86/1 relative:91/0 forward:82/1 reverse:85/2
+other_lost 1 26 0 26 0 0 0
+original:0/0 off:14/2 oracle:21/0 weak:5/0 loose:11/0 relative:2/0 forward:7/1 reverse:14/0
+other_lost None 26 0 26 0 0 0
+original:0/0 off:14/2 oracle:21/0 weak:5/0 loose:11/0 relative:2/0 forward:7/1 reverse:14/0
+rejected 26 {'fwd_kill': 19, 'rev_kill': 9, 'both': 4, 'pass30': 25, 'off': 14, 'oracle': 21} min_true [0.02039749 0.02875733 0.04148748 0.07113857 0.24719932]

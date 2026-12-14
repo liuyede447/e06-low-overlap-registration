@@ -1,0 +1,310 @@
+{
+ "dev": {
+  "sc2": {
+   "recall_lo": {
+    "frozen": 75.34,
+    "support1": 62.33,
+    "svc1_support1": 71.21,
+    "hard1": 72.43
+   },
+   "frozen_minus": {
+    "support1": {
+     "delta_pp": 13.02,
+     "ci95": [
+      10.26,
+      15.77
+     ],
+     "ci95_scene": [
+      8.9,
+      20.86
+     ],
+     "without_heads": 14.64,
+     "rescued": 89,
+     "broken": 4,
+     "ci95_space": [
+      9.63,
+      26.22
+     ]
+    },
+    "svc1_support1": {
+     "delta_pp": 4.13,
+     "ci95": [
+      1.99,
+      6.28
+     ],
+     "ci95_scene": [
+      -0.21,
+      8.0
+     ],
+     "without_heads": 2.7,
+     "rescued": 39,
+     "broken": 12,
+     "ci95_space": [
+      0.19,
+      9.24
+     ]
+    },
+    "hard1": {
+     "delta_pp": 2.91,
+     "ci95": [
+      1.07,
+      4.9
+     ],
+     "ci95_scene": [
+      -0.63,
+      5.21
+     ],
+     "without_heads": 1.13,
+     "rescued": 30,
+     "broken": 11,
+     "ci95_space": [
+      -1.23,
+      5.73
+     ]
+    }
+   },
+   "pairs_with_a_correct_pose_raw_384_72": [
+    75.8,
+    77.95,
+    79.48
+   ],
+   "same_for_a_decoy_pose": [
+    3.22,
+    1.84,
+    1.68
+   ],
+   "median_correct_poses_when_any_raw": 15.0,
+   "pairs_whose_flags_changed": 0
+  },
+  "ransac": {
+   "recall_lo": {
+    "frozen": 75.04,
+    "support1": 61.87,
+    "svc1_support1": 71.52,
+    "hard1": 70.6
+   },
+   "frozen_minus": {
+    "support1": {
+     "delta_pp": 13.17,
+     "ci95": [
+      10.41,
+      15.93
+     ],
+     "ci95_scene": [
+      8.46,
+      22.25
+     ],
+     "without_heads": 15.54,
+     "rescued": 91,
+     "broken": 5,
+     "ci95_space": [
+      9.34,
+      28.09
+     ]
+    },
+    "svc1_support1": {
+     "delta_pp": 3.52,
+     "ci95": [
+      1.53,
+      5.51
+     ],
+     "ci95_scene": [
+      0.41,
+      7.59
+     ],
+     "without_heads": 3.38,
+     "rescued": 33,
+     "broken": 10,
+     "ci95_space": [
+      0.23,
+      8.94
+     ]
+    },
+    "hard1": {
+     "delta_pp": 4.44,
+     "ci95": [
+      2.6,
+      6.43
+     ],
+     "ci95_scene": [
+      0.18,
+      7.61
+     ],
+     "without_heads": 2.25,
+     "rescued": 36,
+     "broken": 7,
+     "ci95_space": [
+      0.22,
+      8.72
+     ]
+    }
+   },
+   "pairs_with_a_correct_pose_raw_384_72": [
+    79.33,
+    77.95,
+    78.56
+   ],
+   "same_for_a_decoy_pose": [
+    10.57,
+    2.6,
+    1.99
+   ],
+   "median_correct_poses_when_any_raw": 13.0,
+   "pairs_whose_flags_changed": 0
+  }
+ },
+ "v1": {
+  "sc2": {
+   "recall_lo": {
+    "frozen": 82.08,
+    "support1": 70.75,
+    "svc1_support1": 76.26,
+    "hard1": 79.63
+   },
+   "frozen_minus": {
+    "support1": {
+     "delta_pp": 11.33,
+     "ci95": [
+      8.73,
+      14.09
+     ],
+     "ci95_scene": [
+      8.12,
+      14.85
+     ],
+     "without_heads": 11.33,
+     "rescued": 80,
+     "broken": 6,
+     "ci95_space": [
+      7.88,
+      15.5
+     ]
+    },
+    "svc1_support1": {
+     "delta_pp": 5.82,
+     "ci95": [
+      3.68,
+      7.81
+     ],
+     "ci95_scene": [
+      3.22,
+      8.51
+     ],
+     "without_heads": 5.82,
+     "rescued": 44,
+     "broken": 6,
+     "ci95_space": [
+      3.79,
+      8.03
+     ]
+    },
+    "hard1": {
+     "delta_pp": 2.45,
+     "ci95": [
+      0.92,
+      3.98
+     ],
+     "ci95_scene": [
+      0.77,
+      4.29
+     ],
+     "without_heads": 2.45,
+     "rescued": 22,
+     "broken": 6,
+     "ci95_space": [
+      0.87,
+      4.21
+     ]
+    }
+   },
+   "pairs_with_a_correct_pose_raw_384_72": [
+    86.98,
+    87.29,
+    87.75
+   ],
+   "same_for_a_decoy_pose": [
+    4.29,
+    1.99,
+    1.53
+   ],
+   "median_correct_poses_when_any_raw": 19.5,
+   "pairs_whose_flags_changed": 0
+  },
+  "ransac": {
+   "recall_lo": {
+    "frozen": 81.78,
+    "support1": 71.06,
+    "svc1_support1": 77.49,
+    "hard1": 79.17
+   },
+   "frozen_minus": {
+    "support1": {
+     "delta_pp": 10.72,
+     "ci95": [
+      8.27,
+      13.17
+     ],
+     "ci95_scene": [
+      7.58,
+      13.94
+     ],
+     "without_heads": 10.72,
+     "rescued": 72,
+     "broken": 2,
+     "ci95_space": [
+      7.59,
+      14.46
+     ]
+    },
+    "svc1_support1": {
+     "delta_pp": 4.29,
+     "ci95": [
+      2.45,
+      6.28
+     ],
+     "ci95_scene": [
+      1.68,
+      6.97
+     ],
+     "without_heads": 4.29,
+     "rescued": 35,
+     "broken": 7,
+     "ci95_space": [
+      2.53,
+      6.13
+     ]
+    },
+    "hard1": {
+     "delta_pp": 2.6,
+     "ci95": [
+      1.38,
+      3.98
+     ],
+     "ci95_scene": [
+      1.07,
+      4.39
+     ],
+     "without_heads": 2.6,
+     "rescued": 18,
+     "broken": 1,
+     "ci95_space": [
+      1.13,
+      4.35
+     ]
+    }
+   },
+   "pairs_with_a_correct_pose_raw_384_72": [
+    83.61,
+    85.45,
+    86.83
+   ],
+   "same_for_a_decoy_pose": [
+    5.97,
+    1.99,
+    1.23
+   ],
+   "median_correct_poses_when_any_raw": 18.0,
+   "pairs_whose_flags_changed": 0
+  }
+ }
+}

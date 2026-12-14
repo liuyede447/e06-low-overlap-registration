@@ -1,0 +1,5 @@
+3197cb51771a9cf5d3a89d7467313def033911fde4b35ea584c94921cf53f4d6 *scripts/funnel.py
+5cddf7025c6832cf827ab1f46cbef101ce59d77d8c12264e866f43ccd6bb7ebc *src/svc_fast.py
+c91b1c4715dc89b4b19e1098260c9a2bc00e60bb9bd6e253d8b8073bdf0dd8e6 *results/funnel/plan.md
+# 第 417 对起使用按点数调整批次的 svc_fast.py（只影响显存）
+cd3efdd48eb5d61592e7ec188ba37fab73cded4d2ead02095b5cf6b91bdde38d *src/svc_fast.py

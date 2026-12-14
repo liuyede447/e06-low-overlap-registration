@@ -1,0 +1,21 @@
+{
+ "wrong": 175,
+ "wrong_kinds": {
+  "near 180 deg": 28,
+  "near 90 deg": 45,
+  "other": 66,
+  "shift, under 10 deg": 36
+ },
+ "accepted_wrong": 37,
+ "accepted_wrong_kinds": {
+  "near 180 deg": 3,
+  "near 90 deg": 14,
+  "other": 4,
+  "shift, under 10 deg": 16
+ },
+ "accepted_wrong_with_full_agreement": 34,
+ "pool_had_a_right_pose": 41,
+ "of_these_support_favoured_the_wrong_one": 37,
+ "overlap_favoured_the_wrong_one": 34,
+ "conflict_favoured_the_right_one": 22
+}
