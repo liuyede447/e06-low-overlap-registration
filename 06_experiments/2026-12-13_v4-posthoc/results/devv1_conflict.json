@@ -1,0 +1,16 @@
+{
+ "dev": {
+  "e06_correct": 508,
+  "conflict_gt_th": 15,
+  "share_gt_th": 0.03,
+  "conflict_median": 0.0009,
+  "conflict_p90": 0.0083
+ },
+ "V1": {
+  "e06_correct": 543,
+  "conflict_gt_th": 18,
+  "share_gt_th": 0.033,
+  "conflict_median": 0.0012,
+  "conflict_p90": 0.01
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lo": {
+  "e06_correct": 562,
+  "conflict_gt_th": 77,
+  "share_gt_th": 0.137,
+  "conflict_median": 0.0039,
+  "conflict_p90": 0.0241,
+  "motion<=1m": {
+   "n": 232,
+   "share_gt_th": 0.095,
+   "conflict_median": 0.0033
+  },
+  "motion>1m": {
+   "n": 330,
+   "share_gt_th": 0.167,
+   "conflict_median": 0.0039
+  }
+ },
+ "hi": {
+  "e06_correct": 396,
+  "conflict_gt_th": 58,
+  "share_gt_th": 0.146,
+  "conflict_median": 0.0042,
+  "conflict_p90": 0.0254,
+  "motion<=1m": {
+   "n": 172,
+   "share_gt_th": 0.145,
+   "conflict_median": 0.0043
+  },
+  "motion>1m": {
+   "n": 224,
+   "share_gt_th": 0.147,
+   "conflict_median": 0.0042
+  }
+ }
+}

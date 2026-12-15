@@ -1,0 +1,254 @@
+% generated from stored result files; edited by hand afterwards: one sentence shortened in the opening of Section S2, and "visit" reworded as "scene". Source sha256 (first 16):
+%   result.json: 991c456e76194e07
+%   result_reseed.json: 30cfc1d20199f58e
+%   recheck_sensitivity.json: 7a8365f764e2c688
+%   v4_posthoc.json: 9bb9605f2d49dcc8
+%   v4_posthoc_motion.json: b482a462c0b9c923
+%   devv1_conflict.json: a8520bde4461b73e
+%   kstar_rigor.json: e2fc5126bfb217fb
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4, every row of the frozen report: recall (\%) and E06 minus the row in pp with the 95\% scene-bootstrap interval and the counts of pairs won by E06 : by the row. The twelve comparator rows form the primary endpoint A1 (low overlap) and the secondary endpoint A2 (high overlap); the four same-pool rows select from E06's refined pool and are reported only (the hard threshold is the registered descriptive secondary analysis).}
+\label{tab:s_v4_rows}
+\begin{tabular}{lcccc}
+\toprule
+Row & RR low & $\Delta$ low (721) & RR high & $\Delta$ high (403) \\
+\midrule
+\textbf{E06} & 77.95 & -- & 98.26 & -- \\
+TurboReg-IN raw & 56.17 & +21.78 [17.92, 25.65] 165:8 & 93.80 & +4.47 [1.99, 7.37] 19:1 \\
+TurboReg-IN refined & 58.53 & +19.42 [15.60, 23.28] 149:9 & 93.80 & +4.47 [1.99, 7.37] 19:1 \\
+TurboReg-MAE raw & 57.70 & +20.25 [16.62, 23.94] 155:9 & 93.80 & +4.47 [1.82, 7.71] 20:2 \\
+TurboReg-MAE refined & 59.50 & +18.45 [14.82, 21.98] 143:10 & 93.80 & +4.47 [1.82, 7.71] 20:2 \\
+TurboReg-MSE raw & 56.59 & +21.36 [17.51, 25.14] 162:8 & 92.56 & +5.71 [2.94, 9.07] 25:2 \\
+TurboReg-MSE refined & 58.53 & +19.42 [15.67, 23.12] 149:9 & 92.80 & +5.46 [2.70, 8.76] 24:2 \\
+SC$^2$-PCR raw & 57.56 & +20.39 [16.79, 23.93] 156:9 & 94.54 & +3.72 [1.06, 6.86] 17:2 \\
+SC$^2$-PCR refined & 60.06 & +17.89 [14.22, 21.57] 139:10 & 95.04 & +3.23 [0.90, 5.98] 15:2 \\
+HyperGCT raw & 56.31 & +21.64 [18.01, 25.25] 166:10 & 93.05 & +5.21 [2.45, 8.60] 23:2 \\
+HyperGCT refined & 58.53 & +19.42 [15.94, 22.71] 151:11 & 93.05 & +5.21 [2.45, 8.60] 23:2 \\
+\texttt{line\_fine} raw & 58.39 & +19.56 [15.63, 23.70] 146:5 & 82.63 & +15.63 [10.64, 20.84] 63:0 \\
+\texttt{line\_fine} refined & 58.81 & +19.14 [15.12, 23.42] 142:4 & 83.13 & +15.14 [10.08, 20.46] 61:0 \\
+Hard threshold (same pool) & 69.76 & +8.18 [5.66, 11.01] 63:4 & 90.07 & +8.19 [4.37, 12.64] 33:0 \\
+RegScorer (same pool) & 67.68 & +10.26 [7.95, 12.50] 81:7 & 92.06 & +6.20 [3.15, 10.09] 27:2 \\
+E06 without support & 77.25 & +0.69 [$-$0.28, 1.79] 9:4 & 98.01 & +0.25 [$-$0.57, 1.06] 2:1 \\
+Support only & 59.50 & +18.45 [14.58, 22.21] 144:11 & 94.04 & +4.22 [1.80, 7.00] 19:2 \\
+Pool contains a correct pose & 81.55 & -- & 99.26 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4 acceptance (B). Accepted pairs (share in \%), wrong accepted pairs, error rate among accepted (\%) and excess area, on low (721 pairs, 159 wrong poses) and high overlap (403 pairs, 7 wrong poses). The threshold of the existing E06 score was pre-set to $+\infty$ and disclosed in the protocol, so it accepts no pair; B4's margin against it is the whole acceptance share of E06.}
+\label{tab:s_v4_accept}
+\begin{tabular}{lcccccc}
+\toprule
+Rule & Acc.\ low & Wrong & Err.\ \% & Excess & Acc.\ high & Wrong \\
+\midrule
+E06 acceptance rule & 502 (69.6) & 7 & 1.39 & 0.58 & 341 (84.6) & 0 \\
+Logistic refit (B3/B4 control 1) & 265 (36.8) & 5 & 1.89 & 2.26 & 162 (40.2) & 1 \\
+Existing E06 score (B3/B4 control 2) & 0 (0.0) & 0 & -- & 2.03 & 0 (0.0) & 0 \\
+Lead over runner-up & 419 (58.1) & 5 & 1.19 & 1.64 & 372 (92.3) & 2 \\
+V2 acceptance model & 538 (74.6) & 20 & 3.72 & 0.71 & 384 (95.3) & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4, E06's acceptance rule against each control (low overlap): excess area smaller by (\%), 95\% interval of the area difference (E06 minus control), extra accepted share in pp with its interval, and the number of wrong poses each rule would accept at E06's coverage (502 pairs).}
+\label{tab:s_v4_b34}
+\begin{tabular}{lcccc}
+\toprule
+Control & Smaller (\%) & Area diff. & Accepts more & Wrong at 502 \\
+\midrule
+Logistic refit & 74.3 & [$-$2.64, $-$0.84] & +32.87 [28.30, 37.59] & 25 \\
+Existing E06 score & 71.3 & [$-$2.30, $-$0.68] & +69.63 [65.13, 74.11] & 27 \\
+Lead over runner-up & 64.5 & [$-$1.93, $-$0.36] & +11.51 [7.68, 15.36] & 18 \\
+E06 acceptance rule & -- & -- & -- & 7 \\
+RegScorer & -- & [$-$0.76, 0.11] & -- & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4 sensitivity lists and strata, all reported only. A1: smallest difference and smallest lower bound over the twelve rows (low overlap, pp). A2: smallest difference / smallest lower bound over the twelve rows on high overlap where the report gives it. B1: error rate among accepted low-overlap pairs (\%). The three lists were fixed before the run; the 20$^\circ$ axis tolerance of the main list was set after inspecting the first four scenes, and the 3$^\circ$ list is the pre-change criterion. Without large laser correction, E06 accepts 69.96\% of pairs (B2). Leave-one-scene-out B1 is taken from the frozen report's per-scene runs. Projecting reference rotations onto SO(3) changes no label (recheck).}
+\label{tab:s_v4_sens}
+\begin{tabular}{llcccc}
+\toprule
+Subset & Size & A1 min $\Delta$ & A1 min lower & A2 min $\Delta$ / lower & B1 \% \\
+\midrule
+Axis residual $\le 3^\circ$ list & 37 scenes & +18.36 & 14.67 & +2.72 / 0.60 & 1.09 \\
+Strict laser list & 31 scenes & +17.93 & 13.50 & +3.74 / 0.99 & 1.33 \\
+Without the first four scenes & 40 scenes & +17.18 & 13.41 & +3.42 / 1.01 & 1.05 \\
+Camera motion $\le 1$\,m & 283 pairs & +15.90 & 11.49 & -- & -- \\
+Camera motion $> 1$\,m & 438 pairs & +15.75 & 10.97 & -- & -- \\
+Without large laser correction & 699 pairs & +17.74 & 13.99 & -- & 1.23 \\
+Checkable at both ends & 709/396 pairs & +17.77 & 14.11 & +3.28 / 0.90 & -- \\
+Overlap 0.1--0.2 & 454 pairs & +17.62 & 13.53 & -- & 2.14 \\
+Overlap 0.2--0.3 & 267 pairs & +13.48 & 8.33 & -- & 0.45 \\
+Official ARKit transform & 721 pairs & +17.89 & 13.79 & -- & -- \\
+Leave one scene out (42 runs) & 42 & +17.40 & -- & -- & 1.20--1.45 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4 second seed (all E06 seeds shifted by $7\times10^6$, same matches). Only E06 was rerun; the twelve comparators keep their first-run outputs, so comparator seed variation is not estimated. Last column: the row with the smallest lower bound.}
+\label{tab:s_v4_reseed}
+\begin{tabular}{lccc}
+\toprule
+Band & E06 RR & vs.\ first run & Smallest margin vs.\ comparators \\
+\midrule
+Low (721) & 77.95 & +0.00 [$-$0.89, 0.84] 4:4 & +17.89 [14.27, 21.58] (SC$^2$-PCR refined) \\
+High (403) & 97.77 & $-$0.50 [$-$1.33, 0.00] 0:2 & +2.73 [0.25, 5.57] (SC$^2$-PCR refined) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{V4 timing per pair in seconds (1,124 pairs), recorded inside WSL2 under a 1,088\,MiB memory limit with swap; not comparable with the timing table of the main text.}
+\label{tab:s_v4_time}
+\begin{tabular}{lccc}
+\toprule
+Stage & Median & Mean & Total \\
+\midrule
+Reading fragments & 0.05 & 0.07 & 76.2 \\
+FPFH matching & 0.59 & 0.99 & 1107.6 \\
+E06 (hypotheses to selection) & 0.25 & 0.26 & 292.5 \\
+End to end & 0.92 & 1.31 & 1476.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{V4, post hoc description}
+Everything in this section was computed after the V4 results were read. Flips between E06 and the same-pool hard threshold are sorted by the rule fixed for the earlier V1 analysis (truncation, truncation near the edge, conflict term within the threshold, support/overlap weights, fallback). Nothing here enters a pre-specified decision.
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Post hoc, descriptive. Pairs won by E06 and lost by the same-pool hard threshold ($\theta = 0.02$), sorted by the rule fixed before the V1 analysis. V4 columns: low overlap (63 of 63:4), high overlap (33:0) and the weak-evidence stratum $20 \le k < 70$ (23:0); V1 and in-sample development columns are taken from the earlier analysis.}
+\label{tab:s_v4_flips}
+\begin{tabular}{lccccc}
+\toprule
+Reason & V4 low & V4 high & V4 weak & V1 & Dev \\
+\midrule
+Truncated: conflict $> 2\theta$ & 17 & 11 & 4 & 1 & 3 \\
+Truncated near the edge: $\theta <$ conflict $\le 2\theta$ & 40 & 21 & 16 & 7 & 6 \\
+Both within $\theta$, conflict term decides & 3 & 0 & 1 & 10 & 9 \\
+Both within $\theta$, support/overlap weights decide & 2 & 0 & 1 & 1 & 0 \\
+No candidate within $\theta$ (fallback) & 1 & 1 & 1 & 0 & 1 \\
+Total & 63 & 33 & 23 & 19 & 19 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Post hoc, descriptive. Two-way free-space conflict of E06's correct winners: number of correct winners, share above $\theta = 0.02$ (\%) and median conflict.}
+\label{tab:s_conflict_shift}
+\begin{tabular}{lccc}
+\toprule
+Split & Correct winners & $> \theta$ (\%) & Median \\
+\midrule
+Development, low & 508 & 3.0 & 0.0009 \\
+V1, low & 543 & 3.3 & 0.0012 \\
+V4, low & 562 & 13.7 & 0.0039 \\
+\quad camera motion $\le 1$\,m & 232 & 9.5 & 0.0033 \\
+\quad camera motion $> 1$\,m & 330 & 16.7 & 0.0039 \\
+V4, high & 396 & 14.6 & 0.0042 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Post hoc, descriptive. V4 low-overlap pairs by number of true correspondences $k$: pairs, pairs whose pool contains a correct pose, and pairs won only by E06 or only by the hard threshold. On the 588 pairs with a correct pose in the pool, E06 selects 562 (95.58\%) and the hard threshold 503 (85.54\%).}
+\label{tab:s_v4_k}
+\begin{tabular}{lcccc}
+\toprule
+$k$ & Pairs & Correct in pool & E06 only & Hard only \\
+\midrule
+$<$10 & 53 & 4 & 1 & 0 \\
+10--19 & 75 & 28 & 9 & 1 \\
+20--34 & 107 & 78 & 10 & 0 \\
+35--69 & 155 & 147 & 13 & 0 \\
+$\ge$70 & 331 & 331 & 30 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Post hoc. The four V4 low-overlap pairs won by the hard threshold and lost by E06: scene, $k$, overlap, correct candidates in the pool, conflict of E06's and the hard threshold's winners, E06's pose error, and the reason (fallback: no candidate within $\theta$, so the hard rule ranks the whole pool by support and overlap).}
+\label{tab:s_v4_counter}
+\begin{tabular}{lccccccc}
+\toprule
+Scene & $k$ & Ovl. & Correct & Conf.\ E06 & Conf.\ hard & E06 error & Reason \\
+\midrule
+466433 & 225 & 0.299 & 17 & 0.0325 & 0.1885 & 90.0$^\circ$, 0.82\,m & fallback \\
+466433 & 166 & 0.267 & 10 & 0.0427 & 0.1973 & 179.0$^\circ$, 2.05\,m & fallback \\
+422838 & 110 & 0.109 & 1 & 0.0038 & 0.0043 & 4.7$^\circ$, 2.03\,m & weights \\
+437125 & 19 & 0.257 & 1 & 0.0037 & 0.0083 & 176.4$^\circ$, 4.52\,m & weights \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Post hoc. The seven wrong poses among the 502 accepted V4 low-overlap pairs: scene, $k$, overlap, pose error, correct candidates in the pool, both ends checkable against the laser scan, large laser correction, and acceptance score minus threshold. For the 495 correct accepted pairs the median margin is 3.18.}
+\label{tab:s_v4_accerr}
+\begin{tabular}{lccccccc}
+\toprule
+Scene & $k$ & Ovl. & Error & Correct & Both & Laser & Margin \\
+\midrule
+421005 & 91 & 0.106 & 175.2$^\circ$, 1.80\,m & 2 & yes & no & 0.29 \\
+468074 & 62 & 0.102 & 109.9$^\circ$, 0.85\,m & 0 & yes & no & 1.80 \\
+466433 & 225 & 0.299 & 90.0$^\circ$, 0.82\,m & 17 & yes & no & 1.64 \\
+422838 & 90 & 0.163 & 128.1$^\circ$, 2.33\,m & 1 & yes & yes & 0.90 \\
+468076 & 132 & 0.142 & 85.9$^\circ$, 0.89\,m & 5 & no & no & 1.92 \\
+466899 & 23 & 0.107 & 179.9$^\circ$, 3.34\,m & 0 & yes & no & 0.67 \\
+423448 & 13 & 0.129 & 38.3$^\circ$, 0.32\,m & 1 & yes & no & 0.11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Development and V1 diagnostics (exploratory)}
+Both splits were reused during development and post hoc audits.
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Shapley split of in-pool selection accuracy (pp) among the three score terms, weak-evidence band $20 \le k < 70$ and all pairs. The value of a subset is the accuracy of the frozen score restricted to it (weights not refitted); the empty set is a random pick from the pool. Development and V1 were reused, so these values are exploratory.}
+\label{tab:s_shapley}
+\begin{tabular}{lcccccc}
+\toprule
+Pool (pairs) & \multicolumn{3}{c}{Weak band: support / overlap / conflict} & \multicolumn{3}{c}{All pairs: support / overlap / conflict} \\
+\midrule
+Development natural (535) & 17.5 & 19.3 & 46.5 & 31.1 & 19.2 & 37.4 \\
+V1 natural (574) & 21.5 & 28.3 & 34.2 & 32.4 & 24.1 & 28.8 \\
+Development injected (653) & 4.7 & 18.9 & 44.0 & 19.9 & 18.7 & 35.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{$k^\ast$ per pool: estimate, 95\% space-bootstrap interval and the range over leave-one-space-out refits (6 development spaces, 15 V1 spaces).}
+\label{tab:s_kstar_loso}
+\begin{tabular}{llccc}
+\toprule
+Pool & Rule & $k^\ast$ & 95\% CI & Leave-one-space-out range \\
+\midrule
+Development natural & Support only & 136.2 & [101.7, 279.3] & [115.1, 156.4] \\
+Development natural & E06 & 45.3 & [30.7, 61.4] & [36.0, 54.8] \\
+V1 natural & Support only & 109.2 & [76.4, 151.2] & [86.1, 116.0] \\
+V1 natural & E06 & 46.8 & [28.1, 75.6] & [37.5, 52.9] \\
+Development injected & Support only & 131.2 & [99.1, 258.2] & [112.3, 151.9] \\
+Development injected & E06 & 63.0 & [55.5, 72.1] & [58.5, 69.2] \\
+\bottomrule
+\end{tabular}
+\end{table}

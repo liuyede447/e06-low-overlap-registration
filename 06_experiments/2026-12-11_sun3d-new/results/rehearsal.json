@@ -1,0 +1,62 @@
+{
+ "linear": {
+  "excess": {
+   "all": 1.31,
+   "V1": 0.54,
+   "V2": 2.3,
+   "dev": 1.6,
+   "test4": 0.95
+  },
+  "accepted_mean": 66.3,
+  "accepted_low10": 59.3,
+  "error_mean": 3.93,
+  "error_high10": 7.38,
+  "share_error_at_most_5": 0.72,
+  "share_also_accepting_60": 0.58
+ },
+ "hinge": {
+  "excess": {
+   "all": 0.93,
+   "V1": 0.57,
+   "V2": 1.41,
+   "dev": 1.04,
+   "test4": 0.83
+  },
+  "accepted_mean": 68.8,
+  "accepted_low10": 63.0,
+  "error_mean": 3.78,
+  "error_high10": 6.52,
+  "share_error_at_most_5": 0.72,
+  "share_also_accepting_60": 0.67
+ },
+ "hinge, lead only": {
+  "excess": {
+   "all": 3.06,
+   "V1": 1.08,
+   "V2": 5.38,
+   "dev": 2.29,
+   "test4": 2.78
+  },
+  "accepted_mean": 55.2,
+  "accepted_low10": 48.4,
+  "error_mean": 3.23,
+  "error_high10": 5.36,
+  "share_error_at_most_5": 0.82,
+  "share_also_accepting_60": 0.18
+ },
+ "hinge, three evidence terms": {
+  "excess": {
+   "all": 2.51,
+   "V1": 2.39,
+   "V2": 2.67,
+   "dev": 1.4,
+   "test4": 3.11
+  },
+  "accepted_mean": 52.6,
+  "accepted_low10": 42.2,
+  "error_mean": 3.87,
+  "error_high10": 6.27,
+  "share_error_at_most_5": 0.7,
+  "share_also_accepting_60": 0.12
+ }
+}

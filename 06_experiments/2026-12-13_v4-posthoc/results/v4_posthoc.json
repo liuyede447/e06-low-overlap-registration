@@ -1,0 +1,1189 @@
+{
+ "checks": {
+  "best_is_argmax": 1124,
+  "hard_matches_archive": 1124,
+  "pairs": 1124
+ },
+ "threshold": 0.02,
+ "hard_weights": [
+  4.626892411823508,
+  1.1792643619675283
+ ],
+ "low": {
+  "pairs": 721,
+  "e06_only": 63,
+  "hard_only": 4,
+  "both_ok": 499,
+  "pool_ok": 588,
+  "reasons_e06_only": {
+   "阈值内软冲突": 3,
+   "截断（边界附近）": 40,
+   "截断": 17,
+   "支持/重叠权重差异": 2,
+   "全部未通过阈值": 1
+  },
+  "reasons_hard_only": {
+   "全部未通过阈值": 2,
+   "支持/重叠权重差异": 2
+  },
+  "visits_with_flips": 31,
+  "net_by_visit": {
+   "464795": 7,
+   "438966": 6,
+   "466238": 4,
+   "455339": 4,
+   "467314": 3,
+   "422386": 3,
+   "468711": 3,
+   "422006": 2,
+   "437543": 2,
+   "467350": 2,
+   "421654": 2,
+   "471942": 2,
+   "423448": 2,
+   "468476": 2,
+   "468074": 1,
+   "467125": 1,
+   "466433": 1,
+   "468282": 1,
+   "467106": 1,
+   "466092": 1,
+   "420673": 1,
+   "468079": 1,
+   "422838": 1,
+   "468076": 1,
+   "466803": 1,
+   "468275": 1,
+   "435327": 1,
+   "469013": 1,
+   "467305": 1,
+   "468146": 1,
+   "437125": -1
+  },
+  "leave_one_visit_net_range": [
+   52,
+   60
+  ],
+  "max_single_visit_share": 0.119,
+  "k_e06_only": [
+   8,
+   10,
+   10,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19,
+   19,
+   21,
+   23,
+   24,
+   25,
+   27,
+   31,
+   33,
+   33,
+   34,
+   34,
+   35,
+   37,
+   37,
+   38,
+   38,
+   40,
+   45,
+   48,
+   48,
+   55,
+   58,
+   59,
+   60,
+   71,
+   74,
+   75,
+   77,
+   77,
+   79,
+   80,
+   83,
+   83,
+   89,
+   90,
+   95,
+   95,
+   104,
+   104,
+   104,
+   104,
+   106,
+   113,
+   121,
+   129,
+   132,
+   134,
+   183,
+   210,
+   222,
+   257,
+   264,
+   286,
+   331
+  ],
+  "k_hard_only": [
+   19,
+   110,
+   166,
+   225
+  ],
+  "hard_wrong_err_median": [
+   168.93,
+   3.494
+  ],
+  "conf_e06_in_e06_only": [
+   0.0027,
+   0.0349,
+   0.022,
+   0.0613,
+   0.0818,
+   0.0002,
+   0.0078,
+   0.0085,
+   0.0232,
+   0.0447,
+   0.043,
+   0.0381,
+   0.0225,
+   0.0361,
+   0.0613,
+   0.0222,
+   0.0435,
+   0.0249,
+   0.0288,
+   0.0334,
+   0.0476,
+   0.0295,
+   0.0247,
+   0.0242,
+   0.0222,
+   0.0,
+   0.04,
+   0.0535,
+   0.0227,
+   0.0378,
+   0.0374,
+   0.0642,
+   0.0286,
+   0.021,
+   0.0598,
+   0.0312,
+   0.084,
+   0.0862,
+   0.021,
+   0.0544,
+   0.0259,
+   0.0339,
+   0.0767,
+   0.0339,
+   0.0425,
+   0.0425,
+   0.0293,
+   0.0234,
+   0.0288,
+   0.0461,
+   0.0256,
+   0.0251,
+   0.0234,
+   0.0205,
+   0.0339,
+   0.0205,
+   0.0269,
+   0.0359,
+   0.0396,
+   0.0286,
+   0.0249,
+   0.0293,
+   0.0244
+  ]
+ },
+ "high": {
+  "pairs": 403,
+  "e06_only": 33,
+  "hard_only": 0,
+  "both_ok": 363,
+  "pool_ok": 400,
+  "reasons_e06_only": {
+   "截断": 11,
+   "截断（边界附近）": 21,
+   "全部未通过阈值": 1
+  },
+  "reasons_hard_only": {},
+  "visits_with_flips": 16,
+  "net_by_visit": {
+   "466433": 5,
+   "438966": 5,
+   "471942": 4,
+   "468275": 4,
+   "466238": 2,
+   "466803": 2,
+   "464795": 2,
+   "421005": 1,
+   "468282": 1,
+   "437543": 1,
+   "466731": 1,
+   "467106": 1,
+   "422386": 1,
+   "422838": 1,
+   "467351": 1,
+   "467305": 1
+  },
+  "leave_one_visit_net_range": [
+   28,
+   32
+  ],
+  "max_single_visit_share": 0.152,
+  "k_e06_only": [
+   20,
+   24,
+   28,
+   28,
+   30,
+   43,
+   47,
+   49,
+   57,
+   60,
+   61,
+   71,
+   73,
+   77,
+   98,
+   99,
+   103,
+   106,
+   119,
+   119,
+   143,
+   152,
+   161,
+   164,
+   187,
+   189,
+   222,
+   259,
+   299,
+   309,
+   312,
+   371,
+   816
+  ],
+  "k_hard_only": [],
+  "hard_wrong_err_median": [
+   167.88,
+   3.048
+  ],
+  "conf_e06_in_e06_only": [
+   0.0542,
+   0.0825,
+   0.0369,
+   0.071,
+   0.093,
+   0.0586,
+   0.0295,
+   0.0383,
+   0.0286,
+   0.0259,
+   0.0234,
+   0.0315,
+   0.0266,
+   0.0535,
+   0.0251,
+   0.0232,
+   0.03,
+   0.0544,
+   0.0247,
+   0.0283,
+   0.0403,
+   0.0449,
+   0.0217,
+   0.0237,
+   0.0271,
+   0.0327,
+   0.0435,
+   0.0312,
+   0.0322,
+   0.0332,
+   0.0278,
+   0.0244,
+   0.0513
+  ]
+ },
+ "weak_20_70": {
+  "pairs": 262,
+  "e06_only": 23,
+  "hard_only": 0,
+  "both_ok": 193,
+  "pool_ok": 225,
+  "reasons_e06_only": {
+   "截断（边界附近）": 16,
+   "支持/重叠权重差异": 1,
+   "全部未通过阈值": 1,
+   "阈值内软冲突": 1,
+   "截断": 4
+  },
+  "reasons_hard_only": {},
+  "visits_with_flips": 17,
+  "net_by_visit": {
+   "438966": 3,
+   "466238": 3,
+   "468711": 2,
+   "464795": 2,
+   "467125": 1,
+   "422006": 1,
+   "467350": 1,
+   "421654": 1,
+   "466092": 1,
+   "468079": 1,
+   "422838": 1,
+   "423448": 1,
+   "466803": 1,
+   "468275": 1,
+   "435327": 1,
+   "469013": 1,
+   "468476": 1
+  },
+  "leave_one_visit_net_range": [
+   20,
+   22
+  ],
+  "max_single_visit_share": 0.13,
+  "k_e06_only": [
+   21,
+   23,
+   24,
+   25,
+   27,
+   31,
+   33,
+   33,
+   34,
+   34,
+   35,
+   37,
+   37,
+   38,
+   38,
+   40,
+   45,
+   48,
+   48,
+   55,
+   58,
+   59,
+   60
+  ],
+  "k_hard_only": [],
+  "hard_wrong_err_median": [
+   167.23,
+   4.181
+  ],
+  "conf_e06_in_e06_only": [
+   0.0349,
+   0.0078,
+   0.0381,
+   0.0361,
+   0.0249,
+   0.0288,
+   0.0476,
+   0.0247,
+   0.0,
+   0.04,
+   0.0535,
+   0.0227,
+   0.0259,
+   0.0425,
+   0.0425,
+   0.0293,
+   0.0234,
+   0.0288,
+   0.0256,
+   0.0339,
+   0.0359,
+   0.0396,
+   0.0249
+  ]
+ },
+ "low_by_k": {
+  "0-10": {
+   "pairs": 53,
+   "e06_only": 1,
+   "hard_only": 0,
+   "both_ok": 2,
+   "pool_ok": 4,
+   "reasons_e06_only": {
+    "截断（边界附近）": 1
+   },
+   "reasons_hard_only": {},
+   "visits_with_flips": 1,
+   "leave_one_visit_net_range": [
+    0,
+    0
+   ],
+   "max_single_visit_share": 1.0,
+   "hard_wrong_err_median": [
+    170.81,
+    4.704
+   ]
+  },
+  "10-20": {
+   "pairs": 75,
+   "e06_only": 9,
+   "hard_only": 1,
+   "both_ok": 13,
+   "pool_ok": 28,
+   "reasons_e06_only": {
+    "支持/重叠权重差异": 1,
+    "截断（边界附近）": 6,
+    "截断": 2
+   },
+   "reasons_hard_only": {
+    "支持/重叠权重差异": 1
+   },
+   "visits_with_flips": 7,
+   "leave_one_visit_net_range": [
+    6,
+    9
+   ],
+   "max_single_visit_share": 0.25,
+   "hard_wrong_err_median": [
+    124.62,
+    3.048
+   ]
+  },
+  "20-35": {
+   "pairs": 107,
+   "e06_only": 10,
+   "hard_only": 0,
+   "both_ok": 64,
+   "pool_ok": 78,
+   "reasons_e06_only": {
+    "截断（边界附近）": 6,
+    "全部未通过阈值": 1,
+    "阈值内软冲突": 1,
+    "截断": 2
+   },
+   "reasons_hard_only": {},
+   "visits_with_flips": 8,
+   "leave_one_visit_net_range": [
+    8,
+    9
+   ],
+   "max_single_visit_share": 0.2,
+   "hard_wrong_err_median": [
+    163.135,
+    4.48
+   ]
+  },
+  "35-70": {
+   "pairs": 155,
+   "e06_only": 13,
+   "hard_only": 0,
+   "both_ok": 129,
+   "pool_ok": 147,
+   "reasons_e06_only": {
+    "截断（边界附近）": 10,
+    "支持/重叠权重差异": 1,
+    "截断": 2
+   },
+   "reasons_hard_only": {},
+   "visits_with_flips": 12,
+   "leave_one_visit_net_range": [
+    11,
+    12
+   ],
+   "max_single_visit_share": 0.154,
+   "hard_wrong_err_median": [
+    167.23,
+    4.005
+   ]
+  },
+  "70-inf": {
+   "pairs": 331,
+   "e06_only": 30,
+   "hard_only": 3,
+   "both_ok": 291,
+   "pool_ok": 331,
+   "reasons_e06_only": {
+    "阈值内软冲突": 2,
+    "截断（边界附近）": 17,
+    "截断": 11
+   },
+   "reasons_hard_only": {
+    "全部未通过阈值": 2,
+    "支持/重叠权重差异": 1
+   },
+   "visits_with_flips": 20,
+   "leave_one_visit_net_range": [
+    23,
+    27
+   ],
+   "max_single_visit_share": 0.148,
+   "hard_wrong_err_median": [
+    171.715,
+    3.2215
+   ]
+  }
+ },
+ "counter_examples_low": [
+  {
+   "i": 78,
+   "file": "00078.npz",
+   "band": "lo",
+   "visit": "466433",
+   "k": 225,
+   "overlap": 0.299,
+   "motion_m": 1.0,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 17,
+   "e06_ok": false,
+   "hard_ok": true,
+   "e06_idx": 7,
+   "hard_idx": 0,
+   "fallback": true,
+   "conf_e06": 0.0325,
+   "conf_hard": 0.1885,
+   "d_support": -2.908,
+   "d_overlap": -2.067,
+   "d_conflict": 12.314,
+   "err_e06": [
+    90.02,
+    0.822
+   ],
+   "err_hard": [
+    0.68,
+    0.007
+   ],
+   "err_pose": [
+    90.02,
+    0.822
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 1.635,
+   "lead": 5.628,
+   "free": 0.0325,
+   "reason": "全部未通过阈值"
+  },
+  {
+   "i": 81,
+   "file": "00081.npz",
+   "band": "lo",
+   "visit": "466433",
+   "k": 166,
+   "overlap": 0.267,
+   "motion_m": 1.0,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 10,
+   "e06_ok": false,
+   "hard_ok": true,
+   "e06_idx": 14,
+   "hard_idx": 0,
+   "fallback": true,
+   "conf_e06": 0.0427,
+   "conf_hard": 0.1973,
+   "d_support": -1.913,
+   "d_overlap": -5.526,
+   "d_conflict": 12.199,
+   "err_e06": [
+    179.02,
+    2.047
+   ],
+   "err_hard": [
+    1.31,
+    0.036
+   ],
+   "err_pose": [
+    179.02,
+    2.047
+   ],
+   "accepted": false,
+   "trust_minus_threshold": -6.713,
+   "lead": 2.968,
+   "free": 0.0427,
+   "reason": "全部未通过阈值"
+  },
+  {
+   "i": 674,
+   "file": "00674.npz",
+   "band": "lo",
+   "visit": "422838",
+   "k": 110,
+   "overlap": 0.109,
+   "motion_m": 1.09,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 1,
+   "e06_ok": false,
+   "hard_ok": true,
+   "e06_idx": 6,
+   "hard_idx": 0,
+   "fallback": false,
+   "conf_e06": 0.0038,
+   "conf_hard": 0.0043,
+   "d_support": -2.33,
+   "d_overlap": 2.421,
+   "d_conflict": 0.04,
+   "err_e06": [
+    4.7,
+    2.029
+   ],
+   "err_hard": [
+    0.62,
+    0.014
+   ],
+   "err_pose": [
+    4.7,
+    2.029
+   ],
+   "accepted": false,
+   "trust_minus_threshold": -3.418,
+   "lead": 0.132,
+   "free": 0.0038,
+   "reason": "支持/重叠权重差异"
+  },
+  {
+   "i": 838,
+   "file": "00838.npz",
+   "band": "lo",
+   "visit": "437125",
+   "k": 19,
+   "overlap": 0.257,
+   "motion_m": 0.88,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 1,
+   "e06_ok": false,
+   "hard_ok": true,
+   "e06_idx": 23,
+   "hard_idx": 25,
+   "fallback": false,
+   "conf_e06": 0.0037,
+   "conf_hard": 0.0083,
+   "d_support": 0.03,
+   "d_overlap": -0.388,
+   "d_conflict": 0.366,
+   "err_e06": [
+    176.36,
+    4.52
+   ],
+   "err_hard": [
+    4.9,
+    0.153
+   ],
+   "err_pose": [
+    176.36,
+    4.52
+   ],
+   "accepted": false,
+   "trust_minus_threshold": -3.018,
+   "lead": 0.008,
+   "free": 0.0037,
+   "reason": "支持/重叠权重差异"
+  }
+ ],
+ "accepted_errors_low": [
+  {
+   "i": 8,
+   "file": "00008.npz",
+   "band": "lo",
+   "visit": "421005",
+   "k": 91,
+   "overlap": 0.106,
+   "motion_m": 1.13,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 2,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 45,
+   "hard_idx": 45,
+   "fallback": false,
+   "conf_e06": 0.0022,
+   "conf_hard": 0.0022,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    175.23,
+    1.801
+   ],
+   "err_hard": [
+    175.23,
+    1.801
+   ],
+   "err_pose": [
+    175.23,
+    1.801
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 0.292,
+   "lead": 2.37,
+   "free": 0.0022,
+   "reason": ""
+  },
+  {
+   "i": 37,
+   "file": "00037.npz",
+   "band": "lo",
+   "visit": "468074",
+   "k": 62,
+   "overlap": 0.102,
+   "motion_m": 0.8,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": false,
+   "n_ok": 0,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 2,
+   "hard_idx": 2,
+   "fallback": false,
+   "conf_e06": 0.0098,
+   "conf_hard": 0.0098,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    109.92,
+    0.852
+   ],
+   "err_hard": [
+    109.92,
+    0.852
+   ],
+   "err_pose": [
+    109.92,
+    0.852
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 1.803,
+   "lead": 3.904,
+   "free": 0.0098,
+   "reason": ""
+  },
+  {
+   "i": 78,
+   "file": "00078.npz",
+   "band": "lo",
+   "visit": "466433",
+   "k": 225,
+   "overlap": 0.299,
+   "motion_m": 1.0,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 17,
+   "e06_ok": false,
+   "hard_ok": true,
+   "e06_idx": 7,
+   "hard_idx": 0,
+   "fallback": true,
+   "conf_e06": 0.0325,
+   "conf_hard": 0.1885,
+   "d_support": -2.908,
+   "d_overlap": -2.067,
+   "d_conflict": 12.314,
+   "err_e06": [
+    90.02,
+    0.822
+   ],
+   "err_hard": [
+    0.68,
+    0.007
+   ],
+   "err_pose": [
+    90.02,
+    0.822
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 1.635,
+   "lead": 5.628,
+   "free": 0.0325,
+   "reason": "全部未通过阈值"
+  },
+  {
+   "i": 667,
+   "file": "00667.npz",
+   "band": "lo",
+   "visit": "422838",
+   "k": 90,
+   "overlap": 0.163,
+   "motion_m": 1.08,
+   "both_checkable": true,
+   "suspect": true,
+   "pool_ok": true,
+   "n_ok": 1,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 5,
+   "hard_idx": 5,
+   "fallback": false,
+   "conf_e06": 0.001,
+   "conf_hard": 0.001,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    128.14,
+    2.325
+   ],
+   "err_hard": [
+    128.14,
+    2.325
+   ],
+   "err_pose": [
+    128.14,
+    2.325
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 0.899,
+   "lead": 1.233,
+   "free": 0.001,
+   "reason": ""
+  },
+  {
+   "i": 697,
+   "file": "00697.npz",
+   "band": "lo",
+   "visit": "468076",
+   "k": 132,
+   "overlap": 0.142,
+   "motion_m": 1.3,
+   "both_checkable": false,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 5,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 9,
+   "hard_idx": 9,
+   "fallback": false,
+   "conf_e06": 0.0007,
+   "conf_hard": 0.0007,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    85.87,
+    0.887
+   ],
+   "err_hard": [
+    85.87,
+    0.887
+   ],
+   "err_pose": [
+    85.87,
+    0.887
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 1.924,
+   "lead": 3.364,
+   "free": 0.0007,
+   "reason": ""
+  },
+  {
+   "i": 734,
+   "file": "00734.npz",
+   "band": "lo",
+   "visit": "466899",
+   "k": 23,
+   "overlap": 0.107,
+   "motion_m": 0.81,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": false,
+   "n_ok": 0,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 0,
+   "hard_idx": 0,
+   "fallback": false,
+   "conf_e06": 0.0,
+   "conf_hard": 0.0,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    179.93,
+    3.341
+   ],
+   "err_hard": [
+    179.93,
+    3.341
+   ],
+   "err_pose": [
+    179.93,
+    3.341
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 0.67,
+   "lead": 1.672,
+   "free": 0.0,
+   "reason": ""
+  },
+  {
+   "i": 761,
+   "file": "00761.npz",
+   "band": "lo",
+   "visit": "423448",
+   "k": 13,
+   "overlap": 0.129,
+   "motion_m": 0.74,
+   "both_checkable": true,
+   "suspect": false,
+   "pool_ok": true,
+   "n_ok": 1,
+   "e06_ok": false,
+   "hard_ok": false,
+   "e06_idx": 0,
+   "hard_idx": 0,
+   "fallback": false,
+   "conf_e06": 0.0098,
+   "conf_hard": 0.0098,
+   "d_support": 0.0,
+   "d_overlap": 0.0,
+   "d_conflict": -0.0,
+   "err_e06": [
+    38.29,
+    0.318
+   ],
+   "err_hard": [
+    38.29,
+    0.318
+   ],
+   "err_pose": [
+    38.29,
+    0.318
+   ],
+   "accepted": true,
+   "trust_minus_threshold": 0.112,
+   "lead": 1.183,
+   "free": 0.0098,
+   "reason": ""
+  }
+ ],
+ "accepted_errors_summary": {
+  "n": 7,
+  "accepted": 502,
+  "visits": {
+   "421005": 1,
+   "468074": 1,
+   "466433": 1,
+   "422838": 1,
+   "468076": 1,
+   "466899": 1,
+   "423448": 1
+  },
+  "pool_ok": 5,
+  "hard_ok": 1,
+  "both_checkable": 6,
+  "suspect": 1,
+  "trust_margin": [
+   0.292,
+   1.803,
+   1.635,
+   0.899,
+   1.924,
+   0.67,
+   0.112
+  ],
+  "k": [
+   91,
+   62,
+   225,
+   90,
+   132,
+   23,
+   13
+  ],
+  "overlap": [
+   0.106,
+   0.102,
+   0.299,
+   0.163,
+   0.142,
+   0.107,
+   0.129
+  ],
+  "err": [
+   [
+    175.23,
+    1.801
+   ],
+   [
+    109.92,
+    0.852
+   ],
+   [
+    90.02,
+    0.822
+   ],
+   [
+    128.14,
+    2.325
+   ],
+   [
+    85.87,
+    0.887
+   ],
+   [
+    179.93,
+    3.341
+   ],
+   [
+    38.29,
+    0.318
+   ]
+  ]
+ },
+ "accepted_correct_reference": {
+  "n": 495,
+  "trust_margin_median": 3.184,
+  "k_median": 82.0,
+  "overlap_median": 0.189
+ },
+ "solvable_low": {
+  "pairs": 588,
+  "e06": 562,
+  "hard": 503,
+  "e06_pct": 95.58,
+  "hard_pct": 85.54
+ },
+ "V1_dev_reference": {
+  "V1": {
+   "pairs": 653,
+   "full_only": 19,
+   "hard_only": 1,
+   "delta_pp": 2.76,
+   "ci95_space": [
+    1.01,
+    4.78
+   ],
+   "reasons": {
+    "full": {
+     "阈值内软冲突": 10,
+     "截断（边界附近）": 7,
+     "支持/重叠权重差异": 1,
+     "截断": 1
+    },
+    "hard": {
+     "完整打分选了超阈值候选": 1
+    }
+   },
+   "loso_net_range": [
+    11,
+    19
+   ],
+   "max_single_space_share": 0.389
+  },
+  "dev_loso": {
+   "pairs": 653,
+   "full_only": 33,
+   "hard_only": 9,
+   "delta_pp": 3.68,
+   "ci95_space": [
+    -0.41,
+    6.27
+   ],
+   "reasons": {
+    "full": {
+     "全部未通过阈值": 1,
+     "截断": 7,
+     "阈值内软冲突": 8,
+     "截断（边界附近）": 16,
+     "支持/重叠权重差异": 1
+    },
+    "hard": {
+     "完整打分选了超阈值候选": 5,
+     "完整打分选了超阈值候选（边界附近）": 2,
+     "支持/重叠权重差异": 2
+    }
+   },
+   "loso_net_range": [
+    9,
+    26
+   ],
+   "max_single_space_share": 0.625
+  },
+  "dev_insample": {
+   "pairs": 653,
+   "full_only": 19,
+   "hard_only": 10,
+   "delta_pp": 1.38,
+   "ci95_space": [
+    -1.06,
+    3.28
+   ],
+   "reasons": {
+    "full": {
+     "阈值内软冲突": 9,
+     "全部未通过阈值": 1,
+     "截断": 3,
+     "截断（边界附近）": 6
+    },
+    "hard": {
+     "完整打分选了超阈值候选": 3,
+     "支持/重叠权重差异": 4,
+     "完整打分选了超阈值候选（边界附近）": 3
+    }
+   },
+   "loso_net_range": [
+    1,
+    11
+   ],
+   "max_single_space_share": 0.889
+  }
+ },
+ "V2_reference": {
+  "pairs": 640,
+  "full_only": 15,
+  "hard_only": 8,
+  "k_full_only": [
+   21,
+   30,
+   33,
+   34,
+   40,
+   40,
+   43,
+   47,
+   50,
+   58,
+   68,
+   72,
+   103,
+   105,
+   202
+  ],
+  "k_hard_only": [
+   22,
+   52,
+   76,
+   111,
+   159,
+   178,
+   179,
+   241
+  ],
+  "weak_20_70": [
+   11,
+   2
+  ]
+ }
+}

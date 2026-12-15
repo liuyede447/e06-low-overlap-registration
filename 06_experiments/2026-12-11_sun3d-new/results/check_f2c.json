@@ -1,0 +1,50 @@
+{
+ "sequences": {
+  "brown_cogsci_1-brown_cogsci_1": {
+   "pairs": 136,
+   "low": 98,
+   "bad_pct": 0.0
+  },
+  "brown_cs_3-brown_cs3": {
+   "pairs": 133,
+   "low": 87,
+   "bad_pct": 15.037593984962406
+  },
+  "harvard_c3-hv_c3_1": {
+   "pairs": 144,
+   "low": 75,
+   "bad_pct": 0.0
+  },
+  "harvard_c5-hv_c5_1": {
+   "pairs": 450,
+   "low": 295,
+   "bad_pct": 0.0
+  },
+  "harvard_c6-hv_c6_1": {
+   "pairs": 206,
+   "low": 143,
+   "bad_pct": 0.0
+  },
+  "mit_dorm_next_sj-dorm_next_sj_oct_30_2012_scan1_erika": {
+   "pairs": 480,
+   "low": 212,
+   "bad_pct": 0.0
+  }
+ },
+ "missing": [],
+ "pairs": 1549,
+ "bad_pct": {
+  "all": 1.2911555842479019,
+  "low": 1.4285714285714286,
+  "worst_sequence": 15.037593984962406
+ },
+ "median_translation_m": 0.04216674028754786,
+ "overlap_against_published": {
+  "pairs": 1533,
+  "mean_abs_diff": 0.058768765818994685,
+  "corr": 0.8903272143432501,
+  "published_low": 901,
+  "of_them_low_here": 697
+ },
+ "accepted": false
+}

@@ -1,0 +1,47 @@
+{
+ "0.05": {
+  "accepted_mean": 68.6,
+  "accepts_nothing": 0,
+  "error_mean": 3.4,
+  "error_high10": 6.71,
+  "at_most_5": 0.78,
+  "and_accepts_60": 0.75,
+  "and_accepts_50": 0.78
+ },
+ "0.04": {
+  "accepted_mean": 65.8,
+  "accepts_nothing": 0,
+  "error_mean": 2.6,
+  "error_high10": 5.29,
+  "at_most_5": 0.87,
+  "and_accepts_60": 0.75,
+  "and_accepts_50": 0.87
+ },
+ "0.035": {
+  "accepted_mean": 64.1,
+  "accepts_nothing": 0,
+  "error_mean": 2.23,
+  "error_high10": 4.74,
+  "at_most_5": 0.92,
+  "and_accepts_60": 0.69,
+  "and_accepts_50": 0.92
+ },
+ "0.03": {
+  "accepted_mean": 61.6,
+  "accepts_nothing": 0,
+  "error_mean": 1.88,
+  "error_high10": 4.0,
+  "at_most_5": 0.94,
+  "and_accepts_60": 0.53,
+  "and_accepts_50": 0.9
+ },
+ "0.025": {
+  "accepted_mean": 58.1,
+  "accepts_nothing": 0,
+  "error_mean": 1.52,
+  "error_high10": 3.19,
+  "at_most_5": 0.98,
+  "and_accepts_60": 0.36,
+  "and_accepts_50": 0.82
+ }
+}
