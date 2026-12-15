@@ -1,7 +1,7 @@
 {
   "title": "How much does full-cloud geometry help low-overlap point cloud registration? Code, protocols and per-pair results",
   "upload_type": "software",
-  "description": "Code, pre-registered run protocols with their SHA-256 hashes, per-pair result files and figure scripts for the manuscript 'How Much Does Full-Cloud Geometry Help Low-Overlap Point Cloud Registration? True-Match Thresholds and Failure Modes across Three Sensors' (Y. Liu, submitted to Image and Vision Computing). The package contains the frozen three-weight selector E06, the runner scripts for the development, V1, V2, SceneFun3D (V4), KITTI and standard 3DMatch/3DLoMatch evaluations, and the per-pair poses and scores from which every table and figure is computed. Raw point clouds and third-party code are not redistributed.",
+  "description": "Code, pre-registered run protocols with their SHA-256 hashes, per-pair result files and figure scripts for the manuscript 'How Much Does Full-Cloud Geometry Help Low-Overlap Point Cloud Registration? True-Match Thresholds and Failure Modes across Three Sensors' (Y. Liu). The package contains the frozen three-weight selector E06, the runner scripts for the development, V1, V2, SceneFun3D (V4), KITTI and standard 3DMatch/3DLoMatch evaluations, and the per-pair poses and scores from which every table and figure is computed. Raw point clouds and third-party code are not redistributed.",
   "creators": [
     {
       "name": "Liu, Yede",
