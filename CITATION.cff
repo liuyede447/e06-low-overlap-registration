@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or these results, please cite the associated manuscript and this release."
 title: "How much does full-scan geometry help low-overlap point cloud registration? Code, protocols and per-pair results"
 type: software
-version: "1.0.1"
+version: "1.0.2"
 repository-code: "https://github.com/liuyede447/e06-low-overlap-registration"
 license: AGPL-3.0-only
 authors:

@@ -14,6 +14,7 @@ RegScorer are under the MIT License.
 | MAC++ | https://github.com/zhangxy0517/MAC-PLUS-PLUS | 360ab11 | MIT | its released FPFH, FCGF and Predator correspondence archives for 3DMatch/3DLoMatch |
 | FastMAC | https://github.com/Forrest-110/FastMAC | b6aa26f | MIT | reference scripts only |
 | TEASER++ | https://github.com/MIT-SPARK/TEASER-plusplus | 52a9c52 | MIT | reference scripts only |
+| GeoTransformer | https://github.com/qinzheng93/GeoTransformer | e7a135a | MIT | matcher and its own pose in the post hoc runs, with official weights; its C++ extension was compiled from the unmodified sources |
 | RegScorer | https://github.com/WHU-USI3DV/RegScorer | c907b16 | no licence file found | rescoring rival with official weights; obtain code and weights from the authors |
 
 Datasets (obtain from the original providers under their own terms): 3DMatch and 3DLoMatch, KITTI odometry, SceneFun3D

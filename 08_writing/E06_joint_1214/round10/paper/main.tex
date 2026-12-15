@@ -22,7 +22,7 @@
 
 \begin{frontmatter}
 
-\title{How Much Does Full-Scan Geometry Help Low-Overlap Point Cloud Registration? True-Match Thresholds and Failure Modes across Three Sensors}
+\title{How Much Does Full-Scan Geometry Help Low-Overlap Point Cloud Registration?}
 
 \author[inst1]{Yede Liu\corref{cor1}}
 \ead{liuyede0718@gmail.com}
@@ -43,15 +43,14 @@
 \end{highlights}
 
 \begin{abstract}
-When two 3D scans overlap by 10--30\%, outliers dominate matching and repeated structures often give a wrong pose more correspondence support than the true one.
-Full-scan verification exposes such false alignments because they intrude into observed free space or leave surfaces out of contact.
-Yet its cross-sensor gain without retuning, the split between observations and scoring rules, and the bottlenecks are under-quantified.
-We study all three with E06, a non-neural selector built from established cues that batch-refines up to 72 poses and ranks them by support, overlap and graded free-space conflict (three frozen weights; 60\,ms median post-matching GPU latency).
-In a single pre-registered run on 42 unseen SceneFun3D iPad LiDAR scenes, E06 met every criterion: it outperformed ten correspondence-based baseline variants by 17.89--21.78 percentage points (pp) in low-overlap recall, added 18.45\,pp over support alone on identical pools, and kept acceptance error to 1.39\%.
-On four locked 3DLoMatch scenes, E06 led those baselines by 20.11--23.43\,pp (FPFH) and 14.25--18.56\,pp (FCGF).
-These scenes were opened although an earlier indoor run (V2), which the protocol required to pass first, had failed two criteria, and the separate V2 acceptance rule left 5.12\% of accepted FPFH poses wrong there.
+When 3D scans overlap by 10--30\%, a wrong pose often gets more correspondence support than the true one.
+Full-scan verification exposes such poses through free-space and contact violations, but its cross-sensor gain, the share due to scoring rules and the bottlenecks are under-quantified.
+We study these with E06, a non-neural selector built from established cues that batch-refines up to 72 poses and ranks them by support, overlap and graded free-space conflict (three frozen weights; 60\,ms median post-matching GPU latency).
+In one pre-registered run on 42 unseen SceneFun3D iPad LiDAR scenes, E06 met every criterion, outperforming ten correspondence-based baseline variants by 17.89--21.78 percentage points (pp) in low-overlap recall, adding 18.45\,pp over support alone on identical pools, and keeping acceptance error to 1.39\%.
+On four locked 3DLoMatch scenes (905 pairs), E06 led those baselines by 20.11--23.43\,pp (FPFH) and 14.25--18.56\,pp (FCGF); post hoc with GeoTransformer matches, it led that matcher's own pose by 6.96\,pp ([4.75, 9.27]) and the strongest baseline by 4.42\,pp ([2.39, 6.59]).
+These scenes were opened although an earlier indoor run (V2), required by protocol to pass first, failed two criteria, and the separate V2 acceptance rule left 5.12\% of accepted FPFH poses wrong there.
 Without retuning, E06 exceeded refined HyperGCT by 24.0\,pp on 10--30\,m KITTI pairs.
-Exploratory diagnostics on reused development pools with injected reference poses showed that full-scan evidence roughly halved the true matches needed for reliable selection (131 to 63; hard threshold 63.5).
+On reused development pools with injected reference poses (exploratory), full-scan evidence roughly halved the true matches needed for reliable selection (131 to 63; hard threshold 63.5).
 Of 145 development failures, 71 never generated a correct pose.
 \end{abstract}
 
@@ -90,10 +89,9 @@ Rather than gating unrefined poses at a fixed conflict cutoff, E06 refines its e
 Only three scalar weights are fitted on a six-space indoor development split, and all constants remain frozen across every test.
 Two evaluation design choices keep these comparisons clean: every same-pool comparator picks from E06's identical refined candidate pool, separating scoring rules and input information from hypothesis generation; and each confirmatory test has a single primary run under written protocols fixed before target-data evaluation.
 
-Across three distinct sensor modalities, this frozen selector delivers substantial low-overlap gains.
 On 42 unseen SceneFun3D iPad LiDAR scenes (V4, Fig.~\ref{fig:main}a), E06 satisfied every pre-registered criterion, outperforming ten correspondence-based baseline variants by 17.89--21.78\,pp in low-overlap recall while adding 18.45\,pp over support alone on identical refined pools (Table~\ref{tab:v4}).
-It also achieved large system gains across the four locked 3DLoMatch scenes with both FPFH and FCGF matches (Table~\ref{tab:lomatch}), and transferred without retuning to outdoor KITTI LiDAR (Table~\ref{tab:kitti}).
-Where validation fell short, we report the outcomes in full: an earlier indoor run (V2) failed two criteria before the locked 3DLoMatch scenes were opened, and its separate acceptance threshold did not transfer to locked 3DLoMatch (5.12\% of accepted FPFH poses wrong; Sections~\ref{sec:lomatch} and~\ref{sec:v2}).
+It also led those baselines on the four locked 3DLoMatch scenes with FPFH and FCGF matches (Table~\ref{tab:lomatch}), and transferred without retuning to outdoor KITTI LiDAR (Table~\ref{tab:kitti}).
+An earlier indoor run (V2) failed two criteria before the locked 3DLoMatch scenes were opened, and its separate acceptance threshold did not transfer to locked 3DLoMatch (5.12\% of accepted FPFH poses wrong; Sections~\ref{sec:lomatch} and~\ref{sec:v2}).
 
 Exploratory diagnostics on reused development splits explain both the gains and the remaining bottleneck.
 With reference poses injected into each pool, full-scan cues roughly halve $k^\ast$, the true-correspondence count needed for 90\% selection accuracy, from 131 to 63.
@@ -137,7 +135,7 @@ Systematic failure anatomy is rarer still: Deep-PE \cite{gao2024deeppe} partitio
 \label{sec:formulation}
 A source cloud $\mathcal{X} = \{\mathbf{x}_i\}$ and a target cloud $\mathcal{Y} = \{\mathbf{y}_j\}$ are each expressed in their own sensor frame, with the sensor origin at $\mathbf{0}$.
 Registration seeks the rigid transformation $\mathcal{T}^\ast = (\mathbf{R}^\ast, \mathbf{t}^\ast) \in SE(3)$ aligning their shared surfaces.
-Putative correspondences $\mathcal{C} = \{(\mathbf{s}_i, \mathbf{d}_i)\}_{i=1}^{N}$ come from nearest-neighbor descriptor matching (FPFH \cite{rusu2009fpfh} in the primary multi-sensor experiments, or learned FCGF and Predator matches in Section~\ref{sec:lomatch}), capped by deterministic subsampling at $N \le 5{,}000$.
+Putative correspondences $\mathcal{C} = \{(\mathbf{s}_i, \mathbf{d}_i)\}_{i=1}^{N}$ come from nearest-neighbor descriptor matching (FPFH \cite{rusu2009fpfh} in the primary multi-sensor experiments, or learned FCGF, Predator and GeoTransformer matches in Section~\ref{sec:lomatch}), capped by deterministic subsampling at $N \le 5{,}000$.
 Given a reference pose $\mathcal{T}_{\mathrm{gt}}$ and inlier radius $\tau = 0.10$\,m, the true-match count is $k = |\{i : \|\mathbf{R}_{\mathrm{gt}}\mathbf{s}_i + \mathbf{t}_{\mathrm{gt}} - \mathbf{d}_i\|_2 < \tau\}|$.
 We use $k$ solely for offline diagnostics; the selector never accesses it.
 
@@ -235,7 +233,7 @@ Our evaluation separates datasets into three tiers: a development split for weig
     \item \textbf{Earlier indoor validation (V2):} 1,263 pairs across 15 spaces (640 low-overlap), evaluated once under a pre-registered protocol. Both V1 and V2 spaces fall within the Predator 3DMatch train/validation partition \cite{huang2021predator}.
     \item \textbf{Outdoor transfer (KITTI):} 2,706 automotive LiDAR pairs \cite{geiger2012kitti} in 0--10, 10--20 and 20--30\,m bands (1,968 at 10--30\,m), run once with frozen indoor weights under a five-criterion plan, all met.
     \item \textbf{Primary iPad LiDAR test (V4):} 721 low-overlap and 403 high-overlap pairs from 42 unseen SceneFun3D iPad LiDAR scenes \cite{delitzas2024scenefun3d}, held out for a single pre-registered run. Each scene is one SceneFun3D visit; the dataset gives no house identifiers, so two scenes may come from the same house.
-    \item \textbf{Standard 3DMatch/3DLoMatch test scenes:} the eight canonical test scenes \cite{zeng20173dmatch,huang2021predator}. Four (\texttt{home\_at}, \texttt{hotel\_uc}, \texttt{hotel1}, \texttt{mit\_76\_studyroom}) stayed locked until a single final run (only ground-truth files were parsed beforehand to count pairs); the other four were used during development.
+    \item \textbf{Standard 3DMatch/3DLoMatch test scenes:} the eight canonical test scenes \cite{zeng20173dmatch,huang2021predator}. Four (\texttt{home\_at}, \texttt{hotel\_uc}, \texttt{hotel1}, \texttt{mit\_76\_studyroom}) stayed locked until one judged run (only ground-truth files were parsed beforehand to count pairs) and were read once more for a post hoc GeoTransformer run; the other four were used during development.
 \end{itemize}
 A planned third indoor split (V3, new SUN3D sequences) was cancelled prior to any registration run after its reference poses failed quality screening (15.04\% bad pairs in one sequence vs.\ a 10\% ceiling).
 Throughout this paper, ``pre-registered'' denotes internal written protocols with code and data hashes recorded and reviewed before the primary registration run, after preparation-stage checks; hashes verify file integrity rather than external timestamps.
@@ -314,33 +312,39 @@ Across three alternative scene lists, leave-one-scene-out folds and strata of ca
 
 \subsection{Standard 3DMatch and 3DLoMatch test scenes}
 \label{sec:lomatch}
-Although the original V2 protocol conditioned opening the four locked 3DMatch/3DLoMatch test scenes on V2 passing, after V4 succeeded the author elected to unlock them for a single evaluation while keeping every frozen V2 parameter, comparator and criterion intact.
+Although the original V2 protocol conditioned opening the four locked 3DMatch/3DLoMatch test scenes on V2 passing, after V4 succeeded the author elected to unlock them for one judged evaluation while keeping every frozen V2 parameter, comparator and criterion intact.
 Every method received identical MAC++ correspondences (capped at 5,000 with a fixed seed), and only the four locked scenes entered judgment.
 Criterion A$'$ required E06 (separately for FPFH and FCGF) to beat all 12 baseline rows by $\ge 2.0$\,pp on 3DLoMatch, trail none in any individual scene, and lose $\le 0.5$\,pp on 3DMatch.
 Criterion B$'$ applied the older V2 acceptance threshold to FPFH 3DLoMatch pairs ($\le 5.0\%$ error at $\ge 50\%$ acceptance).
 Predator was designated descriptive on 3DLoMatch only, as the released Predator 3DMatch correspondences do not lie on the fragments (Supplementary Section~S8).
 
 Criterion A$'$ passed for both FPFH and FCGF (Table~\ref{tab:lomatch}).
-On the 905 locked 3DLoMatch pairs, E06 reached 58.34\% (FPFH) and 74.48\% (FCGF), surpassing the ten correspondence-based rows by 20.11--23.43\,pp and 14.25--18.56\,pp (smallest fragment-bootstrap lower bounds 17.03 and 11.61\,pp; note that fragment bootstrap captures within-scene spread across these four scenes rather than cross-scene inference).
+On the 905 locked 3DLoMatch pairs, E06 reached 58.34\% (FPFH) and 74.48\% (FCGF), surpassing the ten correspondence-based rows by 20.11--23.43\,pp and 14.25--18.56\,pp (smallest fragment-bootstrap lower bounds 17.03 and 11.61\,pp; these intervals cover spread within the four scenes only).
 E06 stayed ahead in every scene (minimum scene margins 6.67\,pp FPFH and 1.25\,pp FCGF, both in \texttt{mit\_76\_studyroom}) and gained +7.07 and +2.06\,pp minimum margins on the 778 high-overlap 3DMatch pairs.
 With learned Predator matches (descriptive), E06 achieved 79.34\% on locked 3DLoMatch (+5.08--12.27\,pp pooled across all twelve rows, trailing refined \texttt{line\_fine} by 0.42\,pp in \texttt{mit\_76\_studyroom}).
 
-Compared with full-scan and same-pool rules on the locked scenes, E06 led refined \texttt{line\_fine} by 10.61\,pp with FPFH ($[7.99, 13.42]$) and 6.41\,pp with FCGF ($[3.80, 9.16]$; raw margins 13.04 and 8.84\,pp).
+On the locked scenes, E06 also led refined \texttt{line\_fine} by 10.61\,pp with FPFH ($[7.99, 13.42]$) and 6.41\,pp with FCGF ($[3.80, 9.16]$; raw margins 13.04 and 8.84\,pp).
 Because the same-pool hard threshold was not part of the frozen V2 comparator list, this gain reflects the combined effect of full-pool dense refinement, candidate generation and graded scoring.
 On identical refined pools, E06 outperformed RegScorer by 5.41\,pp with FPFH ($[3.18, 7.61]$) and 10.61\,pp with FCGF ($[7.77, 13.45]$), leading in all four scenes for both descriptors (Supplementary Section~S8).
 
 Criterion B$'$ failed: the older V2 acceptance threshold accepted 488 of 905 FPFH pairs (53.92\%), of which 25 were wrong (5.12\%, concentrated in two scenes; descriptive FCGF and Predator errors were 5.14\% and 5.84\%).
-The V2 threshold (which produced 7.82\% error on V2 and 3.72\% on V4, reported descriptively) therefore did not transfer to these scenes, whereas the revised V4 hinge rule was not evaluated here.
+The V2 threshold (which produced 7.82\% error on V2 and 3.72\% on V4, reported descriptively) therefore did not transfer to these scenes.
 Still, as a ranking score on locked FPFH pairs, the V2 acceptance model achieved lower E-AURC than RegScorer (1.68 vs.\ 2.06; Supplementary Table~S17).
 
 For literature context on non-consecutive fragment pairs under correspondence RMSE $\le 0.2$\,m (Supplementary Section~S8), E06 reached 56.57\%, 72.70\% and 78.11\% on locked 3DLoMatch (868 pairs) and 59.88\%, 74.67\% and 79.60\% across all eight scenes (1,725 pairs, four used in development) with FPFH, FCGF and Predator.
 Because E06 reads full scans and MAC++ matches, these values are not directly comparable with correspondence-based published tables.
-Under the $(15^\circ, 30\,\mathrm{cm})$ criterion used by SVC \cite{zhang2024svc}, E06 reached 61.5\% (FPFH) and 75.9\% (FCGF) across all 1,781 3DLoMatch pairs; published SVC reports 45.76\% and 67.77\% there with different correspondence files, and 82.37\% with GeoTransformer matches \cite{zhang2024svcpreprint}, which we did not run.
-Execution details (one FCGF restart after a GPU driver error and pair-by-pair independent recomputation) are documented in Supplementary Section~S8.
+Under the $(15^\circ, 30\,\mathrm{cm})$ criterion used by SVC \cite{zhang2024svc}, E06 reached 61.5\% (FPFH) and 75.9\% (FCGF) across all 1,781 3DLoMatch pairs; published SVC reports 45.76\% and 67.77\% there with different correspondence files.
+
+After the three runs above, we read the same 905 pairs once more, post hoc, with GeoTransformer matches \cite{qin2022geotransformer} and unchanged E06 parameters (Supplementary Section~S9).
+E06 reached 80.88\%, 6.96\,pp above GeoTransformer's own pose after the same dense refinement (73.92\%; $[4.75, 9.27]$; 73.70\% without it).
+Its margin over the strongest correspondence-based row (refined HyperGCT) was 4.42\,pp ($[2.39, 6.59]$), against 20.11, 14.25 and 7.07\,pp with FPFH, FCGF and Predator; the system gain shrinks as the matches improve.
+The same-pool hard threshold, first run on these scenes here, trailed E06 by 1.88\,pp ($[0.95, 2.96]$).
+Of the 173 remaining failures, 127 had no correct pose in the pool.
+Across all eight scenes, four of them used in development, E06 reached 83.66\% with GeoTransformer matches; SVC reports 82.37\% with its own GeoTransformer correspondences \cite{zhang2024svcpreprint}, which is not directly comparable.
 
 \begin{table*}[t]
 \centering\footnotesize
-\caption{Registration recall (\%) on standard 3DMatch/3DLoMatch test scenes. Locked columns cover the four untouched scenes governing criterion A$'$; all-eight columns include four development-used scenes for literature orientation only. Baselines show densely refined outputs (raw outputs were lower in every column; locked full rows in Supplementary Table~S18). All methods share identical correspondences per descriptor; Predator is descriptive on 3DLoMatch only. Success: $\le 15^\circ$ and $\le 0.30$\,m. Pred.: Predator.}
+\caption{Registration recall (\%) on standard 3DMatch/3DLoMatch test scenes. Locked columns cover the four locked scenes governing criterion A$'$; all-eight columns include four development-used scenes for literature orientation only. Baselines show densely refined outputs (raw outputs were lower in every column; locked full rows in Supplementary Table~S18). All methods share identical correspondences per descriptor; Predator is descriptive on 3DLoMatch only. Success: $\le 15^\circ$ and $\le 0.30$\,m. Pred.: Predator.}
 \label{tab:lomatch}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lcccccccc}
@@ -366,14 +370,15 @@ Correct pose in pool & 64.4 & 81.9 & 84.5 & 96.7 & 97.9 & 66.3 & 81.9 & 85.0 \\
 
 \subsection{Outdoor LiDAR without retuning (KITTI)}
 \label{sec:kitti}
-Evaluated on outdoor KITTI LiDAR with zero weight retuning, E06's frozen indoor weights transferred across sensor, scale and scene geometry (Table~\ref{tab:kitti}, Fig.~\ref{fig:main}c).
+E06's frozen indoor weights transferred to outdoor KITTI LiDAR without refitting (Table~\ref{tab:kitti}, Fig.~\ref{fig:main}c).
 Across 1,968 pairs at 10--30\,m, E06 achieved 84.7\% (10--20\,m) and 48.6\% (20--30\,m), outperforming refined HyperGCT by 24.0\,pp ($[18.6, 31.0]$; +23.12\,pp, $[17.61, 29.48]$, under a uniform 0.6\,m threshold) and refined SC$^2$-PCR and TurboReg by 24.7--31.4\,pp.
-Same-pool ablations show why: removing free-space conflict dropped recall by 27.1\,pp, whereas the same-pool hard threshold matched E06 closely (+0.3\,pp, $[-1.5, 2.0]$).
-Removing sparse support actually raised recall by 2.2\,pp ($[-6.2, -0.4]$ for full minus no-support), consistent with noisier long-range FPFH support or indoor weight imbalance outdoors.
+The released HyperGCT weights were trained or validated on the sequences behind 1,663 of these pairs; on the 305 pairs of unseen sequence 08, E06 led by 16.7\,pp ($[6.3, 23.8]$, post hoc).
+Same-pool ablations explain the gain: removing free-space conflict dropped recall by 27.1\,pp, whereas the same-pool hard threshold matched E06 closely (+0.3\,pp, $[-1.5, 2.0]$).
+Removing sparse support raised recall by 2.2\,pp ($[-6.2, -0.4]$ for full minus no-support), consistent with noisier long-range FPFH support or indoor weight imbalance outdoors.
 
 \begin{table}[t]
 \centering
-\caption{Zero-tuning outdoor LiDAR transfer on KITTI (2,706 pairs; 1,968 at 10--30\,m) using frozen indoor weights $(w_1, w_2, w_3)$. Differences show E06 minus each method at 10--30\,m (95\% CIs). $^\S$TurboReg (MAE, wide) doubles compatibility and inlier thresholds (0.024 and 0.2 in scaled units); HyperGCT uses official KITTI weights. Published figures use different correspondences and are not comparable.}
+\caption{Zero-tuning outdoor LiDAR transfer on KITTI (2,706 pairs; 1,968 at 10--30\,m) using frozen indoor weights $(w_1, w_2, w_3)$. Differences show E06 minus each method at 10--30\,m (95\% CIs). $^\S$TurboReg (MAE, wide) doubles compatibility and inlier thresholds (0.024 and 0.2 in scaled units); HyperGCT uses official KITTI weights, trained on sequences 00--05 (1,651 of these 2,706 pairs) and validated on 06--07 (632). Published figures use different correspondences and are not comparable.}
 \label{tab:kitti}
 \scriptsize
 \setlength{\tabcolsep}{3.2pt}
@@ -519,11 +524,11 @@ In the weak-evidence regime $20 \le k < 70$ (169 V1 pairs), E06 boosted in-pool 
 The same-pool hard threshold achieved $k^\ast = 57.0$ (development), 65.8 (V1) and 63.5 (injected), with confidence intervals overlapping E06 in every panel (Table~\ref{tab:kstar}, Fig.~\ref{fig:kstar}).
 Paired $k^\ast$ differences spanned zero on development ($+11.7$) and injected ($+0.5$) pools and excluded zero only on V1 ($+19.0$, $[5.8, 36.9]$).
 Pair-level recall gaps mirror this pattern (Fig.~\ref{fig:same_info}): every point estimate favors E06, yet differences cross zero on development (+1.38\,pp in-sample), injected (+0.15\,pp), V2 (+1.09\,pp) and KITTI (+0.3\,pp, Table~\ref{tab:kitti}).
-Only exploratory V1 (+2.76\,pp, 19:1) and V4 (+8.18\,pp, where $\theta_{\mathrm{hard}}$ was not recalibrated for iPad LiDAR; Section~\ref{sec:v4}) exclude zero.
-On 3DMatch-derived pools and KITTI, most of the recall benefit therefore comes from reading full-scan observations rather than from graded versus hard conflict scoring.
-With every parameter frozen, the graded score did carry over to iPad LiDAR better than the fixed cutoff; whether it also beats a sensor-calibrated cutoff remains untested. The hard threshold also refits two weights and adds a fallback, so the two rules differ in more than the conflict term.
+Exploratory V1 (+2.76\,pp, 19:1), V4 (+8.18\,pp, where $\theta_{\mathrm{hard}}$ was not recalibrated for iPad LiDAR; Section~\ref{sec:v4}) and the post hoc GeoTransformer run on locked 3DLoMatch (+1.88\,pp) exclude zero.
+On 3DMatch-derived pools and KITTI, most of the recall benefit therefore comes from full-scan observations rather than graded versus hard conflict scoring.
+With every parameter frozen, the graded score carried over to iPad LiDAR better than the fixed cutoff; whether it beats a sensor-calibrated cutoff remains untested. The hard threshold also refits two weights and adds a fallback, so the rules differ beyond the conflict term.
 
-A retrospective ladder on the 640 V2 pairs using our implementation of published SVC \cite{zhang2024svc} (author code unavailable) reinforces this picture across pools.
+A retrospective ladder on the 640 V2 pairs using our implementation of published SVC \cite{zhang2024svc} (author code unavailable) supports this picture.
 On 200 SC$^2$-PCR hypotheses, SVC raised correct selections from 292 to 329; on E06's refined pools, the same check rose from 329 to 417, ordering by support and overlap before gating reached 447, and E06 selected 465 (+2.81\,pp, $[0.00, 5.15]$ over the strongest SVC variant).
 
 \begin{figure}[!htbp]
@@ -591,26 +596,25 @@ Measured against this floor, four families of same-information interventions yie
 (ii) expanding pivots from 2,000 to 8,000 increased raw coverage from 88.7\% to 93.4\%, but only 5 of 31 newly covered pairs reached the final pool and recall fell (6 rescued, 9 lost);
 (iii) splitting matches between generation and sparse verification \cite{dwork2015adaptiveholdout} dropped recall by 0.23--7.73\,pp, losing in all six spaces under strict spatial splits; and
 (iv) recomputing support after refinement or adding support planarity, grid concentration or many-to-one ratios shifted recall by $-6$ to $+4$ pairs, while 21 of 99 pooled mis-selections admitted no non-negative linear weighting of the three terms that could pick a valid pose.
-With nearly half of all failures never generated, stronger front-end matchers or observations independent of the scan geometry are more likely to help than reweighting the final pool.
 
 %% ============================================================================
 \section{Limitations and scope}
 \label{sec:limitations}
-Our confirmatory evidence comprises one pre-registered run on unseen iPad LiDAR (V4) and a single run on four locked 3DLoMatch scenes opened after V2 failed two criteria (see Supplementary Section~S8 for the protocol deviations).
+Our confirmatory evidence comprises one pre-registered run on unseen iPad LiDAR (V4) and one judged run on four locked 3DLoMatch scenes opened after V2 failed two criteria (protocol deviations in Supplementary Section~S8); the GeoTransformer run on those scenes is post hoc.
 V2 spaces fall inside the Predator train/validation partition, and no protocol underwent external human peer review beyond the author.
 All $k^\ast$, ablation and failure-map diagnostics come from reused splits and are exploratory; $k^\ast$ further relies on ground truth and cannot gate deployment.
 
 Margins against correspondence-based baselines are system differences because E06 uses full scans and sensor origins across the entire candidate pool, whereas those baselines inspect surfaces at most when refining one output.
 Only same-pool comparisons isolate full-scan scoring.
-There, outside exploratory V1, graded versus hard scoring spans zero on 3DMatch splits and KITTI, V4 used an uncalibrated cutoff, and locked 3DLoMatch omitted the hard threshold; we therefore make no claim that graded conflict outperforms a sensor-calibrated hard visibility filter.
+There, outside exploratory V1, graded versus hard scoring spans zero on development, V2 and KITTI, V4 used an uncalibrated cutoff, and locked 3DLoMatch included the hard threshold only in the post hoc GeoTransformer run (+1.88\,pp); we therefore make no claim that graded conflict outperforms a sensor-calibrated hard visibility filter.
 
 SVC was reimplemented on V2 only, and SCVC and MHopReg were not run.
 Official SVC code was unavailable, so we implemented its published rule retrospectively, after V4 and locked-scene comparator lists were frozen.
 MHopReg provides no public code link and uses a trained graph network; SCVC has public code \cite{scvc_code} but was not on any frozen comparator list.
-Among learned scorers, RegScorer outperformed E06 on V2 (+3.59\,pp) but trailed on V4 and locked 3DLoMatch; official splits exclude the eight 3DMatch test scenes from FCGF, Predator, HyperGCT and RegScorer training, though we did not audit weights individually or verify RegScorer's overlap with V2.
+Among learned scorers, RegScorer outperformed E06 on V2 (+3.59\,pp) but trailed on V4 and locked 3DLoMatch; official splits exclude the eight 3DMatch test scenes from FCGF, Predator, GeoTransformer, HyperGCT and RegScorer training, though we did not audit weights individually or verify RegScorer's overlap with V2.
 
 Finally, four practical boundaries apply.
-First, all diagnostics and non-3DLoMatch runs use FPFH; on locked 3DLoMatch, system gains narrowed from 20--23\,pp (FPFH) to 14--19\,pp (FCGF) and 5--12\,pp (Predator, descriptive), and margins with stronger matchers such as GeoTransformer remain untested.
+First, all $k^\ast$ and failure diagnostics and every judged run outside 3DLoMatch use FPFH; on locked 3DLoMatch, margins over the ten correspondence-based rows fell from 20--23\,pp (FPFH) to 4.4--7.5\,pp (GeoTransformer, post hoc).
 Second, while the refitted V4 rule bounded acceptance error on iPad LiDAR (1.39\%), the older V2 rule left 7.82\% (V2) and 5.12\% (locked 3DLoMatch, FPFH) of accepted poses wrong, and transfer of the refitted rule remains untested; new sensors therefore require acceptance recalibration.
 Third, Eq.~\eqref{eq:freespace} requires sensor origins and projects fused fragments from a single origin; although SceneFun3D's 0.82\,m median intra-fragment camera motion can induce spurious conflict, V4 margins held above 15.75\,pp even past 1\,m motion.
 Fourth, two numerical details affect exact reproduction.
@@ -623,7 +627,7 @@ In low-overlap point cloud registration, a correct pose frequently survives insi
 Frozen after development on six indoor spaces, E06 met every pre-registered criterion on unseen iPad LiDAR scenes, outperformed correspondence-based baselines across locked 3DLoMatch with both FPFH and FCGF matches, and transferred to outdoor KITTI LiDAR without retuning at 60\,ms post-matching GPU latency.
 Automatic pose acceptance transferred less reliably than pose selection: the older V2 threshold left 5.12\% of accepted FPFH poses wrong on locked 3DLoMatch, so a new sensor or scene type needs recalibration before poses are accepted unattended.
 Exploratory diagnostics on development pools show that full-scan observations themselves, rather than fine-grained scoring-rule tweaks, roughly halve the true matches needed for reliable selection, while leaving 118 of 145 remaining failures upstream of final scoring (71 never generated).
-Further progress in extreme low-overlap registration is therefore more likely to come from stronger correspondence generation and observations independent of the scan geometry used here than from additional reweighting of the final candidate pool.
+Further progress is therefore more likely to come from stronger correspondence generation and observations independent of the scan geometry than from reweighting the final candidate pool.
 
 \section*{CRediT authorship contribution statement}
 \textbf{Yede Liu:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Validation, Visualization, Writing -- original draft, Writing -- review \& editing.
@@ -638,7 +642,7 @@ This research received no specific grant from funding agencies in the public, co
 During the preparation of this work, the author used OpenAI Codex, Claude (Anthropic), and Google Antigravity to assist with literature searches; drafting and checking the experimental protocols; writing code, including analysis and plotting scripts; executing the experiments under the author's instructions; organizing and analyzing data; and drafting, formatting, and editing the manuscript. All figures were rendered by plotting scripts from stored point clouds and result files; no generative image model was used. The author directed the research, made the methodological decisions, and interpreted the results. After using these tools, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
 
 \section*{Data and code availability}
-{\raggedright The frozen E06 pipeline, evaluation protocols with SHA-256 hashes, and derived per-pair results are available from the GitHub repository \url{https://github.com/liuyede447/e06-low-overlap-registration} and archived as release v1.0.1 on Zenodo (\url{https://doi.org/10.5281/zenodo.25219338}, which resolves to the latest release). The released code and derived materials are provided under AGPL-3.0-only. Raw 3DMatch/3DLoMatch, KITTI and SceneFun3D/ARKitScenes data are not redistributed and must be obtained from their original providers under their respective licenses.\par}
+{\raggedright The frozen E06 pipeline, evaluation protocols with SHA-256 hashes, and derived per-pair results are available from the GitHub repository \url{https://github.com/liuyede447/e06-low-overlap-registration} and archived as release v1.0.2 on Zenodo (\url{https://doi.org/10.5281/zenodo.25219338}, which resolves to the latest release). The released code and derived materials are provided under AGPL-3.0-only. Raw 3DMatch/3DLoMatch, KITTI and SceneFun3D/ARKitScenes data are not redistributed and must be obtained from their original providers under their respective licenses.\par}
 
 \section*{Acknowledgements}
 The author thanks Sichuan Normal University for providing the research environment for this study.
