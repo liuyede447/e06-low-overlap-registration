@@ -32,7 +32,7 @@
 \item Pre-registered iPad LiDAR test: +17.9--21.8 pp over 10 match-based baseline variants.
 \item Locked 3DLoMatch scenes: +20.1--23.4 pp (FPFH) over the same public baselines.
 \item Same refined iPad LiDAR pools: full-scan cues add 18.45 pp over support alone.
-\item iPad LiDAR acceptance rule: 1.39\% wrong; older V2 rule: 5.1\% on locked 3DLoMatch.
+\item iPad acceptance rule: 1.39\% wrong; separate V2 rule: 5.12\% wrong on locked 3DLoMatch.
 \item On development pairs, nearly half of failures never generate a correct pose.
 \end{highlights}
 
@@ -68,7 +68,7 @@ Fig.~\ref{fig:motivation} shows one such pair: the candidate with the most corre
 \begin{figure*}[t]
     \centering
     \includegraphics[width=\textwidth]{figures/fig1_motivation.pdf}
-    \caption{\textbf{On the same refined candidates, full-cloud evidence changes which pose wins.} Pre-registered V2 run, which failed two of its pre-registered criteria (Table~\ref{tab:v2_prereg}); the main test is V4 (Fig.~\ref{fig:main}a). (a) Pair 13497 (16.6\% overlap) is the median-overlap pair among the 119 pairs that E06 rescued relative to support-only selection, chosen after the run for illustration. Source in orange, target in blue; all panels share one camera and scale, and the values give rotation and translation errors. (b) Discordant outcomes on the 640 low-overlap pairs and paired success-rate differences in percentage points with 95\% physical-space cluster bootstrap intervals. Both controls choose from the same refined pool as E06; the hard threshold also uses the full-cloud evidence, support-only selection does not.}
+    \caption{\textbf{On the same refined candidates, full-scan evidence changes which pose wins.} Pre-registered V2 run, which failed two of its pre-registered criteria (Table~\ref{tab:v2_prereg}); the main test is V4 (Fig.~\ref{fig:main}a). (a) Pair 13497 (16.6\% overlap) is the median-overlap pair among the 119 pairs that E06 rescued relative to support-only selection, chosen after the run for illustration. Source in orange, target in blue; all panels share one camera and scale, and the values give rotation and translation errors. (b) Discordant outcomes on the 640 low-overlap pairs and paired success-rate differences in percentage points with 95\% physical-space cluster bootstrap intervals. Both controls choose from the same refined pool as E06; the hard threshold also uses the full-scan evidence, support-only selection does not.}
     \label{fig:motivation}
 \end{figure*}
 
@@ -123,7 +123,7 @@ Efraim and Francos \cite{efraim2024largeerrors} showed that the maximum-consensu
 SVC \cite{zhang2024svc}, published in this journal and the work closest to ours, places the sensor at the scan origin, orders hypotheses by inlier count and accepts the first that passes bidirectional line-of-sight checks.
 Deep-PE \cite{gao2024deeppe} and RegScorer \cite{yang2026regscorer} train networks to score candidate poses.
 Sensor-origin visibility, refinement before selection and graded free-space penalties are therefore all known; Supplementary Section~S4 compares the schemes component by component.
-What we add is measurement: a frozen combination of these cues, compared on the same pools with an SVC-style hard threshold, and an empirical true-match threshold $k^\ast$.
+What we add is measurement: a frozen combination of these cues, compared on the same pools with a same-pool hard threshold, and an empirical true-match threshold $k^\ast$.
 Failure analysis is rarer.
 Deep-PE \cite{gao2024deeppe} split its failures into matching, estimation and evaluation errors, but we know of no study that follows correct hypotheses through every truncation and refinement stage while also measuring the subsampling noise floor and testing same-information fixes against it.
 
@@ -216,7 +216,7 @@ and the best-scoring pose is returned; the floor 0.3 and offset 0.02 keep the lo
 The weights $(w_1, w_2, w_3) = (3.1605, 1.1940, 78.9339)$ were fitted once on the 653 low-overlap development pairs by conditional logistic regression, in which the likelihood of a pool is the softmax mass on its correct candidates (standardized features, L2 penalty 0.5, Newton steps with backtracking), and then frozen.
 For KITTI the weights stay unchanged and only the input is adapted: lengths are divided by 6 (the customary 0.6\,m outdoor inlier threshold against 0.1\,m indoors), axes are permuted to the camera convention and the 0.3\,m voxelized scans of the MAC++ archive are used; every other parameter keeps its indoor value in these scaled units.
 
-To separate the observations from the scoring rule, an \textbf{SVC-style hard-threshold control} reads the same refined candidates and the same evidence.
+To separate the observations from the scoring rule, a \textbf{same-pool hard threshold} in the style of SVC reads the same refined candidates and the same evidence.
 It discards candidates with $f_{m,1} + f_{m,2} > \theta_{\mathrm{hard}}$ (keeping all if none pass) and ranks the rest by $w_1' \log\max(b_m, 0.3) + w_2' \log[(o_{m,1}+0.02)(o_{m,2}+0.02)]$.
 Its threshold $\theta_{\mathrm{hard}} = 0.02$ was the best of eight grid values on the development pairs, with $(w_1', w_2') = (4.6269, 1.1793)$ refitted at that value.
 It shares SVC's 0.10\,m tolerance and sensor-origin reasoning but differs from published SVC in refinement, sampling, range-image resolution, how the two directions are combined, ranking and fitting (Supplementary Section~S4), so we do not call it SVC.
@@ -247,7 +247,7 @@ KITTI intervals resample 98 connected groups of scan-sharing pairs (68 at 10--30
 With six development spaces, and with scene-level resampling on V4 where visits of one house cannot be grouped, some intervals may be too narrow.
 
 The \emph{correspondence-based baselines} estimate poses from correspondences alone; they are five configurations of three methods, TurboReg \cite{yan2025turboreg} (IN, MAE, MSE), SC$^2$-PCR \cite{chen2022sc2pcr} and HyperGCT \cite{zhang2025hypergct}, each reported raw and after the same five-step dense refinement of its single output, which does read the scan surfaces.
-The \emph{same-information comparators} also read the full scans: the hard-threshold control above and our earlier full-cloud system \texttt{line\_fine}, which applies SVC's bidirectional line-of-sight test (occluded share below 0.02) to 72 IRLS poses, keeps poses above 30\% of the best support and ranks by support weighted with surface terms (details in Supplementary Section~S7).
+The \emph{same-information comparators} also read the full scans: the same-pool hard threshold above and our earlier full-scan system \texttt{line\_fine}, which applies SVC's bidirectional line-of-sight test (occluded share below 0.02) to 72 IRLS poses, keeps poses above 30\% of the best support and ranks by support weighted with surface terms (details in Supplementary Section~S7).
 Two more rules choose from E06's refined pool for context: correspondence support alone and the learned scorer RegScorer \cite{yang2026regscorer}.
 
 The pre-registered runs also test whether an output can be trusted.
@@ -259,7 +259,7 @@ Criteria B1--B4 bound the error among accepted pairs, require a minimum acceptan
 \subsection{Main test: unseen iPad LiDAR scenes (V4)}
 \label{sec:v4}
 Reference poses use the COLMAP trajectories that SceneFun3D registers to its laser scans, and 709 of the 721 low-overlap pairs could be checked against those scans at both ends.
-Before the primary registration run, and after data preparation and inspection of reference poses and pair lists, the protocol fixed the endpoints, comparators, thresholds, seeds and stopping cases. One list rule, the 20$^\circ$ axis tolerance, was set after inspecting the first four visits; without these visits the smallest A1 margin was $+17.18$\,pp (lower bound 13.41, Supplementary Table~S4).
+Before the primary registration run, and after data preparation and inspection of reference poses and pair lists, the protocol fixed the endpoints, comparators, thresholds, seeds and stopping cases. One list rule, the 20$^\circ$ axis tolerance, was set after inspecting the first four scenes; without these scenes the smallest A1 margin was $+17.18$\,pp (lower bound 13.41, Supplementary Table~S4).
 Two AI tools, Codex and Antigravity, reviewed the frozen plan (see the declaration on generative AI); no human reviewer did.
 The author authorized the run through execution instructions written before it, which allowed a single run once both reviews passed; the run started under those instructions (plan SHA-256 \texttt{613a59ae\ldots bd6c}).
 The primary endpoint A1 required E06 to beat all 12 comparators (the ten public variants and \texttt{line\_fine} raw and refined) by at least 2.0\,pp with a positive lower bound; high-overlap non-inferiority (A2, lower bound above $-1.0$\,pp) and acceptance (B1--B4) were secondary.
@@ -290,14 +290,14 @@ Support only & 59.50 & +18.45 [14.58, 22.21] & 94.04 & +4.22 [1.80, 7.00] \\
 The frozen report classified the outcome as case~1: A1, A2 and all four acceptance criteria passed (Table~\ref{tab:v4}, Fig.~\ref{fig:main}a).
 On low-overlap pairs E06 reached 77.95\% against 56.17--60.06\% for the ten public variants, and the twelve margins ranged from +17.89\,pp (refined SC$^2$-PCR, $[14.22, 21.57]$) to +21.78\,pp.
 On high-overlap pairs it reached 98.26\%, with a smallest margin of +3.23\,pp ($[0.90, 5.98]$).
-The acceptance rule accepted 502 of 721 low-overlap pairs (69.6\%) with 7 wrong (1.39\%; upper 95\% bound 2.60\%, the larger of a visit-cluster bootstrap bound and a one-sided Clopper--Pearson bound).
+The acceptance rule accepted 502 of 721 low-overlap pairs (69.6\%) with 7 wrong (1.39\%; upper 95\% bound 2.60\%, the larger of a scene-cluster bootstrap bound and a one-sided Clopper--Pearson bound).
 Its excess risk--coverage area was 74.3\% and 71.3\% below that of the two controls.
 The existing-score control had its threshold fixed at $+\infty$ by the protocol and accepted nothing, so the 69.6\,pp acceptance margin over it simply equals E06's acceptance share.
 
 The same refined pools isolate the observations.
 Selecting by correspondence support alone was 18.45\,pp less accurate ($[14.58, 22.21]$; 144 pairs rescued, 11 lost), a pre-specified report item that repeats the V2 value of 18.44\,pp on a new sensor, and RegScorer was 10.26\,pp less accurate ($[7.95, 12.50]$).
 \texttt{line\_fine} reached only 82.63\% and 83.13\% on high-overlap pairs, below every public variant and below support-only selection (94.04\%); a post hoc replay of its near-half-turn failures, selected by outcome, found that the pool held no valid pose in 61 of 174 and that its fixed visibility gate removed every valid pose in 110 of 174 (on V2, 56 and 34 of 92).
-Its low-overlap margins of +19.56 and +19.14\,pp may therefore overstate the gap between E06 and a working full-cloud system, although the ten public rows pass A1 on their own.
+Its low-overlap margins of +19.56 and +19.14\,pp may therefore overstate the gap between E06 and a working full-scan system, although the ten public rows pass A1 on their own.
 The registered descriptive comparison with the same-pool hard threshold gave +8.18\,pp ($[5.66, 11.01]$; 63:4 pairs).
 Post hoc, 57 of the 63 pairs won by E06 were correct poses whose conflict exceeded the threshold fitted on 3DMatch; 13.7\% of E06's correct V4 winners exceeded it, against 3.0\% on development pairs.
 This margin is consistent with a threshold that did not transfer to the iPad sensor rather than with better ranking within the threshold, and we did not test a sensor-calibrated threshold.
@@ -309,7 +309,7 @@ Across three alternative scene lists, leave-one-scene-out folds and strata of ca
 \begin{figure*}[t]
     \centering
     \includegraphics[width=\textwidth]{figures/fig3_main.pdf}
-    \caption{\textbf{Paired success-rate differences on indoor low-overlap pairs and KITTI at 10--30\,m.} (a) V4, the main pre-registered test (721 pairs, 42 SceneFun3D visits; intervals resample visits). (b) V2 (640 pairs, 15 physical spaces; intervals resample spaces). (c) KITTI 10--30\,m, zero retuning (1,968 pairs; intervals resample 68 groups of scan-sharing pairs). Raw and densely refined outputs of the correspondence-based public methods are shown separately; \texttt{line\_fine} is our earlier full-cloud system (V4 and V2). Same-pool rules choose from E06's refined candidates and are shown for context. Points are paired differences and bars 95\% cluster-bootstrap intervals; positive values favor E06. Dashes indicate unavailable comparisons. V2 failed two of its pre-registered criteria (Table~\ref{tab:v2_prereg}), and on V4 \texttt{line\_fine}'s high-overlap recall suggests it did not work as intended (Section~\ref{sec:v4}).}
+    \caption{\textbf{Paired success-rate differences on indoor low-overlap pairs and KITTI at 10--30\,m.} (a) V4, the main pre-registered test (721 pairs, 42 SceneFun3D scenes; intervals resample scenes). (b) V2 (640 pairs, 15 physical spaces; intervals resample spaces). (c) KITTI 10--30\,m, zero retuning (1,968 pairs; intervals resample 68 groups of scan-sharing pairs). Raw and densely refined outputs of the correspondence-based public methods are shown separately; \texttt{line\_fine} is our earlier full-scan system (V4 and V2). Same-pool rules choose from E06's refined candidates and are shown for context. Points are paired differences and bars 95\% cluster-bootstrap intervals; positive values favor E06. Dashes indicate unavailable comparisons. V2 failed two of its pre-registered criteria (Table~\ref{tab:v2_prereg}), and on V4 \texttt{line\_fine}'s high-overlap recall suggests it did not work as intended (Section~\ref{sec:v4}).}
     \label{fig:main}
 \end{figure*}
 
@@ -320,7 +320,7 @@ The rules for it were fixed in the V2 plan before V2 was run and were not change
 Criterion A$'$ requires E06, separately for FPFH and FCGF matches, to exceed each of the twelve baseline rows (five correspondence-based configurations and \texttt{line\_fine}, raw and refined) by at least 2.0\,pp on the low-overlap pairs, to fall below none of them in any scene, and to lose no more than 0.5\,pp on high-overlap pairs.
 Criterion B$'$ applies the V2 acceptance threshold to the FPFH low-overlap pairs and requires at most 5.0\% wrong among accepted poses with at least half of the pairs accepted.
 Predator matches are reported on 3DLoMatch only and judge nothing, because the released Predator correspondences for the locked 3DMatch scenes do not lie on the fragments (Supplementary Section~S8).
-Before the unlock, only Antigravity reviewed the unlock record, as Codex had no quota left.
+Before the unlock, only one of the two AI reviewers, Antigravity, reviewed the unlock record.
 
 Criterion A$'$ held for both descriptors (Table~\ref{tab:lomatch}).
 On the 905 low-overlap pairs, E06 reached 58.34\% with FPFH and 74.48\% with FCGF, exceeding the ten correspondence-based rows by 20.11--23.43\,pp and 14.25--18.56\,pp; the smallest fragment-bootstrap lower bounds were 17.03 and 11.61\,pp. These margins are system gains: they include E06's reading of the full scans, which the correspondence-based methods use only in refining their single output, as well as differences in candidate generation and ranking.
@@ -331,7 +331,7 @@ The fragment bootstrap resamples pairs within these four scenes and describes wi
 
 The margins over \texttt{line\_fine} are the closest this test comes to equal inputs: \texttt{line\_fine} also reads both scans, but it builds its own candidates.
 E06 exceeded refined \texttt{line\_fine} by 10.61\,pp with FPFH ($[7.99, 13.42]$) and 6.41\,pp with FCGF ($[3.80, 9.16]$), and the raw variant by 13.04 and 8.84\,pp, so on these scenes E06 does better than this particular full-scan selector.
-The hard-threshold control of Section~\ref{sec:sameinfo} was not in the frozen comparator list, so the test cannot attribute this margin to graded scoring rather than to dense refinement of every candidate, \texttt{line\_fine}'s fixed gate or its candidate generator.
+The same-pool hard threshold of Section~\ref{sec:sameinfo} was not in the frozen comparator list, so the test cannot attribute this margin to graded scoring rather than to dense refinement of every candidate, \texttt{line\_fine}'s fixed gate or its candidate generator.
 On the same pools RegScorer had lower recall than E06 by 5.41\,pp with FPFH ($[3.18, 7.61]$) and 10.61\,pp with FCGF ($[7.77, 13.45]$), and E06 was ahead in all four scenes for both descriptors (Supplementary Section~S8); in the protocol's wording, E06 had higher recall on these four scenes, which according to the official split and training code (not checked weight by weight) RegScorer was not trained on.
 
 Criterion B$'$ failed.
@@ -339,12 +339,12 @@ The threshold accepted 488 of the 905 FPFH low-overlap pairs (53.92\%), above th
 The error concentrated in two scenes (Supplementary Section~S8); with FCGF and Predator matches, reported without a criterion, the same threshold let through 5.14\% and 5.84\% wrong poses.
 The V2 acceptance threshold, which had let through 7.82\% wrong poses on V2 and 3.72\% on V4 (reported only there), therefore did not transfer to these scenes; the refitted rule that passed on V4 was not part of this test. On these scenes the V2 acceptance model can rank poses but does not bound their error. By excess area under the risk--coverage curve it still ordered poses better than the RegScorer score (1.68 against 2.06 with FPFH; Supplementary Table~S17).
 
-Under the literature protocol (correspondence RMSE at most 0.2\,m; Supplementary Section~S8), E06 reached 57.79\%, 73.15\% and 78.78\% on the locked 3DLoMatch pairs with FPFH, FCGF and Predator matches, and 60.79\%, 75.06\% and 80.05\% on all eight scenes, four of which were used during development. These runs read the full scans and use the MAC++ correspondence files, so they are not comparable with correspondence-based rows of published tables. Under the $(15^\circ, 30\,\mathrm{cm})$ criterion of Table~\ref{tab:lomatch}, which SVC also uses, E06 reached 61.5\% (FPFH) and 75.9\% (FCGF) on all 1,781 3DLoMatch pairs; SVC, the closest published full-scan method, reports 45.76\% and 67.77\% there with other correspondence files, and 82.37\% with GeoTransformer matches, which we did not run (arXiv version of \cite{zhang2024svc}, arXiv:2409.05065).
+Under the literature protocol (correspondence RMSE at most 0.2\,m on non-consecutive fragment pairs, as in the benchmark utilities; Supplementary Section~S8), E06 reached 56.57\%, 72.70\% and 78.11\% on the 868 locked 3DLoMatch pairs with FPFH, FCGF and Predator matches, and 59.88\%, 74.67\% and 79.60\% on all eight scenes, four of which were used during development. These runs read the full scans and use the MAC++ correspondence files, so they are not comparable with correspondence-based rows of published tables. Under the $(15^\circ, 30\,\mathrm{cm})$ criterion of Table~\ref{tab:lomatch}, which SVC also uses, E06 reached 61.5\% (FPFH) and 75.9\% (FCGF) on all 1,781 3DLoMatch pairs; SVC, the closest published full-scan method, reports 45.76\% and 67.77\% there with other correspondence files, and 82.37\% with GeoTransformer matches, which we did not run (arXiv version of \cite{zhang2024svc}, arXiv:2409.05065).
 FCGF stopped after 49 pairs with a GPU driver error and was restarted once with the same command and code; a recomputation from the stored poses, with separately written code that does not import the runner, agreed pair by pair for FPFH and FCGF (Supplementary Section~S8).
 
 \begin{table*}[t]
 \centering\footnotesize
-\caption{Registration recall (\%) on the standard 3DMatch/3DLoMatch test scenes. Locked columns: the four scenes not used before this single run, which alone decide criterion A$'$. All-eight columns add the four scenes used during development and are given for orientation only (the literature protocol is reported in the text). Baselines are shown after refinement; raw variants were lower in every column (full table: Supplementary Table~S18). All methods share the same correspondences for a given descriptor. Predator is reported on 3DLoMatch only. Success: rotation error $\le 15^\circ$ and translation error $\le 0.30$\,m. Pred.: Predator.}
+\caption{Registration recall (\%) on the standard 3DMatch/3DLoMatch test scenes. Locked columns: the four scenes not used before this single run, which alone decide criterion A$'$. All-eight columns add the four scenes used during development and are given for orientation only (the literature protocol is reported in the text). Baselines are shown after refinement; raw variants were lower in every column (locked columns in Supplementary Table~S18). All methods share the same correspondences for a given descriptor. Predator is reported on 3DLoMatch only. Success: rotation error $\le 15^\circ$ and translation error $\le 0.30$\,m. Pred.: Predator.}
 \label{tab:lomatch}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lcccccccc}
@@ -399,7 +399,7 @@ HyperGCT & 95.4 & 62.8 & 22.1 & $+$24.3 [18.9, 31.2] \\
 \textbf{E06 (indoor w.)} & \textbf{98.6} & \textbf{84.7} & \textbf{48.6} & -- \\
 \midrule
 Without free space & 95.8 & 60.1 & 19.1 & $+$27.1 [23.9, 32.5] \\
-Hard free-space test & 98.2 & 83.1 & 49.5 & $+$0.3 [$-$1.5, 2.0] \\
+Hard threshold (same pool) & 98.2 & 83.1 & 49.5 & $+$0.3 [$-$1.5, 2.0] \\
 Without match support & 99.9 & 86.6 & 51.1 & $-$2.2 [$-$6.2, $-$0.4] \\
 Match support only & 93.5 & 52.6 & 17.3 & $+$31.7 [28.5, 36.7] \\
 Refined-pool oracle ceiling & 99.9 & 87.2 & 52.7 & -- \\
@@ -481,7 +481,7 @@ These counts show which term moved the score, not which observation a correct ch
 \begin{figure*}[t]
     \centering
     \includegraphics[width=\textwidth]{figures/fig5_cases.pdf}
-    \caption{\textbf{Where full-cloud terms change the winner on development pairs.} Of 653 development low-overlap pairs, 379 were correct under both support-only selection and E06, 129 were rescued by E06, 3 were lost, 24 failed under both rules although the pool held a correct pose, and 118 had no correct pose in the pool. The two rows show the rescued and the lost pair whose free-space score difference is the median within its group (00002 and 01211); target in blue, source in orange, one view per pair. The $3\times$ details show the same boxed region across poses. Errors give rotation and translation. Bars show signed, weighted differences (E06 winner minus support winner). Positive values favor the E06 selection regardless of correctness. Totals precede rounding. The weights were fitted on this split, so the counts are in-sample and the decomposition is descriptive.}
+    \caption{\textbf{Where full-scan terms change the winner on development pairs.} Of 653 development low-overlap pairs, 379 were correct under both support-only selection and E06, 129 were rescued by E06, 3 were lost, 24 failed under both rules although the pool held a correct pose, and 118 had no correct pose in the pool. The two rows show the rescued and the lost pair whose free-space score difference is the median within its group (00002 and 01211); target in blue, source in orange, one view per pair. The $3\times$ details show the same boxed region across poses. Errors give rotation and translation. Bars show signed, weighted differences (E06 winner minus support winner). Positive values favor the E06 selection regardless of correctness. Totals precede rounding. The weights were fitted on this split, so the counts are in-sample and the decomposition is descriptive.}
     \label{fig:cases}
 \end{figure*}
 
@@ -505,7 +505,7 @@ Selection rule & Dev natural & V1 natural (OOS) & Dev injected \\
  & (535 pairs) & (574 pairs) & (653 pairs) \\
 \midrule
 Support only & 136.2 [101.7, 279.3] & 109.2 [76.4, 151.2] & 131.2 [99.1, 258.2] \\
-SVC-style hard ctrl. & 57.0 [50.3, 58.9] & 65.8 [39.9, 109.9] & 63.5 [58.8, 67.9] \\
+Hard threshold (same pool) & 57.0 [50.3, 58.9] & 65.8 [39.9, 109.9] & 63.5 [58.8, 67.9] \\
 \textbf{Full E06 (graded)} & \textbf{45.3 [30.7, 61.4]} & \textbf{46.8 [28.1, 75.6]} & \textbf{63.0 [55.5, 72.1]} \\
 Overlap + conflict$^\ast$ & 54.9 [35.1, 80.9] & 41.4 [5.5, 93.4] & 39.0 [10.7, 116.6] \\
 \bottomrule
@@ -515,7 +515,7 @@ Overlap + conflict$^\ast$ & 54.9 [35.1, 80.9] & 41.4 [5.5, 93.4] & 39.0 [10.7, 1
 \begin{figure*}[t]
     \centering
     \includegraphics[width=\textwidth]{figures/fig2_kstar.pdf}
-    \caption{In-pool selection accuracy against the number of true correspondences $k$ for three rules on the same pools: correspondence support only, the SVC-style hard threshold, and full E06. Curves are logistic fits $\mathrm{logit}\,p = a + b\log(1+k)$; $k^\ast$ is where a curve reaches 0.9 (thin grey dashed line), with 95\% space-level bootstrap intervals (2,000 resamples). Open circles show observed proportions at median $k$ in bins with at least ten pairs. Size increases with bin count. The dashed curve uses support only. Below each panel, $k^\ast$ and its interval are shown on a linear scale in legend order. Curves below the minimum observed $k$ are extrapolations. Development and V1 pools were used repeatedly (exploratory). $k^\ast$ is an offline diagnostic, not the number of inliers end-to-end registration requires.}
+    \caption{In-pool selection accuracy against the number of true correspondences $k$ for three rules on the same pools: correspondence support only, the same-pool hard threshold, and full E06. Curves are logistic fits $\mathrm{logit}\,p = a + b\log(1+k)$; $k^\ast$ is where a curve reaches 0.9 (thin grey dashed line), with 95\% space-level bootstrap intervals (2,000 resamples). Open circles show observed proportions at median $k$ in bins with at least ten pairs. Size increases with bin count. The dashed curve uses support only. Below each panel, $k^\ast$ and its interval are shown on a linear scale in legend order. Curves below the minimum observed $k$ are extrapolations. Development and V1 pools were used repeatedly (exploratory). $k^\ast$ is an offline diagnostic, not the number of inliers end-to-end registration requires.}
     \label{fig:kstar}
 \end{figure*}
 
@@ -529,15 +529,15 @@ In the weak-evidence band $20 \le k < 70$ (169 V1 pairs), in-pool accuracy rose 
 The hard threshold, which reads the same evidence, needed $k^\ast = 65.8$, 57.0 and 63.5 on the three pools, with intervals overlapping those of E06 in each (Table~\ref{tab:kstar}, Fig.~\ref{fig:kstar}).
 The paired $k^\ast$ difference spanned zero on development and injected pools ($+11.7$ and $+0.5$) and excluded it only on V1 ($+19.0$, $[5.8, 36.9]$).
 Pair-level differences agree: E06 led on V1 (+2.76\,pp, 19:1), its differences crossed zero on V2 (+1.09\,pp), on injected pools (+0.15\,pp) and on development pairs (+1.38\,pp in-sample), and its larger V4 lead is consistent with the threshold-transfer effect described in Section~\ref{sec:v4} (Fig.~\ref{fig:same_info}).
-No point estimate in this comparison is negative. The V1 advantage (both V1 intervals exclude zero) was exploratory and not reproduced on the development, injected and V2 pools or on KITTI ($+0.3$\,pp, Table~\ref{tab:kitti}), whose intervals span zero without showing that the rules are equivalent. On these pools we therefore attribute most of the gain to the full-scan observations and leave the benefit of graded over hard conflict scoring unconfirmed; what a graded rule avoids is a sharp conflict cutoff; the larger iPad LiDAR margin is consistent with that cutoff not transferring, which we did not test by recalibration.
+No point estimate in this comparison is negative. The V1 advantage (both V1 intervals exclude zero) was exploratory and not reproduced on the development, injected and V2 pools or on KITTI ($+0.3$\,pp, Table~\ref{tab:kitti}), whose intervals span zero without showing that the rules are equivalent. On these pools we therefore attribute most of the gain to the full-scan observations and leave the benefit of graded over hard conflict scoring unconfirmed. The larger iPad LiDAR margin is consistent with a sharp conflict cutoff that did not transfer, which we did not test by recalibration.
 This conclusion holds on the 3DMatch-derived pools and on KITTI; on V4, where $\theta_{\mathrm{hard}}$ was not recalibrated, it is untested.
-The hard control also refits two weights and adds a fallback, so the comparison changes more than the form of the conflict term.
+The hard threshold also refits two weights and adds a fallback, so the comparison changes more than the form of the conflict term.
 A post hoc comparison on the 640 V2 pairs with our implementation of the published SVC rule (no author code was available) points the same way, but it involves two candidate pools. With 200 SC$^2$-PCR hypotheses, the bidirectional SVC check raised the inlier-count result from 292 to 329 correct poses. On E06's refined pools the corresponding counts were 329 and 417, ranking by support and overlap before the check gave 447, and E06 chose 465, a margin of $+2.81$\,pp ($[0.00, 5.15]$) over the strongest SVC variant.
 
 \begin{figure}[t]
     \centering
     \includegraphics[width=\columnwidth]{figures/fig3_same_info.pdf}
-    \caption{Low-overlap difference between frozen E06 and the same-pool SVC-style hard threshold on the splits where both were evaluated. The injected row measures correct selection in pools where the refined reference pose replaces the lowest-support candidate. Bars are 95\% space-cluster bootstrap intervals; the right column gives the difference, its interval and the number of pairs won by E06 versus by the hard threshold. Percentages are over all low-overlap pairs of each split (653, 640 or 721); the V4 row uses scene-level intervals. The development rows use the hard threshold fitted on all development pairs (in-sample) or leave-one-space-out (LOSO). Development and V1 rows reuse data seen during method development, and the three development rows share pairs, so the rows are not independent replications; the V2 and V4 rows are single pre-registered runs, and on V4 this comparison was registered as a descriptive secondary analysis. Post hoc, 57 of the 63 V4 pairs won by E06 are correct poses whose conflict exceeds the hard threshold $\theta = 0.02$ fitted on 3DMatch (Supplementary Section~S2).}
+    \caption{Low-overlap difference between frozen E06 and the same-pool hard threshold on the splits where both were evaluated. The injected row measures correct selection in pools where the refined reference pose replaces the lowest-support candidate. Bars are 95\% space-cluster bootstrap intervals; the right column gives the difference, its interval and the number of pairs won by E06 versus by the hard threshold. Percentages are over all low-overlap pairs of each split (653, 640 or 721); the V4 row uses scene-level intervals. The development rows use the hard threshold fitted on all development pairs (in-sample) or leave-one-space-out (LOSO). Development and V1 rows reuse data seen during method development, and the three development rows share pairs, so the rows are not independent replications; the V2 and V4 rows are single pre-registered runs, and on V4 this comparison was registered as a descriptive secondary analysis. Post hoc, 57 of the 63 V4 pairs won by E06 are correct poses whose conflict exceeds the hard threshold $\theta = 0.02$ fitted on 3DMatch (Supplementary Section~S2).}
     \label{fig:same_info}
 \end{figure}
 
