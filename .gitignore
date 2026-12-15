@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/build/
+/visualization/*.tex
+/visualization/lomatch_summary.txt
+*.aux
+*.blg
+*.bbl
+*.log
+*.out
+*.spl

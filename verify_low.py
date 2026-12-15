@@ -2,7 +2,7 @@
 from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
-root=Path(__file__).resolve().parent/'06_experiments/2026-12-11_registration-accept/results/final'
+root=Path(__file__).resolve().parent/'experiments/registration_evaluation/results/final'
 def label(P,G):
     P=np.asarray(P,float).reshape(-1,4,4)
     a=np.degrees((Rotation.from_matrix(P[:,:3,:3]).inv()*Rotation.from_matrix(G[:3,:3].astype(float))).magnitude())

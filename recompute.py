@@ -3,10 +3,10 @@ from collections import Counter
 from pathlib import Path
 import json
 import numpy as np
-E=Path(__file__).resolve().parent/'06_experiments'
-F=E/'2026-12-10_candidate-funnel/results'
-A=E/'2026-12-11_registration-accept/results'
-V=E/'2026-12-12_scenefun3d-validation/results'
+E=Path(__file__).resolve().parent/'experiments'
+F=E/'candidate_selection/results'
+A=E/'registration_evaluation/results'
+V=E/'scenefun3d/results'
 w=json.loads((F/'freeze.json').read_bytes())['config']['weights']
 def correct(t,g):
     t,g=t.astype(float),g.astype(float)
@@ -34,7 +34,7 @@ def check(name,folder):
     if not n['total']:raise RuntimeError(f"Missing results for {name}")
     print(f"{name:20s} {n['success']:5d} / {n['total']:5d}   {100*n['success']/n['total']:.2f}%")
 if __name__=='__main__':
-    for tag,p in [('development',F/'round2b/pairs'),('V1',F/'v1/pairs'),('V2',A/'v2/pairs'),('V4',V/'pairs'),('KITTI',A/'kitti/check')]:
+    for tag,p in [('development',F/'development/pairs'),('V1',F/'v1/pairs'),('V2',A/'v2/pairs'),('V4',V/'pairs'),('KITTI',A/'kitti/check')]:
         check(tag,p)
     for features in ('fpfh','fcgf','predator'):
         check('held-out '+features,A/('final/locked_'+features))

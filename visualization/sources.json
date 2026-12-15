@@ -1,0 +1,26 @@
+{
+  "v2.json": [
+    "registration_evaluation/results/v2/result.json",
+    "d20319d93503019f95d4c0a9951c2fff1cbdbefc23567da79ed2624be27e5c39"
+  ],
+  "kit.json": [
+    "registration_evaluation/results/kitti/check.json",
+    "51f5855dea6d740ca9e8b1ea20faebbb64a7d056f3ad4aaab6beeceaa8be4479"
+  ],
+  "curves.json": [
+    "match_thresholds/results/kstar_curves.json",
+    "785521c47aaae38adde8782f071ae2143877e7d842ede578de352722f1ce7a62"
+  ],
+  "dose.json": [
+    "match_thresholds/results/k_dose.json",
+    "a1f565ec7de3eb53f80e8e46b3be084fde0427089ea7878aa65c7eac4edcf387"
+  ],
+  "four.json": [
+    "same_pool_controls/results/p03_four.json",
+    "60ba20d7f9d89967dafca53170523f6b971d9dcb276692fe0b69cb19760be9dd"
+  ],
+  "v4.json": [
+    "scenefun3d/results/result.json",
+    "991c456e76194e07aeb8a64cf9292581befd112c2fafadfd58d6eba38a37a47b"
+  ]
+}
