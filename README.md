@@ -35,7 +35,7 @@ All dated folders below are under `06_experiments/`.
 | 2026-12-13_positive-evidence | Same-information comparisons and uncertainty |
 | 2026-12-14_codex_comparison | Retrospective verification controls and diagnostic replays |
 
-The figure directory under `08_writing/E06_joint_1214/round7/` is the manuscript snapshot. Auxiliary plotting code can refer to other study assets. This is not a complete environment for rerunning external baselines.
+The paper directory under `08_writing/E06_joint_1214/round8/` is the manuscript snapshot. Auxiliary plotting code can refer to other study assets. This is not a complete environment for rerunning external baselines.
 
 ## Inputs and integrity
 
