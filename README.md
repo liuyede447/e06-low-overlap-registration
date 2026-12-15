@@ -2,7 +2,7 @@
 
 **E06 · Yede Liu · Sichuan Normal University**
 
-[Paper](paper/main.pdf) · [Supplementary material](paper/supplementary.pdf) · [Software archive](https://doi.org/10.5281/zenodo.25219338) · [Citation](CITATION.cff)
+[Paper](paper/main.pdf) · [Supplementary material](paper/supplementary.pdf) · [Zenodo · 10.5281/zenodo.25229551](https://zenodo.org/records/25229551) · [Citation](CITATION.cff)
 
 E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols, derived results and manuscript.
 
