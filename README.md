@@ -2,9 +2,9 @@
 
 **E06 · Yede Liu · Sichuan Normal University**
 
-[Zenodo · 10.5281/zenodo.25229551](https://zenodo.org/records/25229551) · [Citation](CITATION.cff)
+[Zenodo, all versions · 10.5281/zenodo.25219338](https://doi.org/10.5281/zenodo.25219338) · [Citation](CITATION.cff)
 
-E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. The main branch adds the SVC and SCVC comparisons to release v1.0.3.
+E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. Release v1.0.4 adds the SVC and SCVC comparisons.
 
 ## What changes when the selector sees both scans?
 

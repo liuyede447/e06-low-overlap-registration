@@ -2,8 +2,12 @@
 
 In the files below, names of review tools and a few internal session notes were replaced by neutral labels or removed. No number, rule, threshold or result changed. The hashes are those of the original files, which remain in release v1.0.3. Hashes quoted in the paper and in the freeze records refer to those originals, so a script that compares one of these files with its frozen hash needs the original.
 
+The original of experiments/full_scan_baselines/plan.md is newer than v1.0.3; it is in commit d648fd5ff.
+
 | File | SHA-256 of the original |
 |---|---|
+| experiments/full_scan_baselines/plan.md | `da86855a1b3da70d82daf6948061ad962df323a2b77dd1d5d8c8d2a648d110b4` |
+| experiments/candidate_selection/results/evidence/plan.md | `7d444bf7c7a7ae8ff4fedd6be060bdc473844b21590b2bd9b7ecc48028f90e9c` |
 | experiments/acceptance_calibration/README.md | `a67cb26fa4c40c72fc4d68d31e27feebf611dd86b3d6b449691be7e323b99e95` |
 | experiments/acceptance_calibration/scripts/v3.py | `4ca2f59cc9ac14d6ac499d72cb0096b7fa1666b236621c21cfd8e93d6560c2fc` |
 | experiments/candidate_selection/results/baselines/result.md | `0f9017d9c0fb9c3fce6be2cb61079b6bdde17363d5833691da9821b3a13b7d4c` |

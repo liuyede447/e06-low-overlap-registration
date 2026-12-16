@@ -1,6 +1,6 @@
 # Plan addendum: GeoTransformer matches on the four locked 3DLoMatch scenes (post hoc, descriptive)
 
-Written 2026-12-14 before any GeoTransformer output existed for a locked scene. The user ordered this run that evening: "按你修正后的版本执行" and "补跑 905 对之前，方案里写明三种结果……跑完照填，结果不论好坏都报告".
+Written 2026-12-14 before any GeoTransformer output existed for a locked scene. The run was approved that evening, on the condition that the three possible outcomes were written down first and the result reported either way.
 
 ## What was known when this was written
 
