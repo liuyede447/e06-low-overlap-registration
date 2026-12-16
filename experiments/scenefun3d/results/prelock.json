@@ -33,25 +33,25 @@
    "time": "2026-12-12 01:35",
    "file": "scripts/download.py",
    "sha256": "2f8074b36a983fe497235e39ff84ebadd1d3b2b0264f421e2b9d1a05c8b88622",
-   "change": "optional k m arguments to run m downloaders side by side on positions i % m == k; order and membership unchanged (recorded late, Codex review M5)"
+   "change": "optional k m arguments to run m downloaders side by side on positions i % m == k; order and membership unchanged (recorded late, review A M5)"
   },
   {
    "time": "2026-12-12 01:43:02",
    "file": "scripts/download.py",
    "sha256": "f6383495c5a841b63c5c8347c4f7a52ced3694dabbec7a5db81025d7c4b4643b",
-   "change": "Codex review M3: network give-up is not final (visit retried), only HTTP 404 is permanent; size checked against Content-Length after resume or 416; --verify mode for files fetched earlier"
+   "change": "review A M3: network give-up is not final (visit retried), only HTTP 404 is permanent; size checked against Content-Length after resume or 416; --verify mode for files fetched earlier"
   },
   {
    "time": "2026-12-12 01:43:02",
    "file": "scripts/process.py",
    "sha256": "9a650a513084252bd9542e16399b05a3c3b91ea2398b0da03dd1e637c56f3d81",
-   "change": "Codex review: (M1) a scene also needs >= 3 drawn low-overlap pairs with both ends laser-checkable; (M2) only malformed-file errors give 'unreadable', MemoryError and I/O errors exit non-zero; (S1-S3) per-frame axis residuals, time checks, ICP rank/conditioning/residual, correction per fragment recorded. All scenes reprocessed with this version; round-1 results kept in results/scenes_round1/"
+   "change": "review A: (M1) a scene also needs >= 3 drawn low-overlap pairs with both ends laser-checkable; (M2) only malformed-file errors give 'unreadable', MemoryError and I/O errors exit non-zero; (S1-S3) per-frame axis residuals, time checks, ICP rank/conditioning/residual, correction per fragment recorded. All scenes reprocessed with this version; round-1 results kept in results/scenes_round1/"
   },
   {
    "time": "2026-12-12 01:43:02",
    "file": "scripts/run_batch.py",
    "sha256": "821491daf246608890e01cda1b6e7cde153fefef6aaad44dc5540a2e1006a86c",
-   "change": "Codex review M2/M3/S6: a non-zero exit is never a scene verdict (retried, after 3 -> needs_inspection); only scenes whose download is final are processed; per-visit state in deferred.json, deferred scenes rotate"
+   "change": "review A M2/M3/S6: a non-zero exit is never a scene verdict (retried, after 3 -> needs_inspection); only scenes whose download is final are processed; per-visit state in deferred.json, deferred scenes rotate"
   },
   {
    "time": "2026-12-12 01:43:02",

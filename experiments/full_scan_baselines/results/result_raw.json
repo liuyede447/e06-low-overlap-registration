@@ -1,0 +1,426 @@
+{
+ "kitti": {
+  "A grid": {
+   "e06": 66.11,
+   "other": 16.67,
+   "delta": 49.44,
+   "lo": 40.01,
+   "hi": 57.77,
+   "rescued": 973,
+   "lost": 0,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    35.22,
+    60.31
+   ],
+   "case": "lead"
+  },
+  "A raw clouds": {
+   "e06": 66.11,
+   "other": 49.9,
+   "delta": 16.21,
+   "lo": 4.31,
+   "hi": 29.8,
+   "rescued": 325,
+   "lost": 6,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    2.31,
+    34.32
+   ],
+   "case": "lead"
+  },
+  "B grid": {
+   "e06": 66.11,
+   "other": 26.37,
+   "delta": 39.74,
+   "lo": 35.0,
+   "hi": 45.95,
+   "rescued": 786,
+   "lost": 4,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    32.31,
+    49.5
+   ],
+   "case": "lead"
+  },
+  "B grid, refined": {
+   "e06": 66.11,
+   "other": 27.18,
+   "delta": 38.92,
+   "lo": 33.95,
+   "hi": 45.24,
+   "rescued": 771,
+   "lost": 5,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    31.21,
+    48.76
+   ],
+   "case": "lead"
+  },
+  "B raw clouds": {
+   "e06": 66.11,
+   "other": 32.16,
+   "delta": 33.94,
+   "lo": 30.3,
+   "hi": 38.17,
+   "rescued": 673,
+   "lost": 5,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    27.8,
+    40.63
+   ],
+   "case": "lead"
+  },
+  "B raw clouds, refined": {
+   "e06": 66.11,
+   "other": 33.28,
+   "delta": 32.83,
+   "lo": 29.33,
+   "hi": 36.68,
+   "rescued": 653,
+   "lost": 7,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    26.99,
+    38.9
+   ],
+   "case": "lead"
+  },
+  "inlier order grid": {
+   "e06": 66.11,
+   "other": 16.51,
+   "delta": 49.59,
+   "lo": 39.54,
+   "hi": 58.54,
+   "rescued": 976,
+   "lost": 0,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    35.33,
+    61.04
+   ],
+   "case": "lead"
+  },
+  "inlier order raw clouds": {
+   "e06": 66.11,
+   "other": 47.31,
+   "delta": 18.8,
+   "lo": 8.58,
+   "hi": 30.43,
+   "rescued": 375,
+   "lost": 5,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    6.83,
+    34.21
+   ],
+   "case": "lead"
+  },
+  "support order grid": {
+   "e06": 66.11,
+   "other": 13.16,
+   "delta": 52.95,
+   "lo": 44.67,
+   "hi": 60.21,
+   "rescued": 1042,
+   "lost": 0,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    40.09,
+    62.16
+   ],
+   "case": "lead"
+  },
+  "support order raw clouds": {
+   "e06": 66.11,
+   "other": 41.87,
+   "delta": 24.24,
+   "lo": 14.78,
+   "hi": 35.08,
+   "rescued": 483,
+   "lost": 6,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    12.96,
+    38.75
+   ],
+   "case": "lead"
+  },
+  "support+overlap, no check": {
+   "e06": 66.11,
+   "other": 41.51,
+   "delta": 24.59,
+   "lo": 20.97,
+   "hi": 30.14,
+   "rescued": 485,
+   "lost": 1,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    18.04,
+    34.07
+   ],
+   "case": "lead"
+  },
+  "inlier order, no check": {
+   "e06": 66.11,
+   "other": 41.31,
+   "delta": 24.8,
+   "lo": 21.04,
+   "hi": 30.68,
+   "rescued": 488,
+   "lost": 0,
+   "n": 1968,
+   "clusters": 68,
+   "adjusted": [
+    19.12,
+    34.26
+   ],
+   "case": "lead"
+  }
+ },
+ "main": {
+  "A": {
+   "v4": {
+    "e06": 77.95,
+    "other": 64.49,
+    "delta": 13.45,
+    "lo": 9.88,
+    "hi": 17.23,
+    "rescued": 99,
+    "lost": 2,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     8.36,
+     19.21
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_fpfh": {
+    "e06": 58.34,
+    "other": 53.81,
+    "delta": 4.53,
+    "lo": 2.66,
+    "hi": 6.53,
+    "rescued": 50,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.93,
+     7.83
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_fcgf": {
+    "e06": 74.48,
+    "other": 70.17,
+    "delta": 4.31,
+    "lo": 2.15,
+    "hi": 6.7,
+    "rescued": 51,
+    "lost": 12,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.23,
+     7.97
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_predator": {
+    "e06": 79.34,
+    "other": 76.02,
+    "delta": 3.31,
+    "lo": 1.79,
+    "hi": 4.96,
+    "rescued": 38,
+    "lost": 8,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.01,
+     5.79
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_geotr": {
+    "e06": 80.88,
+    "other": 76.46,
+    "delta": 4.42,
+    "lo": 2.65,
+    "hi": 6.26,
+    "rescued": 43,
+    "lost": 3,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.02,
+     7.41
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "kitti": {
+    "e06": 66.11,
+    "other": 49.9,
+    "delta": 16.21,
+    "lo": 4.31,
+    "hi": 29.8,
+    "rescued": 325,
+    "lost": 6,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     2.31,
+     34.32
+    ],
+    "case": "lead",
+    "version": "A raw clouds"
+   }
+  },
+  "B": {
+   "v4": {
+    "e06": 77.95,
+    "other": 53.54,
+    "delta": 24.41,
+    "lo": 20.76,
+    "hi": 28.24,
+    "rescued": 178,
+    "lost": 2,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     18.94,
+     30.08
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_fpfh": {
+    "e06": 58.34,
+    "other": 38.9,
+    "delta": 19.45,
+    "lo": 16.65,
+    "hi": 22.3,
+    "rescued": 185,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     15.28,
+     23.74
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_fcgf": {
+    "e06": 74.48,
+    "other": 65.19,
+    "delta": 9.28,
+    "lo": 6.53,
+    "hi": 12.14,
+    "rescued": 114,
+    "lost": 30,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.19,
+     13.69
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_predator": {
+    "e06": 79.34,
+    "other": 72.93,
+    "delta": 6.41,
+    "lo": 4.34,
+    "hi": 8.57,
+    "rescued": 73,
+    "lost": 15,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     3.21,
+     9.7
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_geotr": {
+    "e06": 80.88,
+    "other": 77.24,
+    "delta": 3.65,
+    "lo": 1.75,
+    "hi": 5.48,
+    "rescued": 47,
+    "lost": 14,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     0.76,
+     6.5
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "kitti": {
+    "e06": 66.11,
+    "other": 33.28,
+    "delta": 32.83,
+    "lo": 29.33,
+    "hi": 36.68,
+    "rescued": 653,
+    "lost": 7,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     26.99,
+     38.9
+    ],
+    "case": "lead",
+    "version": "B raw clouds, refined"
+   }
+  }
+ },
+ "case": {
+  "A": "lead",
+  "B": "lead"
+ },
+ "sentences": {
+  "main A": "On identical refined pools, we ranked poses by support and overlap and kept the first that passed SVC's two-way visibility check. E06 had higher recall in all six settings, by 3.31 to 16.21\\,pp. The smallest gain was on 3DLoMatch with Predator ($[1.79, 4.96]$). Both rules share the support and overlap terms, so the difference lies in how they treat conflict. SVC's 2\\% limit was not recalibrated for any sensor, and a calibrated limit remains untested.",
+  "abstract A": "Post hoc, E06 exceeded our implementation of the SVC visibility check, with its original 2\\% limit, on the same poses in all six settings (3.31 to 16.21 points).",
+  "main B": "The published SVC pipeline, with 200 SC$^2$-PCR hypotheses, trailed E06 in all six settings by 3.65 to 32.83\\,pp. This is a difference between systems: candidate generation, refinement and selection all change."
+ },
+ "truth_passes": 72.41,
+ "none_passed": {
+  "a": [
+   626,
+   71
+  ],
+  "b": [
+   1550,
+   1272
+  ]
+ }
+}

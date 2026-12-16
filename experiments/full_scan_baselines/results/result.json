@@ -1,0 +1,1209 @@
+{
+ "reproduction": {
+  "fpfh": {
+   "pairs": 1726,
+   "recall": [
+    62.46,
+    62.46,
+    62.63
+   ],
+   "limits": [
+    60.2,
+    64.6
+   ],
+   "holds": true
+  },
+  "fcgf": {
+   "pairs": 1726,
+   "recall": [
+    65.06,
+    65.01,
+    65.12
+   ],
+   "limits": [
+    62.4,
+    67.3
+   ],
+   "holds": true
+  }
+ },
+ "main": {
+  "A": {
+   "v4": {
+    "e06": 77.95,
+    "other": 64.49,
+    "delta": 13.45,
+    "lo": 9.88,
+    "hi": 17.23,
+    "rescued": 99,
+    "lost": 2,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     8.36,
+     19.21
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_fpfh": {
+    "e06": 58.34,
+    "other": 53.81,
+    "delta": 4.53,
+    "lo": 2.66,
+    "hi": 6.53,
+    "rescued": 50,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.93,
+     7.83
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_fcgf": {
+    "e06": 74.48,
+    "other": 70.17,
+    "delta": 4.31,
+    "lo": 2.15,
+    "hi": 6.7,
+    "rescued": 51,
+    "lost": 12,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.23,
+     7.97
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_predator": {
+    "e06": 79.34,
+    "other": 76.02,
+    "delta": 3.31,
+    "lo": 1.79,
+    "hi": 4.96,
+    "rescued": 38,
+    "lost": 8,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     1.01,
+     5.79
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "lo_geotr": {
+    "e06": 80.88,
+    "other": 76.46,
+    "delta": 4.42,
+    "lo": 2.65,
+    "hi": 6.26,
+    "rescued": 43,
+    "lost": 3,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.02,
+     7.41
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "kitti": {
+    "e06": 66.11,
+    "other": 16.67,
+    "delta": 49.44,
+    "lo": 40.01,
+    "hi": 57.77,
+    "rescued": 973,
+    "lost": 0,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     35.22,
+     60.31
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   }
+  },
+  "B": {
+   "v4": {
+    "e06": 77.95,
+    "other": 53.54,
+    "delta": 24.41,
+    "lo": 20.76,
+    "hi": 28.24,
+    "rescued": 178,
+    "lost": 2,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     18.94,
+     30.08
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_fpfh": {
+    "e06": 58.34,
+    "other": 38.9,
+    "delta": 19.45,
+    "lo": 16.65,
+    "hi": 22.3,
+    "rescued": 185,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     15.28,
+     23.74
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_fcgf": {
+    "e06": 74.48,
+    "other": 65.19,
+    "delta": 9.28,
+    "lo": 6.53,
+    "hi": 12.14,
+    "rescued": 114,
+    "lost": 30,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.19,
+     13.69
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_predator": {
+    "e06": 79.34,
+    "other": 72.93,
+    "delta": 6.41,
+    "lo": 4.34,
+    "hi": 8.57,
+    "rescued": 73,
+    "lost": 15,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     3.21,
+     9.7
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "lo_geotr": {
+    "e06": 80.88,
+    "other": 77.24,
+    "delta": 3.65,
+    "lo": 1.75,
+    "hi": 5.48,
+    "rescued": 47,
+    "lost": 14,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     0.76,
+     6.5
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "kitti": {
+    "e06": 66.11,
+    "other": 27.18,
+    "delta": 38.92,
+    "lo": 33.95,
+    "hi": 45.24,
+    "rescued": 771,
+    "lost": 5,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     31.21,
+     48.76
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   }
+  },
+  "C": {
+   "v4": {
+    "e06": 77.95,
+    "other": 77.25,
+    "delta": 0.69,
+    "lo": -2.67,
+    "hi": 3.96,
+    "rescued": 49,
+    "lost": 44,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     -4.62,
+     5.64
+    ],
+    "case": "zero",
+    "version": "scvc_refined_1"
+   },
+   "lo_fpfh": {
+    "e06": 58.34,
+    "other": 56.24,
+    "delta": 2.1,
+    "lo": -1.3,
+    "hi": 5.63,
+    "rescued": 108,
+    "lost": 89,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     -3.05,
+     7.16
+    ],
+    "case": "zero",
+    "version": "scvc_refined_1"
+   },
+   "lo_fcgf": {
+    "e06": 74.48,
+    "other": 62.1,
+    "delta": 12.38,
+    "lo": 9.22,
+    "hi": 15.51,
+    "rescued": 147,
+    "lost": 35,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     7.68,
+     16.9
+    ],
+    "case": "lead",
+    "version": "scvc_refined_1"
+   },
+   "kitti": {
+    "e06": 66.11,
+    "other": 71.49,
+    "delta": -5.39,
+    "lo": -12.63,
+    "hi": 1.97,
+    "rescued": 158,
+    "lost": 264,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     -14.82,
+     4.78
+    ],
+    "case": "zero",
+    "version": "scvc_raw_1"
+   }
+  }
+ },
+ "other": {
+  "v4": {
+   "inliers_svc": {
+    "e06": 77.95,
+    "other": 58.81,
+    "delta": 19.14,
+    "lo": 15.28,
+    "hi": 23.28,
+    "rescued": 140,
+    "lost": 2,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     13.6,
+     25.45
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 77.95,
+    "other": 57.7,
+    "delta": 20.25,
+    "lo": 16.67,
+    "hi": 24.07,
+    "rescued": 147,
+    "lost": 1,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     15.11,
+     26.1
+    ],
+    "case": "lead"
+   },
+   "scvc_scoring": {
+    "e06": 77.95,
+    "other": 67.55,
+    "delta": 10.4,
+    "lo": 7.4,
+    "hi": 13.43,
+    "rescued": 82,
+    "lost": 7,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     5.91,
+     14.89
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_2": {
+    "e06": 77.95,
+    "other": 77.12,
+    "delta": 0.83,
+    "lo": -2.55,
+    "hi": 4.1,
+    "rescued": 50,
+    "lost": 44,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     -4.42,
+     5.78
+    ],
+    "case": "zero"
+   },
+   "scvc_raw_3": {
+    "e06": 77.95,
+    "other": 77.53,
+    "delta": 0.42,
+    "lo": -3.24,
+    "hi": 3.94,
+    "rescued": 52,
+    "lost": 49,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     -4.95,
+     5.72
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_2": {
+    "e06": 77.95,
+    "other": 77.12,
+    "delta": 0.83,
+    "lo": -2.55,
+    "hi": 4.1,
+    "rescued": 50,
+    "lost": 44,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     -4.42,
+     5.78
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_3": {
+    "e06": 77.95,
+    "other": 77.67,
+    "delta": 0.28,
+    "lo": -3.4,
+    "hi": 3.85,
+    "rescued": 52,
+    "lost": 50,
+    "n": 721,
+    "clusters": 42,
+    "adjusted": [
+     -5.16,
+     5.61
+    ],
+    "case": "zero"
+   }
+  },
+  "lo_fpfh": {
+   "inliers_svc": {
+    "e06": 58.34,
+    "other": 50.06,
+    "delta": 8.29,
+    "lo": 6.21,
+    "hi": 10.57,
+    "rescued": 86,
+    "lost": 11,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.2,
+     11.73
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 58.34,
+    "other": 49.17,
+    "delta": 9.17,
+    "lo": 6.87,
+    "hi": 11.54,
+    "rescued": 92,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.88,
+     12.81
+    ],
+    "case": "lead"
+   },
+   "scvc_scoring": {
+    "e06": 58.34,
+    "other": 52.49,
+    "delta": 5.86,
+    "lo": 3.56,
+    "hi": 8.3,
+    "rescued": 73,
+    "lost": 20,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.65,
+     9.88
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_2": {
+    "e06": 58.34,
+    "other": 56.35,
+    "delta": 1.99,
+    "lo": -1.52,
+    "hi": 5.56,
+    "rescued": 111,
+    "lost": 93,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     -3.53,
+     7.3
+    ],
+    "case": "zero"
+   },
+   "scvc_raw_3": {
+    "e06": 58.34,
+    "other": 56.46,
+    "delta": 1.88,
+    "lo": -1.54,
+    "hi": 5.48,
+    "rescued": 111,
+    "lost": 94,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     -3.7,
+     7.07
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_2": {
+    "e06": 58.34,
+    "other": 56.69,
+    "delta": 1.66,
+    "lo": -1.83,
+    "hi": 5.19,
+    "rescued": 108,
+    "lost": 93,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     -3.92,
+     6.9
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_3": {
+    "e06": 58.34,
+    "other": 56.91,
+    "delta": 1.44,
+    "lo": -1.98,
+    "hi": 4.98,
+    "rescued": 107,
+    "lost": 94,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     -4.04,
+     6.55
+    ],
+    "case": "zero"
+   }
+  },
+  "lo_fcgf": {
+   "inliers_svc": {
+    "e06": 74.48,
+    "other": 65.08,
+    "delta": 9.39,
+    "lo": 6.58,
+    "hi": 12.32,
+    "rescued": 105,
+    "lost": 20,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.37,
+     13.78
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 74.48,
+    "other": 68.18,
+    "delta": 6.3,
+    "lo": 3.7,
+    "hi": 9.09,
+    "rescued": 74,
+    "lost": 17,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.6,
+     10.5
+    ],
+    "case": "lead"
+   },
+   "scvc_scoring": {
+    "e06": 74.48,
+    "other": 64.53,
+    "delta": 9.94,
+    "lo": 7.18,
+    "hi": 12.78,
+    "rescued": 112,
+    "lost": 22,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     5.81,
+     14.09
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_2": {
+    "e06": 74.48,
+    "other": 62.21,
+    "delta": 12.27,
+    "lo": 9.01,
+    "hi": 15.48,
+    "rescued": 148,
+    "lost": 37,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     7.21,
+     17.0
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_3": {
+    "e06": 74.48,
+    "other": 62.21,
+    "delta": 12.27,
+    "lo": 9.06,
+    "hi": 15.44,
+    "rescued": 146,
+    "lost": 35,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     7.43,
+     16.8
+    ],
+    "case": "lead"
+   },
+   "scvc_refined_2": {
+    "e06": 74.48,
+    "other": 62.65,
+    "delta": 11.82,
+    "lo": 8.64,
+    "hi": 14.95,
+    "rescued": 143,
+    "lost": 36,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     6.97,
+     16.38
+    ],
+    "case": "lead"
+   },
+   "scvc_refined_3": {
+    "e06": 74.48,
+    "other": 62.87,
+    "delta": 11.6,
+    "lo": 8.47,
+    "hi": 14.71,
+    "rescued": 141,
+    "lost": 36,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     6.96,
+     16.19
+    ],
+    "case": "lead"
+   }
+  },
+  "lo_predator": {
+   "inliers_svc": {
+    "e06": 79.34,
+    "other": 71.6,
+    "delta": 7.73,
+    "lo": 5.65,
+    "hi": 9.81,
+    "rescued": 79,
+    "lost": 9,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     4.61,
+     10.77
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 79.34,
+    "other": 74.14,
+    "delta": 5.19,
+    "lo": 3.37,
+    "hi": 7.12,
+    "rescued": 55,
+    "lost": 8,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.34,
+     8.05
+    ],
+    "case": "lead"
+   }
+  },
+  "lo_geotr": {
+   "inliers_svc": {
+    "e06": 80.88,
+    "other": 75.03,
+    "delta": 5.86,
+    "lo": 3.74,
+    "hi": 8.19,
+    "rescued": 65,
+    "lost": 12,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.75,
+     9.43
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 80.88,
+    "other": 75.47,
+    "delta": 5.41,
+    "lo": 3.44,
+    "hi": 7.48,
+    "rescued": 57,
+    "lost": 8,
+    "n": 905,
+    "clusters": 205,
+    "adjusted": [
+     2.55,
+     8.54
+    ],
+    "case": "lead"
+   }
+  },
+  "kitti": {
+   "inliers_svc": {
+    "e06": 66.11,
+    "other": 16.51,
+    "delta": 49.59,
+    "lo": 39.54,
+    "hi": 58.54,
+    "rescued": 976,
+    "lost": 0,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     35.33,
+     61.04
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 66.11,
+    "other": 13.16,
+    "delta": 52.95,
+    "lo": 44.67,
+    "hi": 60.21,
+    "rescued": 1042,
+    "lost": 0,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     40.09,
+     62.16
+    ],
+    "case": "lead"
+   },
+   "scvc_scoring": {
+    "e06": 66.11,
+    "other": 27.34,
+    "delta": 38.77,
+    "lo": 23.8,
+    "hi": 45.38,
+    "rescued": 780,
+    "lost": 17,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     18.49,
+     47.2
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_2": {
+    "e06": 66.11,
+    "other": 71.49,
+    "delta": -5.39,
+    "lo": -12.45,
+    "hi": 1.74,
+    "rescued": 157,
+    "lost": 263,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     -14.68,
+     4.48
+    ],
+    "case": "zero"
+   },
+   "scvc_raw_3": {
+    "e06": 66.11,
+    "other": 71.34,
+    "delta": -5.23,
+    "lo": -12.5,
+    "hi": 2.09,
+    "rescued": 159,
+    "lost": 262,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     -14.67,
+     4.88
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_2": {
+    "e06": 66.11,
+    "other": 71.49,
+    "delta": -5.39,
+    "lo": -12.45,
+    "hi": 1.74,
+    "rescued": 157,
+    "lost": 263,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     -14.68,
+     4.48
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_3": {
+    "e06": 66.11,
+    "other": 71.29,
+    "delta": -5.18,
+    "lo": -12.38,
+    "hi": 2.12,
+    "rescued": 159,
+    "lost": 261,
+    "n": 1968,
+    "clusters": 68,
+    "adjusted": [
+     -14.49,
+     4.88
+    ],
+    "case": "zero"
+   }
+  },
+  "v4hi": {
+   "A": {
+    "e06": 98.26,
+    "other": 86.1,
+    "delta": 12.16,
+    "lo": 8.31,
+    "hi": 16.67,
+    "rescued": 49,
+    "lost": 0,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     6.68,
+     19.0
+    ],
+    "case": "lead",
+    "version": "support_overlap_svc"
+   },
+   "B": {
+    "e06": 98.26,
+    "other": 85.36,
+    "delta": 12.9,
+    "lo": 8.42,
+    "hi": 18.12,
+    "rescued": 52,
+    "lost": 0,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     6.53,
+     21.45
+    ],
+    "case": "lead",
+    "version": "svc_refined"
+   },
+   "C": {
+    "e06": 98.26,
+    "other": 97.52,
+    "delta": 0.74,
+    "lo": -0.87,
+    "hi": 2.36,
+    "rescued": 7,
+    "lost": 4,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     -1.63,
+     3.24
+    ],
+    "case": "zero",
+    "version": "scvc_raw_1"
+   },
+   "inliers_svc": {
+    "e06": 98.26,
+    "other": 86.6,
+    "delta": 11.66,
+    "lo": 7.59,
+    "hi": 16.35,
+    "rescued": 48,
+    "lost": 1,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     5.77,
+     18.98
+    ],
+    "case": "lead"
+   },
+   "support_svc": {
+    "e06": 98.26,
+    "other": 85.36,
+    "delta": 12.9,
+    "lo": 8.79,
+    "hi": 17.74,
+    "rescued": 52,
+    "lost": 0,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     7.05,
+     20.26
+    ],
+    "case": "lead"
+   },
+   "scvc_scoring": {
+    "e06": 98.26,
+    "other": 94.29,
+    "delta": 3.97,
+    "lo": 1.53,
+    "hi": 6.79,
+    "rescued": 17,
+    "lost": 1,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     0.51,
+     8.25
+    ],
+    "case": "lead"
+   },
+   "scvc_raw_2": {
+    "e06": 98.26,
+    "other": 98.01,
+    "delta": 0.25,
+    "lo": -1.29,
+    "hi": 1.66,
+    "rescued": 5,
+    "lost": 4,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     -2.06,
+     2.28
+    ],
+    "case": "zero"
+   },
+   "scvc_raw_3": {
+    "e06": 98.26,
+    "other": 97.77,
+    "delta": 0.5,
+    "lo": -1.07,
+    "hi": 2.0,
+    "rescued": 6,
+    "lost": 4,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     -1.86,
+     2.77
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_2": {
+    "e06": 98.26,
+    "other": 98.01,
+    "delta": 0.25,
+    "lo": -1.29,
+    "hi": 1.66,
+    "rescued": 5,
+    "lost": 4,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     -2.06,
+     2.28
+    ],
+    "case": "zero"
+   },
+   "scvc_refined_3": {
+    "e06": 98.26,
+    "other": 97.77,
+    "delta": 0.5,
+    "lo": -1.07,
+    "hi": 2.0,
+    "rescued": 6,
+    "lost": 4,
+    "n": 403,
+    "clusters": 40,
+    "adjusted": [
+     -1.86,
+     2.77
+    ],
+    "case": "zero"
+   }
+  }
+ },
+ "recall": {
+  "v4": {
+   "e06": 77.95,
+   "support_overlap_svc": 64.49,
+   "support_overlap": 68.93,
+   "inliers": 60.61,
+   "inliers_svc": 58.81,
+   "support_svc": 57.7,
+   "svc_raw": 51.04,
+   "svc_refined": 53.54,
+   "sc2_inliers": 53.26,
+   "pool": 81.55,
+   "scvc_raw_1": 76.98,
+   "scvc_refined_1": 77.25,
+   "scvc_raw_2": 77.12,
+   "scvc_refined_2": 77.12,
+   "scvc_raw_3": 77.53,
+   "scvc_refined_3": 77.67,
+   "scvc_scoring": 67.55
+  },
+  "lo_fpfh": {
+   "e06": 58.34,
+   "support_overlap_svc": 53.81,
+   "support_overlap": 43.2,
+   "inliers": 39.34,
+   "inliers_svc": 50.06,
+   "support_svc": 49.17,
+   "svc_raw": 35.58,
+   "svc_refined": 38.9,
+   "sc2_inliers": 32.6,
+   "pool": 64.42,
+   "scvc_raw_1": 56.02,
+   "scvc_refined_1": 56.24,
+   "scvc_raw_2": 56.35,
+   "scvc_refined_2": 56.69,
+   "scvc_raw_3": 56.46,
+   "scvc_refined_3": 56.91,
+   "scvc_scoring": 52.49
+  },
+  "lo_fcgf": {
+   "e06": 74.48,
+   "support_overlap_svc": 70.17,
+   "support_overlap": 60.0,
+   "inliers": 57.9,
+   "inliers_svc": 65.08,
+   "support_svc": 68.18,
+   "svc_raw": 60.11,
+   "svc_refined": 65.19,
+   "sc2_inliers": 52.27,
+   "pool": 81.88,
+   "scvc_raw_1": 61.88,
+   "scvc_refined_1": 62.1,
+   "scvc_raw_2": 62.21,
+   "scvc_refined_2": 62.65,
+   "scvc_raw_3": 62.21,
+   "scvc_refined_3": 62.87,
+   "scvc_scoring": 64.53
+  },
+  "lo_predator": {
+   "e06": 79.34,
+   "support_overlap_svc": 76.02,
+   "support_overlap": 73.26,
+   "inliers": 68.07,
+   "inliers_svc": 71.6,
+   "support_svc": 74.14,
+   "svc_raw": 69.61,
+   "svc_refined": 72.93,
+   "sc2_inliers": 65.08,
+   "pool": 84.53
+  },
+  "lo_geotr": {
+   "e06": 80.88,
+   "support_overlap_svc": 76.46,
+   "support_overlap": 75.25,
+   "inliers": 74.03,
+   "inliers_svc": 75.03,
+   "support_svc": 75.47,
+   "svc_raw": 76.13,
+   "svc_refined": 77.24,
+   "sc2_inliers": 72.71,
+   "pool": 85.97
+  },
+  "kitti": {
+   "e06": 66.11,
+   "support_overlap_svc": 16.67,
+   "support_overlap": 41.51,
+   "inliers": 41.31,
+   "inliers_svc": 16.51,
+   "support_svc": 13.16,
+   "svc_raw": 26.37,
+   "svc_refined": 27.18,
+   "sc2_inliers": 30.64,
+   "pool": 69.41,
+   "scvc_raw_1": 71.49,
+   "scvc_refined_1": 71.44,
+   "scvc_raw_2": 71.49,
+   "scvc_refined_2": 71.49,
+   "scvc_raw_3": 71.34,
+   "scvc_refined_3": 71.29,
+   "scvc_scoring": 27.34
+  },
+  "v4hi": {
+   "e06": 98.26,
+   "support_overlap_svc": 86.1,
+   "support_overlap": 97.27,
+   "inliers": 95.53,
+   "inliers_svc": 86.6,
+   "support_svc": 85.36,
+   "svc_raw": 84.86,
+   "svc_refined": 85.36,
+   "sc2_inliers": 93.3,
+   "pool": 99.26,
+   "scvc_raw_1": 97.52,
+   "scvc_refined_1": 97.52,
+   "scvc_raw_2": 98.01,
+   "scvc_refined_2": 98.01,
+   "scvc_raw_3": 97.77,
+   "scvc_refined_3": 97.77,
+   "scvc_scoring": 94.29
+  }
+ },
+ "notes": {
+  "v4": {
+   "svc_fallback": 28,
+   "published_fallback": 71,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 0,
+   "scvc_failures": [
+    1,
+    1,
+    1
+   ],
+   "scvc_seconds_median": 0.98
+  },
+  "lo_fpfh": {
+   "svc_fallback": 43,
+   "published_fallback": 14,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 24,
+   "scvc_failures": [
+    0,
+    0,
+    0
+   ],
+   "scvc_seconds_median": 0.99
+  },
+  "lo_fcgf": {
+   "svc_fallback": 51,
+   "published_fallback": 6,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 23,
+   "scvc_failures": [
+    0,
+    0,
+    0
+   ],
+   "scvc_seconds_median": 1.01
+  },
+  "lo_predator": {
+   "svc_fallback": 80,
+   "published_fallback": 9,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 6
+  },
+  "lo_geotr": {
+   "svc_fallback": 93,
+   "published_fallback": 57,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 11
+  },
+  "kitti": {
+   "svc_fallback": 626,
+   "published_fallback": 1550,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 0,
+   "scvc_failures": [
+    0,
+    0,
+    0
+   ],
+   "scvc_seconds_median": 0.83
+  },
+  "v4hi": {
+   "svc_fallback": 25,
+   "published_fallback": 26,
+   "published_failed": 0,
+   "surface_check_above_1e-3": 0,
+   "scvc_failures": [
+    2,
+    2,
+    2
+   ],
+   "scvc_seconds_median": 0.96
+  }
+ },
+ "case": {
+  "A": "lead",
+  "B": "lead",
+  "C": "zero"
+ },
+ "sentences": {
+  "main open": "After the analyses above, we ran two published full-scan methods post hoc on V4, the four locked 3DLoMatch scenes and KITTI at 10--30\\,m. SVC is our implementation, because its authors released no code. SCVC is the authors' released code with their parameters. The intervals are not adjusted for multiple comparisons (Supplementary Section~S10).",
+  "main A": "On identical refined pools, we ranked poses by support and overlap and kept the first that passed SVC's two-way visibility check. E06 had higher recall in all six settings, by 3.31 to 49.44\\,pp. The smallest gain was on 3DLoMatch with Predator ($[1.79, 4.96]$). Both rules share the support and overlap terms, so the difference lies in how they treat conflict. SVC's 2\\% limit was not recalibrated for any sensor, and a calibrated limit remains untested.",
+  "main B": "The published SVC pipeline, with 200 SC$^2$-PCR hypotheses, trailed E06 in all six settings by 3.65 to 38.92\\,pp. This is a difference between systems: candidate generation, refinement and selection all change.",
+  "main C": "Against SCVC, the interval included zero in three of four settings (V4, $+0.69$\\,pp $[-2.67, 3.96]$; 3DLoMatch with FPFH, $+2.10$\\,pp $[-1.30, 5.63]$; KITTI, $-5.39$\\,pp $[-12.63, 1.97]$), so E06 shows no reliable gain over this system there. SCVC builds its own candidates, and on 3DLoMatch it uses its authors' released features.",
+  "abstract A": "Post hoc, E06 exceeded our implementation of the SVC visibility check, with its original 2\\% limit, on the same poses in all six settings (3.31 to 49.44 points).",
+  "abstract C": "Against the released SCVC system, it showed no reliable gain in three of four settings (-5.39 to 12.38 points)."
+ }
+}

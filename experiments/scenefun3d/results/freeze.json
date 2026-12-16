@@ -15,8 +15,8 @@
  "low": 721,
  "pairs": 1124,
  "reviews": {
-  "final_antigravity.md": "62d5e342ffbdbc8b51c1cfa61f98331efd70f9b79f16a647d8e31766c9457a1f",
-  "final_codex.md": "88742d1dbebf7861635f506e70a410b8fcf8024699e37f585514de6ba02259b3"
+  "final_review_b.md": "62d5e342ffbdbc8b51c1cfa61f98331efd70f9b79f16a647d8e31766c9457a1f",
+  "final_review_a.md": "88742d1dbebf7861635f506e70a410b8fcf8024699e37f585514de6ba02259b3"
  },
  "row_order": "FPFH keypoints in the order returned by extract_dev_fpfh.fpfh on the stored fragment; one-way nearest neighbour src -> dst, rows written in source-keypoint order; at most 5000 rows kept by subsample_indices(n, pair id, 5000, 'random_seeded'), i.e. numpy default_rng(1000 + id), sorted indices, original relative order kept; pair id = position in the frozen pair list; method seed = pair id (+7,000,000 in reseed). Per-pair rows digests are sealed in matches.manifest via the rows_sha256 field after the matches stage and before collect.",
  "rules": {

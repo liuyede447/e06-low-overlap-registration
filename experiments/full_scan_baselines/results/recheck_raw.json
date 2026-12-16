@@ -1,0 +1,79 @@
+{
+ "A grid": {
+  "delta": 49.44,
+  "lo": 40.08,
+  "hi": 57.75,
+  "case": "lead",
+  "agrees": true
+ },
+ "B grid": {
+  "delta": 39.74,
+  "lo": 35.0,
+  "hi": 45.73,
+  "case": "lead",
+  "agrees": true
+ },
+ "B grid, refined": {
+  "delta": 38.92,
+  "lo": 33.97,
+  "hi": 44.94,
+  "case": "lead",
+  "agrees": true
+ },
+ "inlier order grid": {
+  "delta": 49.59,
+  "lo": 39.57,
+  "hi": 58.51,
+  "case": "lead",
+  "agrees": true
+ },
+ "support order grid": {
+  "delta": 52.95,
+  "lo": 44.61,
+  "hi": 60.2,
+  "case": "lead",
+  "agrees": true
+ },
+ "A raw clouds": {
+  "delta": 16.21,
+  "lo": 4.42,
+  "hi": 29.79,
+  "case": "lead",
+  "agrees": true
+ },
+ "B raw clouds": {
+  "delta": 33.94,
+  "lo": 30.32,
+  "hi": 38.07,
+  "case": "lead",
+  "agrees": true
+ },
+ "B raw clouds, refined": {
+  "delta": 32.83,
+  "lo": 29.39,
+  "hi": 36.57,
+  "case": "lead",
+  "agrees": true
+ },
+ "inlier order raw clouds": {
+  "delta": 18.8,
+  "lo": 8.71,
+  "hi": 30.32,
+  "case": "lead",
+  "agrees": true
+ },
+ "support order raw clouds": {
+  "delta": 24.24,
+  "lo": 14.84,
+  "hi": 35.04,
+  "case": "lead",
+  "agrees": true
+ },
+ "support+overlap, no check": {
+  "delta": 24.59,
+  "lo": 21.08,
+  "hi": 29.98,
+  "case": "lead",
+  "agrees": true
+ }
+}

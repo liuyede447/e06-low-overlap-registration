@@ -1,0 +1,32 @@
+{
+ "used_fpfh": {
+  "pairs": 88,
+  "poses": 264,
+  "labels_equal": 264,
+  "recall": 63.6,
+  "median_pair_seconds": 6.12
+ },
+ "used_fcgf": {
+  "pairs": 88,
+  "poses": 264,
+  "labels_equal": 264,
+  "recall": 64.4,
+  "median_pair_seconds": 5.71
+ },
+ "v4hi": {
+  "pairs": 21,
+  "recall": [
+   95.2,
+   95.2,
+   95.2
+  ],
+  "median_pair_seconds": 5.0
+ },
+ "kitti10": {
+  "pairs": 554,
+  "recall_5deg_2m": 100.0,
+  "recall_5deg_06m": 100.0,
+  "median_pair_seconds": 2.1
+ },
+ "passed": true
+}

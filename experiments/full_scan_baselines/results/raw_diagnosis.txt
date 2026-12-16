@@ -1,0 +1,35 @@
+# raw_groups.py
+all              n= 1968 truth passes  72.4 | E06  66.1 | order alone  41.5 | +SVC  49.9 | none passed   3.6 | points 123610
+lc1              n=  954 truth passes  61.6 | E06  84.7 | order alone  64.4 | +SVC  59.2 | none passed   3.9 | points 123496
+lc2              n= 1014 truth passes  82.5 | E06  48.6 | order alone  20.0 | +SVC  41.1 | none passed   3.4 | points 123660
+group 0          n=  513 truth passes  97.7 | E06  71.2 | order alone  48.1 | +SVC  70.0 | none passed   0.0 | points 121188
+group 107        n=  499 truth passes  29.1 | E06  75.4 | order alone  53.3 | +SVC  35.7 | none passed   4.0 | points 122719
+group 118        n=  153 truth passes  99.3 | E06  71.2 | order alone  41.2 | +SVC  70.6 | none passed   0.0 | points 127942
+group 45         n=  123 truth passes 100.0 | E06  61.8 | order alone  17.1 | +SVC  55.3 | none passed   0.0 | points 127818
+group 137        n=  117 truth passes  66.7 | E06  67.5 | order alone  40.2 | +SVC  47.0 | none passed   1.7 | points 124308
+group 92         n=  107 truth passes  56.1 | E06  37.4 | order alone  14.0 | +SVC  11.2 | none passed  29.0 | points 124472
+group 64         n=   91 truth passes  74.7 | E06  42.9 | order alone  34.1 | +SVC  34.1 | none passed   1.1 | points 126112
+group 4          n=   88 truth passes  96.6 | E06  75.0 | order alone  58.0 | +SVC  70.5 | none passed   1.1 | points 124264
+group 11         n=   70 truth passes 100.0 | E06  74.3 | order alone  30.0 | +SVC  74.3 | none passed   0.0 | points 127727
+group 91         n=   60 truth passes  53.3 | E06  60.0 | order alone  30.0 | +SVC  21.7 | none passed  18.3 | points 123758
+all but 107      n= 1469 truth passes  87.1 | E06  63.0 | order alone  37.5 | +SVC  54.7 | none passed   3.5 | points 124288
+truth passes     n= 1425 truth passes 100.0 | E06  63.5 | order alone  37.5 | +SVC  60.4 | none passed   1.8 | points 123878
+truth fails      n=  543 truth passes   0.0 | E06  72.9 | order alone  52.1 | +SVC  22.3 | none passed   8.5 | points 123274
+lc1 group 107    n=  249 truth passes   7.6 | E06  90.0 | order alone  74.3 | +SVC  30.9 | none passed   4.8 | points 122737
+lc1 group 0      n=  245 truth passes  95.5 | E06  90.2 | order alone  74.3 | +SVC  87.8 | none passed   0.0 | points 121178
+lc2 group 107    n=  250 truth passes  50.4 | E06  60.8 | order alone  32.4 | +SVC  40.4 | none passed   3.2 | points 122645
+lc2 group 0      n=  268 truth passes  99.6 | E06  53.7 | order alone  24.3 | +SVC  53.7 | none passed   0.0 | points 121214
+# raw_split.py
+reference passes: n=1425 groups=62 E06-A +3.09 [1.20, 6.63] 50:6
+reference fails: n=543 groups=17 E06-A +50.64 [39.02, 53.30] 275:0
+without group 107: n=1469 groups=67 E06-A +8.24 [3.42, 17.73] 127:6
+# svc_cross_raw.py 40
+pairs 38 skipped for memory 3 poses 1176 decisions that differ 0 [] truth flags that differ 0
+# raw_blocked.py
+pairs 120 worse direction, blocked % at the reference pose, percentiles 10 25 50 75 90
+all         120 [0.64 0.85 1.3  2.06 2.77] both points on the road 60.9 median range of hidden points, m 30.7
+pass         86 [0.58 0.77 1.03 1.4  1.72] both points on the road 57.9 median range of hidden points, m 31.2
+fail         34 [2.06 2.13 2.5  2.94 3.7 ] both points on the road 64.0 median range of hidden points, m 30.2
+group 107    30 [1.82 1.99 2.36 2.83 3.28] both points on the road 68.8 median range of hidden points, m 30.7
+group 0      30 [0.54 0.74 0.85 1.01 1.11] both points on the road 57.9 median range of hidden points, m 30.8
+limits {0.02: 71.7, 0.03: 93.3, 0.05: 100.0, 0.1: 100.0}

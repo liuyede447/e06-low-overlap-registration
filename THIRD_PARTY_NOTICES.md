@@ -2,7 +2,7 @@
 
 This package contains only code and derived results written for the E06 study. Third-party code, weights and raw data are
 not redistributed. The baselines were run from the upstream repositories below, at the commits listed. All of them except
-RegScorer are under the MIT License.
+RegScorer and SCVC are under the MIT License.
 
 | Component | Upstream | Commit | Licence | Use in this study |
 |---|---|---|---|---|
@@ -16,6 +16,9 @@ RegScorer are under the MIT License.
 | TEASER++ | https://github.com/MIT-SPARK/TEASER-plusplus | 52a9c52 | MIT | reference scripts only |
 | GeoTransformer | https://github.com/qinzheng93/GeoTransformer | e7a135a | MIT | matcher and its own pose in the post hoc runs, with official weights; its C++ extension was compiled from the unmodified sources |
 | RegScorer | https://github.com/WHU-USI3DV/RegScorer | c907b16 | no licence file found | rescoring rival with official weights; obtain code and weights from the authors |
+| SCVC | https://github.com/xingxuejun1989/SCVC | 18bed8d | no licence file found | released system in the post hoc comparison. Its code is not included: `experiments/full_scan_baselines/scripts/build.sh` builds our driver against a local clone and edits three lines so that it compiles and runs under g++ |
+
+SVC (Zhang et al., 2024) has no public code. The version used here was written from the article.
 
 Datasets (obtain from the original providers under their own terms): 3DMatch and 3DLoMatch, KITTI odometry, SceneFun3D
 (built on ARKitScenes). The Predator authors' preprocessed indoor archive (`data.zip`, SHA-256

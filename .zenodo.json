@@ -1,7 +1,7 @@
 {
   "title": "How much does full-scan geometry help low-overlap point cloud registration? Code, protocols and per-pair results",
   "upload_type": "software",
-  "description": "Research software, evaluation protocols, derived registration results, reproducible figures and the accompanying manuscript by Yede Liu. The study compares full-scan geometry with correspondence support on shared candidate pools, including a post hoc GeoTransformer evaluation. Raw point clouds and third-party weights are excluded.",
+  "description": "Research software, evaluation protocols, derived registration results, and reproducible figures by Yede Liu. The study compares full-scan geometry with correspondence support on shared candidate pools, including post hoc GeoTransformer, SVC and SCVC evaluations. Raw point clouds and third-party weights are excluded.",
   "creators": [
     {
       "name": "Liu, Yede",

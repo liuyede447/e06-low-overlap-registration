@@ -4,7 +4,7 @@
 success / rotation_error (one formula for the official label, a projected variant reported only),
 rows_sha256 (match rows in written order), environment (dependency versions fixed at the freeze),
 per-pair error log and the systematic-error stop.
-Second round (Codex review reviews/pre_freeze_codex_1213.log, M1-M8): the stop is global across phases and bound to
+Second round (review A reviews/pre_freeze_review_a_1213.log, M1-M8): the stop is global across phases and bound to
 this freeze and to the starts in runs.json; errors are classified by class hierarchy; integrity faults (a stored file
 that fails its digest or validation) stop V4 at once; an item committed to the manifest but not yet renamed is logged
 as such and published at the next start; missing dependencies refuse the freeze.

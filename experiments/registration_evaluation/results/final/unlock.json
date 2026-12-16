@@ -4,7 +4,7 @@
   "quote": "解锁 3DLoMatch 标准测试 建议 round4",
   "gpu_quote": "可以使用gpu",
   "date": "2026-12-14 (local time zone -08:00)",
-  "note": "The user authorized the unlock and GPU use for this single frozen run in the Claude Code session of 2026-12-14."
+  "note": "The user authorized the unlock and GPU use for this single frozen run on 2026-12-14."
  },
  "deviation_from_plan": "results/v2/plan.md allows the unlock only after V2 passed A and B. V2 failed two criteria. The user waived this precondition on 2026-12-14. The paper must state that the final test was run after a failed V2, at the author's decision. Every other rule of the plan's section on the final test stays unchanged, including A', B', the RegScorer rule, judging on the four locked scenes only and the 15 deg / 0.3 m success criterion.",
  "freeze": "bd640675c56940668d65c10b8954def618ff5dd0090c286f4c2697d7fc515c07",
@@ -27,7 +27,7 @@
  },
  "changes_since_v2_freeze": [
   "scripts/predator_layout.py: optional argument 'locked', gated by final.permitted(); writes predator_layout_locked.json. The check itself is unchanged.",
-  "scripts/final_literature.py (new): literature-style recall, RMSE of ground-truth correspondences <= 0.2 m with gt.info (Predator/SC2-PCR evaluate_registration formula), 3DLoMatch only because 3DMatch gt.info is not available locally. Report only, judges nothing. Pooled over pairs and mean over scenes. Revised after Antigravity review [5]: reported over all pairs and over non-consecutive pairs (j - i > 1, as in evaluate_registration); pairs whose gt.info first element is 0 are skipped and listed (used scenes: home_md 23-25)."
+  "scripts/final_literature.py (new): literature-style recall, RMSE of ground-truth correspondences <= 0.2 m with gt.info (Predator/SC2-PCR evaluate_registration formula), 3DLoMatch only because 3DMatch gt.info is not available locally. Report only, judges nothing. Pooled over pairs and mean over scenes. Revised after review B: reported over all pairs and over non-consecutive pairs (j - i > 1, as in evaluate_registration); pairs whose gt.info first element is 0 are skipped and listed (used scenes: home_md 23-25)."
  ],
  "pre_unlock_reads_disclosed": [
   "The gt.info files of all eight 3DLoMatch scenes, including the four locked ones, were parsed on 2026-12-14 only to count pairs (1781 in total, 905 in the locked scenes) and entries whose first covariance element is zero (one pair, home_md 23-25, a used scene). No point cloud, match file, pose or result of a locked scene was read and nothing was computed on them.",
@@ -45,10 +45,10 @@
  ],
  "stopping_and_resume": "One launch per step. If WSL available memory falls below 1.2 GiB the step is stopped; final.py skips pairs whose result file already exists, so a restart continues without recomputing. No result file is deleted or rewritten. No parameter, threshold or rule is changed after any locked result is seen.",
  "review": {
-  "required_by_plan": "two reviews (Codex and Antigravity)",
-  "this_unlock": "Codex reached its usage limit on 2026-12-13; review by Antigravity (Google, desktop) through the mailbox ./协作, task 3. The change of reviewer is recorded here and will be stated in the paper.",
-  "antigravity_verdict": "可以解锁 (mailbox [6], 2026-12-14 03:41, after the fixes requested in [5])",
-  "antigravity_round1": "2026-12-14 03:40, mailbox [5]: A complete apart from issue time and verdict; B two implementation deviations in final_literature.py (non-consecutive filter, zero gt.info) - fixed; C disclosure sufficient, lock not broken; D judge() follows plan.md. Verdict: not yet, unlock after the fixes."
+  "required_by_plan": "two reviews (review tools A and B)",
+  "this_unlock": "review tool A reached its usage limit on 2026-12-13; review by review tool B. The change of reviewer is recorded here and will be stated in the paper.",
+  "review_b_verdict": "可以解锁 (2026-12-14 03:41, after the fixes requested in [5])",
+  "review_b_round1": "2026-12-14 03:40, A complete apart from issue time and verdict; B two implementation deviations in final_literature.py (non-consecutive filter, zero gt.info) - fixed; C disclosure sufficient, lock not broken; D judge() follows plan.md. Verdict: not yet, unlock after the fixes."
  },
  "reporting_notes": [
   "A' is judged for FPFH and FCGF only, as plan.md states; final_report.py also computes A for Predator, which is reported descriptively and only for scenes and splits that pass the Predator format check."

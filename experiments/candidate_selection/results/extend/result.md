@@ -29,4 +29,4 @@
 
 原始数据：`rows.json`、`result.json`。脚本：`scripts/extend.py`。
 
-**程序说明**：本项的计划由执行者在运行前写好，但没有经过 Codex 和 Antigravity 的事前审查，与 GOAL.md 的要求不符。结论只作参考。
+**程序说明**：本项的计划由执行者在运行前写好，但没有经过 审查工具 A 和 B 的事前审查，与 GOAL.md 的要求不符。结论只作参考。

@@ -20,7 +20,7 @@
 ## 经过
 
 - SUN3D 官网自带的位姿漂移大，在已知序列上有 62% 的低重叠配对偏离 3DMatch 真值超过 15 度或 0.3 米。自己写的 ICP 位姿图也没救回来（65.8%，`scripts/truth.py`，已弃用）。改用 Fine-to-Coarse 后，第一条序列 450 对全部在界限内。
-- 计划改过两版，Codex 和 Antigravity 的审查原文在 `reviews/`。
+- 计划改过两版，审查工具 A 和 B 的审查原文在 `reviews/`。
 
 ## 结果
 

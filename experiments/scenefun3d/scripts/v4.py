@@ -124,7 +124,7 @@ def approvals():
     require(AUTH.read_text(encoding="utf-8-sig").strip() == "APPROVE " + scope, "scope mismatch")
     require(sha(plan) == sha(H / "reviews/final_plan_reviewed.md") == sha(ROOT / "protocol_candidate.md"), "review copy mismatch")
     reviews = {}
-    for name in ("final_codex.md", "final_antigravity.md"):
+    for name in ("final_review_a.md", "final_review_b.md"):
         r = H / "reviews" / name
         lines = [x.strip(" *。`") for x in r.read_text(encoding="utf-8-sig").splitlines() if x.strip()]
         require(r.stat().st_mtime > plan.stat().st_mtime and lines and lines[-1] == "\u53ef\u51bb\u7ed3"

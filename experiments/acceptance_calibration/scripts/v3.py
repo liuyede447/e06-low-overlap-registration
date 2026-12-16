@@ -82,7 +82,7 @@ def code():
 def freeze():
     dst = H / "results/freeze.json"
     assert not dst.exists(), "already frozen"
-    plan, reviews = H / "results/plan.md", [H / "reviews" / n for n in ("final_codex.md", "final_antigravity.md")]
+    plan, reviews = H / "results/plan.md", [H / "reviews" / n for n in ("final_review_a.md", "final_review_b.md")]
     assert plan.read_bytes() == (H / "reviews/final_plan_reviewed.md").read_bytes(), "the plan differs from the copy sent for review"
     lock = json.loads((H / "results/prelock.json").read_text(encoding="utf-8"))["sha256"]
     assert all(sha(H / f) == v for f, v in lock.items()), "a file locked before any new space was looked at has changed"

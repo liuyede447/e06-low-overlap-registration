@@ -1,4 +1,4 @@
-"""Fitted curves behind kstar_hard.json, for the paper figure (2026-12-13, autopilot stage 3: a missing statistic
+"""Fitted curves behind kstar_hard.json, for the paper figure (2026-12-13, a missing statistic
 for a figure, no new analysis). Rebuilds the same three pools with the same rules as kstar_hard.py (imported code,
 same hard threshold and weights), fits the same logit(p) = a + b log(1 + k) on all pairs of each pool, and writes
 a, b, k* (must equal kstar_hard.json), a prediction grid, and the per-pair (k, correct) rows for binned points.

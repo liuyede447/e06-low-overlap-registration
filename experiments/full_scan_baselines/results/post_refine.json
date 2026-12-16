@@ -1,0 +1,58 @@
+{
+ "kitti10": {
+  "200 hypotheses, inlier count": [
+   542,
+   97.83
+  ],
+  "+ official re-estimation": [
+   546,
+   98.56
+  ],
+  "200 hypotheses, SVC check": [
+   541,
+   97.65
+  ],
+  "SVC + official re-estimation": [
+   545,
+   98.38
+  ],
+  "SVC + our dense refinement": [
+   545,
+   98.38
+  ],
+  "full official SC2-PCR": [
+   546,
+   98.56
+  ]
+ },
+ "v4": {
+  "raw": 51.04,
+  "official re-estimation": 52.15,
+  "dense refinement": 53.54
+ },
+ "lo_fpfh": {
+  "raw": 35.58,
+  "official re-estimation": 37.24,
+  "dense refinement": 38.9
+ },
+ "lo_fcgf": {
+  "raw": 60.11,
+  "official re-estimation": 62.1,
+  "dense refinement": 65.19
+ },
+ "lo_predator": {
+  "raw": 69.61,
+  "official re-estimation": 70.83,
+  "dense refinement": 72.93
+ },
+ "lo_geotr": {
+  "raw": 76.13,
+  "official re-estimation": 76.69,
+  "dense refinement": 77.24
+ },
+ "kitti": {
+  "raw": 26.37,
+  "official re-estimation": 27.13,
+  "dense refinement": 27.18
+ }
+}

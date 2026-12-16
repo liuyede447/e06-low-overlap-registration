@@ -5,7 +5,7 @@ Usage: python scripts/final_literature.py used|locked
 Reads results/final/{part}_{kind}/*.npz and the 3DLoMatch gt.log / gt.info shipped with HyperGCT (05_code/third_party).
 Only 3DLoMatch pairs: the 3DMatch gt.info files are not available locally, so 3DMatch keeps the plan's metric only.
 Every stored ground truth is first checked against gt.log; a mismatch stops the script.
-Revised after the Antigravity review (mailbox [5]): recall is reported both over all pairs and over non-consecutive pairs only
+Revised after review B: recall is reported both over all pairs and over non-consecutive pairs only
 (the benchmark utilities count only j - i > 1), and pairs whose gt.info has a zero first element are skipped and listed.
 Written 2026-12-14, before the locked scenes were read.
 """
