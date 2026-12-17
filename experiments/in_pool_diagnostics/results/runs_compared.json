@@ -1,0 +1,57 @@
+{
+ "dev": {
+  "frozen": 27,
+  "archived": 26,
+  "both": 21,
+  "only_frozen": 6,
+  "only_archived": 5,
+  "status_changed": [
+   [
+    "00019",
+    "infeasible",
+    "feasible"
+   ],
+   [
+    "01034",
+    "infeasible",
+    "feasible"
+   ],
+   [
+    "01211",
+    "tie",
+    "feasible"
+   ]
+  ]
+ },
+ "V1": {
+  "frozen": 31,
+  "archived": 32,
+  "both": 27,
+  "only_frozen": 4,
+  "only_archived": 5,
+  "status_changed": [
+   [
+    "01139",
+    "feasible",
+    "infeasible"
+   ],
+   [
+    "02416",
+    "infeasible",
+    "feasible"
+   ]
+  ]
+ },
+ "cross": {
+  "archived | feasible | not dominated": 45,
+  "archived | infeasible | 3D only": 6,
+  "archived | infeasible | 5D": 2,
+  "archived | infeasible | not dominated": 3,
+  "archived | tie | 5D": 2,
+  "frozen | feasible | not dominated": 81,
+  "frozen | infeasible | 3D only": 7,
+  "frozen | infeasible | 5D": 7,
+  "frozen | infeasible | not dominated": 1,
+  "frozen | tie | 5D": 3
+ }
+}

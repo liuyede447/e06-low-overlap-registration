@@ -4,7 +4,7 @@
 
 [Zenodo, all versions · 10.5281/zenodo.25219338](https://doi.org/10.5281/zenodo.25219338) · [Citation](CITATION.cff)
 
-E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. Release v1.0.4 adds the SVC and SCVC comparisons.
+E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. Release v1.0.5 adds the in-pool diagnostics and per-scene counts of Supplementary Sections S11 and S12.
 
 ## What changes when the selector sees both scans?
 
@@ -63,6 +63,7 @@ The first three scripts check recall, low-overlap labels and calibration weights
 | [SceneFun3D](experiments/scenefun3d) | iPad LiDAR evaluation |
 | [GeoTransformer](experiments/geotransformer) | Post hoc indoor and outdoor comparisons |
 | [Full-scan baselines](experiments/full_scan_baselines) | SVC and SCVC comparisons |
+| [In-pool diagnostics](experiments/in_pool_diagnostics) | Linear feasibility, weak dominance and per-scene counts |
 | [Match thresholds](experiments/match_thresholds) | True-match thresholds and failure stages |
 | [Same-pool controls](experiments/same_pool_controls) | Rule comparisons |
 | [Verification controls](experiments/verification_controls) | Visibility checks and sensitivity analyses |
@@ -76,6 +77,7 @@ python -B visualization/make_supp_v4.py
 python -B visualization/make_lomatch.py
 python -B visualization/make_s9.py
 python -B visualization/make_s10.py
+python -B visualization/make_s11.py
 ~~~
 
 The renderer writes to build/figures. Archived camera views and fitted plot coordinates keep the displays reproducible without distributing raw scans. Generated tables are written to visualization.

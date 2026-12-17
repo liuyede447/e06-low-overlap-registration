@@ -1,0 +1,17 @@
+matcher,scene,pairs,e06_correct,support_correct,e06,support,diff,won,lost
+FPFH,sun3d-home_at-home_at_scan1_2013_jan_1,289,165,100,57.09,34.60,22.49,65,0
+FPFH,sun3d-hotel_uc-scan3,218,169,137,77.52,62.84,14.68,32,0
+FPFH,sun3d-hotel_umd-maryland_hotel1,158,94,69,59.49,43.67,15.82,25,0
+FPFH,sun3d-mit_76_studyroom-76-1studyroom2,240,100,57,41.67,23.75,17.92,46,3
+FCGF,sun3d-home_at-home_at_scan1_2013_jan_1,289,221,172,76.47,59.52,16.96,49,0
+FCGF,sun3d-hotel_uc-scan3,218,188,167,86.24,76.61,9.63,21,0
+FCGF,sun3d-hotel_umd-maryland_hotel1,158,117,93,74.05,58.86,15.19,25,1
+FCGF,sun3d-mit_76_studyroom-76-1studyroom2,240,148,119,61.67,49.58,12.08,34,5
+Predator,sun3d-home_at-home_at_scan1_2013_jan_1,289,231,199,79.93,68.86,11.07,33,1
+Predator,sun3d-hotel_uc-scan3,218,200,196,91.74,89.91,1.83,4,0
+Predator,sun3d-hotel_umd-maryland_hotel1,158,123,114,77.85,72.15,5.70,9,0
+Predator,sun3d-mit_76_studyroom-76-1studyroom2,240,164,144,68.33,60.00,8.33,22,2
+GeoTransformer,sun3d-home_at-home_at_scan1_2013_jan_1,289,248,223,85.81,77.16,8.65,25,0
+GeoTransformer,sun3d-hotel_uc-scan3,218,208,202,95.41,92.66,2.75,6,0
+GeoTransformer,sun3d-hotel_umd-maryland_hotel1,158,122,115,77.22,72.78,4.43,7,0
+GeoTransformer,sun3d-mit_76_studyroom-76-1studyroom2,240,154,138,64.17,57.50,6.67,19,3

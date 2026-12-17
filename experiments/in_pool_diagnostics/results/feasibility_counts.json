@@ -1,0 +1,97 @@
+{
+ "eps": 1e-06,
+ "scipy": "1.15.3",
+ "solver_failures": 0,
+ "log": [],
+ "counts": {
+  "dev_frozen": {
+   "pairs": 653,
+   "correct": 508,
+   "missselected": 27,
+   "feasible": 25,
+   "tie": 0,
+   "infeasible": 2
+  },
+  "V1_frozen": {
+   "pairs": 653,
+   "correct": 543,
+   "missselected": 31,
+   "feasible": 23,
+   "tie": 0,
+   "infeasible": 8
+  },
+  "V2_frozen": {
+   "pairs": 640,
+   "correct": 465,
+   "missselected": 41,
+   "feasible": 33,
+   "tie": 3,
+   "infeasible": 5
+  },
+  "dev_archived": {
+   "pairs": 653,
+   "correct": 509,
+   "missselected": 26,
+   "feasible": 20,
+   "tie": 2,
+   "infeasible": 4
+  },
+  "V1_archived": {
+   "pairs": 653,
+   "correct": 542,
+   "missselected": 32,
+   "feasible": 25,
+   "tie": 0,
+   "infeasible": 7
+  }
+ },
+ "frozen": {
+  "missselected": 99,
+  "feasible": 81,
+  "tie": 3,
+  "infeasible": 15
+ },
+ "old_mixture": {
+  "missselected": 99,
+  "feasible": 78,
+  "tie": 5,
+  "infeasible": 16
+ },
+ "smallest_abs_nonzero_t": 0.00020820075365149578,
+ "largest_abs_tie_t": 0.0,
+ "frozen_at_1e-09": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_1e-08": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_1e-07": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_1e-06": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_1e-05": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_0.0001": {
+  "feasible": 81,
+  "infeasible": 15,
+  "tie": 3
+ },
+ "frozen_at_0.001": {
+  "feasible": 76,
+  "infeasible": 14,
+  "tie": 9
+ }
+}
