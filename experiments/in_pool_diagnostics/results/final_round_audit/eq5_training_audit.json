@@ -1,0 +1,33 @@
+{
+  "n_dev_pairs_total": 653,
+  "n_solvable_nontrivial_pairs": 535,
+  "n_candidate_rows_total": 37457,
+  "x1_per_pair_max_centered_before_sd": true,
+  "sd_ddof": 0,
+  "sd_eps": 1e-09,
+  "has_intercept": false,
+  "l2_lambda": 0.5,
+  "l2_formula": "0.5 * lambda * ||w_std||_2^2 on standardized features x / sd",
+  "pooled_sd": [
+    0.5535110644775204,
+    1.9335367432514061,
+    0.14874799928599183
+  ],
+  "w_standardized": [
+    1.7493534271284195,
+    2.308585384352449,
+    -11.741260538019766
+  ],
+  "w_effective_raw": [
+    3.1604669525074427,
+    1.1939702684265345,
+    -78.93390562817126
+  ],
+  "freeze_json_weights": {
+    "lbij": 3.1604667810032825,
+    "lov10": 1.1939708182289401,
+    "free": -78.9339154923647
+  },
+  "max_abs_diff_vs_freeze": 9.864193444286684e-06,
+  "v105_freeze_exact_match": true
+}

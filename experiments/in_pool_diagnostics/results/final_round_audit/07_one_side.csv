@@ -1,0 +1,15 @@
+set,covered_by,pairs,frozen,without_support
+v2,only SC2-PCR covers,14,6,10
+v2,only E06 covers,53,36,34
+v4,only SC2-PCR covers,31,17,20
+v4,only E06 covers,50,45,46
+lock_fpfh,only SC2-PCR covers,35,19,23
+lock_fpfh,only E06 covers,78,58,57
+lock_fcgf,only SC2-PCR covers,38,12,19
+lock_fcgf,only E06 covers,16,13,11
+lock_predator,only SC2-PCR covers,51,20,33
+lock_predator,only E06 covers,8,5,5
+lock_geotr,only SC2-PCR covers,19,6,12
+lock_geotr,only E06 covers,9,4,2
+kitti,only SC2-PCR covers,21,6,12
+kitti,only E06 covers,513,463,494

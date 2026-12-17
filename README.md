@@ -4,7 +4,7 @@
 
 [Zenodo, all versions · 10.5281/zenodo.25219338](https://doi.org/10.5281/zenodo.25219338) · [Citation](CITATION.cff)
 
-E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. Release v1.0.5 adds the in-pool diagnostics and per-scene counts of Supplementary Sections S11 and S12.
+E06 refines up to 72 candidate poses and ranks them using correspondence support, surface overlap and free-space conflict. This repository contains the study code, evaluation protocols and derived results. Release v1.0.5 adds the in-pool diagnostics and per-scene counts of Supplementary Sections S11 and S12. Release v1.0.6 adds the complete 12-pool LP and exact-rational verification audit (Table S28), the 17-pool physical-space LOSO and scene-level LOGO hard-threshold calibration audit (06_hard_joint.csv, Table S29), the 123-scene physical-space mapping, the 50-scene SceneFun3D inclusion/exclusion manifest, the unrounded Eq. (5) training audit, the table provenance manifest, and the Supplementary Material PDF.
 
 ## What changes when the selector sees both scans?
 
