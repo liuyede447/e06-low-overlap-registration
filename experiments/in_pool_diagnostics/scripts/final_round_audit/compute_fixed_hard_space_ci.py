@@ -17,7 +17,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve()
 RES_DIR = HERE.parents[2] / "results" / "final_round_audit"
-sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parents[1]))
 from pools import load, w, z3  # noqa: E402
 
 MULTI_SCENE_SPACE_POOLS = {"dev", "v1", "v2", "dev_sc2", "dev_ransac", "v1_sc2", "v1_ransac"}
