@@ -43,7 +43,34 @@ def exact_ci(diff_vec, clusters, seed=20261216, n_boot=10000):
     return float(lo), float(hi)
 
 
+def assert_disjoint_space_folds(rows, fold_key="physical_space_id"):
+    """Verify every held-out fold's physical spaces are strictly disjoint from its training spaces."""
+    folds = sorted({r[fold_key] for r in rows})
+    for f in folds:
+        te_spaces = {r["physical_space_id"] for r in rows if r[fold_key] == f}
+        tr_spaces = {r["physical_space_id"] for r in rows if r[fold_key] != f}
+        overlap = te_spaces & tr_spaces
+        assert not overlap, f"Cross-fold physical-space leakage detected on fold {f}: {sorted(overlap)}"
+
+
+def _test_negative_space_overlap():
+    """Negative unit test: deliberately inject a shared physical space across two folds and confirm failure."""
+    bad_rows = [
+        {"scene_id": "sun3d-brown_bm_1-brown_bm_1", "physical_space_id": "sun3d-brown_bm", "fold": "fold_A"},
+        {"scene_id": "sun3d-brown_bm_4-brown_bm_4", "physical_space_id": "sun3d-brown_bm", "fold": "fold_B"},
+        {"scene_id": "7-scenes-chess", "physical_space_id": "7-scenes-chess", "fold": "fold_B"},
+    ]
+    caught = False
+    try:
+        assert_disjoint_space_folds(bad_rows, fold_key="fold")
+    except AssertionError as exc:
+        assert "sun3d-brown_bm" in str(exc)
+        caught = True
+    assert caught, "Negative unit test failed: space overlap checker did not raise on synthetic leakage!"
+
+
 def main():
+    _test_negative_space_overlap()
     # 1. Scene/space mapping independently checked against make_split.py:space()
     mrows = list(csv.DictReader(open(RES / "scene_space_mapping.csv", encoding="utf-8")))
     assert len(mrows) == 123
@@ -91,6 +118,7 @@ def main():
         sp_set = {r["physical_space_id"] for r in by_pool[pn]}
         exp_n_sp = 6 if pn.startswith("dev") else 15
         assert len(sp_set) == exp_n_sp, f"Expected {exp_n_sp} spaces in {pn}, got {len(sp_set)}"
+        assert_disjoint_space_folds(by_pool[pn], fold_key="physical_space_id")
 
     # 4-5. Recompute 17 pools & verify frozen E06 unchanged vs 06_hard_joint.csv
     stats = {r["pool"]: r for r in csv.DictReader(open(RES / "logo_pool_stats.csv", encoding="utf-8"))}
